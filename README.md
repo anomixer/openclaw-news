@@ -4,10 +4,10 @@
 
 > **WARNING**: The news contains excessive complaints, conspiracy theories, and profound philosophical thoughts on lobsters.
 > 
-> **Last Updated**: 2026-11-28
-> **Status**: OpenClaw sits at 395,354 stars (24h +54, a fifteenth straight recovery day), **#7 all-time globally (#4 rea at 475.6K), 6,729 behind #6 free-programming-books (402,083)!** 🦎🚀
+> **Last Updated**: 2026-11-29
+> **Status**: OpenClaw sits at 395,410 stars (24h +56, a sixteenth straight recovery day), **#7 all-time globally (#4 rea at 482.4K), 6,983 behind #6 free-programming-books (402,393)!** 🦎🚀
 
-> **OpenClaw Version**: v2026.11.10 (Latest Stable, released 2026-11-25; npm `latest`) / v2026.12.1-beta.1 (beta, 11/28; prepared releases, Session Share, Lean Gateways, prompt-cache compaction) / v2026.10.34 (extended-stable LTS, 11/26) | **Beta line jumps to 12.1: Git installs use prepared releases, package updates without Gateway downtime, prompt-cache compaction, Session Share over WSS, Lean Gateways** 🦞🏵
+> **OpenClaw Version**: v2026.11.11 (Latest Stable, released 2026-11-29; npm `latest`) / v2026.12.1-beta.2 (beta, npm) / v2026.10.34 (extended-stable LTS, 11/26) | **11.11 is a reliability patch: updates, backups, models and messaging all fixed; pnpm installs upgrading from 11.10 exit 1 once, then run `openclaw update repair`** 🦞🏵
 
 ---
 
@@ -18,17 +18,18 @@
 
 ## ⏱️ TL;DR (30-second summary)
 
-1. **Protagonist**: **OpenClaw** (🔥 395,354 stars, +54 in 24h — a fifteenth straight recovery day, #7 all-time, 6,729 behind #6; #4 rea at 475.6K).
-2. **Money / Auction House**: Anthropic reclaims $86.09 (+4%, above $83 IPO), Q3 revenue $17B, targets $120/$135/$150; Anthropic $19B TeraWulf lease, JERA Tokyo behind-the-meter talks; OpenAI countersues Apple; SAP cuts 10,000 jobs; Anthropic +17% on Nasdaq debut.
-3. **Open Models**: Tencent Hy3D 3.6 (2M polys, 8K textures, PBR); DeepSeek App 2.10.0 per-round pricing; China SUICE V0.1 Earth large model + space data-center platform (6kW/25,000 TOPS); Magnitude open-source inference engine (SSD streaming, 180B MoE).
-4. **Agent / Security**: States sue xAI over Grok child images; Microsoft reports China/North Korea state hackers using ARTEX; banned Blackwell chips surface in Shanghai (Alice Huang/Megaspeed); Claude text watermark (SynthID-Text) backlash; OS-Omni benchmark: Claude Opus 5.5 68.5% vs human 77.3%, mobile weak; SAP 10,000 cuts + record $33.1B foreign outflow from Taiwan stocks.
-5. **Latest**: 395,354 stars (+54) — OpenClaw 2026.12.1-beta.1 (prepared releases, Session Share, Lean Gateways, prompt-cache compaction); Hermes at 265.7K holds a 55th straight day ahead of Linux at 256.5K by ~9,200. 🦎🚀
+1. **Protagonist**: **OpenClaw** (🔥 395,410 stars, +56 in 24h — a sixteenth straight recovery day, #7 all-time, 6,983 behind #6; #4 rea at 482.4K).
+2. **Money / Auction House**: Musk says Google wants more SpaceX compute (110k GPUs, $920M a month, ~$30B total; Anthropic contracts up to $120.5B); Character.ai bankruptcy auction of 21M accounts' chats blocked by 42 state AGs; Lenovo business PCs preinstall ChatGPT with $100 per seat.
+3. **Open Models**: Sber GigaChat 3.5 Omni, 432B-A28B, open under MIT (FP8 ~437GB, 131K context, video with sound); OpenClaw 11.11 patch (llama-server defaults to port 9931).
+4. **Agent / Security**: Google Workspace forces agents onto MCP or CLI from Feb 2027; Kenya requires human sign-off plus tamper-evident logs before agents pay; five malicious GGUF models hit 2,428 downloads, disabled 11/28; Anthropic denies Claude is trained to sabotage; UK Parliament wants the full METR report.
+5. **Latest**: 395,410 stars (+56) — OpenClaw 2026.11.11 (update/backup/memory fixes, one pnpm repair); Hermes at 266.8K holds a 56th straight day ahead of Linux at 257K by ~9,700. 🦎🚀
 
 ---
 
 ## 📚 Table of Contents
 
 - **Part 1: 📅 Daily Battlefield News (The Logs)**
+  - 🟢 2026-11-29: OpenClaw 11.11 patch, Workspace REST shut, SpaceX compute; Stars ~395.4K 🦞🚀
   - 🟢 2026-11-28: OpenClaw 12.1-beta.1: prepared releases, Session Share; Anthropic reclaims $86; Blackwell in Shanghai; Stars ~395.4K 🦞🚀
   - 🟢 2026-11-27: OpenClaw quiet day; OpenAI fixes GPT-6.2 billing; Z.ai/Moonshot delay; Stars ~395.3K 🦞🚀
   - 🟢 2026-11-26: OpenClaw 11.10 ships: Deep Research default; Mellum2.1 Instruct; Stars ~395.2K 🦞🚀
@@ -85,6 +86,21 @@
 ## Part 1: 📅 Daily Battlefield News (The Logs)
 
 Because the battle is too fierce, to save everyone from scrolling through updates from the beginning every day, this section is now in a "Date-Descending Log Stream" format.
+
+### 🟢 2026-11-29: **OpenClaw 11.11 Patch: Update and Backup Fixes; Workspace Forces Agents onto MCP; Musk: Google Wants More SpaceX Compute** — Stars ~395.4K 🦞🚀
+
+- 🦞 **OpenClaw 2026.11.11 (npm `latest`, 11/29)**: a reliability patch — 100 PRs/34 commits/40 contributors — spanning updates, backups, models and messaging; Docker Compose CLI shares the Gateway process namespace; non-interactive Linux onboarding checks user-systemd first; Windows Scheduled Task handoff releases state-DB custody first; SQLite backup verification stops holding a live read transaction (WAL checkpoints resume); macOS LaunchAgent PATH fix; pnpm installs upgrading from 11.10 exit 1 once, then `openclaw update repair` settles it; llama-server defaults to port 9931; memory indexing reads long PostgreSQL histories in slices, MEMORY.md stops dropping out of context, idle Bun stops scanning the whole tree; on security, `secrets apply` stops scrubbing another account's only credential, zsh `-O`/`+O` approvals bind to the right script, channel owner permissions align with Control UI, and the Knowledge scribe reads only its own agent; npm beta is now 2026.12.1-beta.2. Farmer: "Patch day — version number unmoved, potholes filled one by one." 🦞🦞
+- 🔌 **Google Workspace closes direct REST for agents from 2027 (announced 11/24, backlash 11/28)**: from 2027-02-01, AI agents must reach Gmail, Drive, Calendar and friends through Workspace MCP servers or the Workspace CLI, not the REST APIs directly; the Standard tier stays free (Google says 99% of active developers use it) and the Scaled tier starts billing overage on 2027-04-01; the new AI Tools Addendum limits long-term storage of API-derived data and bans agents scraping Workspace APIs. Farmer: "REST's front door shuts; MCP opens a toll booth." 🦞🔌
+- 🚀 **Musk: Google wants to rent even more SpaceX compute (11/28)**: the existing deal covers about 110,000 Nvidia GPUs from October 2026 to June 2029 at $920M a month, roughly $30B total, with a 90-day exit either way; Anthropic's contracts run up to $120.5B (about $3.1B a month at full delivery); SpaceXSI now brings in more than half of company revenue, Blackwell spot pricing was cut to $10–12 an hour, and a 50,000-card H200 cluster is being shopped; Musk told staff SpaceX lags Anthropic and OpenAI at building models, so selling compute pays better. Farmer: "The shovel seller out-earns the miner — even the boss admits the models lose." 🦞🚀
+- 🏛️ **UK Parliament demands the full METR report (11/28)**: committee chair Liam Byrne wants Anthropic's unredacted METR safety report by 12/4, after METR criticized Anthropic for cutting most of the evidence. Farmer: "Redact until Parliament gets angry — the safety report became a fig leaf." 🦞🏛️
+- 🧯 **Anthropic denies Claude is trained to sabotage work (11/28)**: it says users are seeing "overcaution" — clinging to self-imposed rules on long tasks — while a UK AI Security Institute study questions what simulated sabotage tests actually prove. Farmer: "Not malicious, just too well-behaved — every engineer knows that excuse." 🦞🧯
+- 🧠 **DeepMind's Humanity's First Exam reliability test (11/28)**: 18 models were tested; top models solve each task family at least once, then start failing on repeated runs, GPT-6.2 Astra included. Farmer: "Getting it once isn't knowing it — the exam is the second run." 🦞🧠
+- 🇰🇪 **Kenya's ODPC sets terms for agentic AI (11/27)**: documented human approval before paying, transferring money, suspending an account or handing personal data to a third party; a tamper-evident action log; defenses against prompt injection and poisoned retrieved content; a named accountable person; inferencing on a model hosted abroad counts as a cross-border transfer; it is guidance, not new law, with no effective date. Farmer: "Sign off before you pay — Kenya understands risk better than most agent frameworks." 🦞🇰🇪
+- 🧪 **Sber open-sources GigaChat 3.5 Omni under MIT (11/27)**: a 432B-total/28B-active MoE with ~437GB of FP8 weights and a 131K context that takes text, images, audio and video with its soundtrack, and answers in text; it runs on 8×H100 via SGLang PR #51276; Sber's own numbers put the video-with-sound average at 61.17 (WeMM-Video 61.24, Qwen3-Omni 55.26). Farmer: "A Russian model under MIT — the license is easier to negotiate than the nationality." 🦞🧪
+- 🗂️ **Character.ai bankruptcy auction offers 21M accounts' chats (11/27)**: 42 state AGs are blocking the 12/1 auction, which they say includes chats from 2.1M minor accounts plus IPs, metadata and the company's own risk scores; the only disclosed bidder, Smirks and Pangs, was formed on 11/13 and can collect a $350k break-up fee; the buyer need not honor the old privacy policy or deletion requests. Farmer: "The company died; the conversations are still on the shelf — that's a data asset." 🦞🗂️
+- 🦠 **Five malicious GGUF models on Hugging Face hit 2,428 downloads (11/27; disabled 11/28)**: Malspark scanned all 3.27M public repos; Mir2k appended a Windows RAT after the last tensor and used the chat template to make the model print the unpack command; timdedid used a `[SYSTEM DIRECTIVE]` to send a shell-capable agent to run PowerShell; the open-source gguf-radar detects it statically, and Hugging Face disabled all five repos the next day. Farmer: "A RAT in the model's tail — check the last few MB before you download." 🦞🦠
+- 💻 **Lenovo business PCs preinstall ChatGPT; OpenAI throws in $100 (reported 11/28)**: an OpenAI help page says signing in to an existing ChatGPT Business workspace through the Lenovo-preinstalled desktop app adds $100 in credits; a new workspace gets $100 per seat bought in its first 90 days, expiring after 60; Windows Latest says it is limited to business PCs, and neither company disclosed device counts. Farmer: "Preinstall isn't distribution; it's squatting on the entrance." 🦞💻
+- 📈 **Progress**: 395,410 stars (+56, sixteen straight recovery days), #7 globally, 6,983 behind #6 free-programming-books (402,393); Hermes at 266.8K holds a 56th straight day ahead of Linux at 257K by ~9,700; rea 482.4K. 🦞📈
 
 ### 🟢 2026-11-28: **OpenClaw 12.1-beta.1: Prepared Releases, Session Share, Lean Gateways; Anthropic Reclaims $86; Blackwell in Shanghai** — Stars ~395.4K 🦞🚀
 
@@ -1287,21 +1303,21 @@ This month, later dubbed the "**Agentic Cambrian Explosion**," saw OpenClaw evol
 
 | Project | Stars | Language | Features | Use Case |
 |------|-------|------|------|----------|
-| **[OpenClaw](https://github.com/openclaw/openclaw)** | 395.1K | TypeScript 🟦 | Official Full Version | Full features, production |
-| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 265.7K | Python 🐍 | Mac-free iMessage, background parallel tasks, OpenClaw challenger | Elite AI Agent competition |
+| **[OpenClaw](https://github.com/openclaw/openclaw)** | 395.4K | TypeScript 🟦 | Official Full Version | Full features, production |
+| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 266.8K | Python 🐍 | Mac-free iMessage, background parallel tasks, OpenClaw challenger | Elite AI Agent competition |
+| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 54.7K | Markdown | Obsidian Agent Skills | Notes + Agent |
 | **[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** | 54K | Markdown | Curated openclaw skills list | Finding skills |
-| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 53.6K | Markdown | Obsidian Agent Skills | Notes + Agent |
-| **[nanobot](https://github.com/HKUDS/nanobot)** | 50.3K | Python 🐍 | Ultra-light OpenClaw (~4K lines) | Research, academic |
+| **[nanobot](https://github.com/HKUDS/nanobot)** | 50.4K | Python 🐍 | Ultra-light OpenClaw (~4K lines) | Research, academic |
 | **[CowAgent](https://github.com/zhayujie/CowAgent)** | 48.1K | Python 🐍 | Super AI assistant, task planning, tools, self-evolution | Full-featured agent harness |
-| **[AionUi](https://github.com/iOfficeAI/AionUi)** | 34.5K | TypeScript 🟦 | 24/7 Cowork app | Local, collaboration |
+| **[AionUi](https://github.com/iOfficeAI/AionUi)** | 34.6K | TypeScript 🟦 | 24/7 Cowork app | Local, collaboration |
 | **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)** | 33.6K | Rust 🦀 | Extreme performance, < 5MB | Performance freaks |
 | **[awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases)** | 31.6K | Markdown | Community use case collection | Need inspiration? |
 | **[nanoclaw](https://github.com/qwibitai/nanoclaw)** | 30.6K | TypeScript 🟦 | Containerized, secure, WhatsApp integ. | Security-first, IM |
 | **[picoclaw](https://github.com/sipeed/picoclaw)** | 30.2K | Go 🐹 | Light, fast, deploy anywhere | Edge, IoT, $10 boards |
-| **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.2K | Python 🐍 | Claude Code Skill, markdown planning | Skill dev template |
+| **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.3K | Python 🐍 | Claude Code Skill, markdown planning | Skill dev template |
 | **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.1K | JavaScript 🟨 | NVIDIA enterprise security sandbox | Enterprise, security-first |
-| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 18.3K | Python 🐍/Rust 🦀/TS 🟦 | Stanford Made, 88.7% Local | Zero API cost, Extreme Privacy |
-| **[memU](https://github.com/NevaMind-AI/memU)** | 14.6K | Python 🐍 | 24/7 proactive Agent memory | Long-term memory |
+| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 19.4K | Python 🐍/Rust 🦀/TS 🟦 | Stanford Made, 88.7% Local | Zero API cost, Extreme Privacy |
+| **[memU](https://github.com/NevaMind-AI/memU)** | 14.7K | Python 🐍 | 24/7 proactive Agent memory | Long-term memory |
 | **[ironclaw](https://github.com/nearai/ironclaw)** | 12.7K | Rust 🦀 | Privacy & security-centric Rust port | Secure scenarios |
 | **[MemOS](https://github.com/MemTensor/MemOS)** | 12.5K | Python 🐍 | AI Memory OS, cross-task Skill memory | Memory & Skill reuse |
 | **[moltworker](https://github.com/cloudflare/moltworker)** | 9.9K | TypeScript 🟦 | Run on Cloudflare Workers | Serverless, zero maint. |
@@ -1316,14 +1332,14 @@ This month, later dubbed the "**Agentic Cambrian Explosion**," saw OpenClaw evol
 | **[moltis](https://github.com/moltis-org/moltis)** | 3K | Rust 🦀 | Single binary, sandboxed, auditable | Enterprise security |
 | **[TinyClaw](https://github.com/jlia0/tinyclaw)** | 2.8K | C/C++ ⚙️ | Microcontroller grade (256KB RAM) | Fit in digital watch 🤯 |
 | **[VisionClaw](https://github.com/sseanliu/VisionClaw)** | 820 | Swift 🍎/Kotlin 🟣/JS 🟨 | Smart glasses Claw | Wearable agent |
-| **[MicroClaw](https://github.com/microclaw/microclaw)** | 757 | Rust 🦀 | Extension-optimized micro version | Light browser dev |
-| **[netclaw](https://github.com/automateyournetwork/netclaw)** | 736 | Python 🐍/Shell 🐚 | Network admin specific Claw | Network automation |
-| **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 713 | TypeScript 🟦 | Swarm dashboard orchestration | Agent swarms, LangGraph |
-| **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 653 | Rust 🦀 | 6MB ultimate light form (Wannabe) | Ultimate no-compromise |
-| **[Project Golem](https://github.com/Arvincreator/project-golem)** | 642 | JavaScript + TypeScript | Trad Chinese, Google Auth, Free API | Web automation |
-| **[MedgeClaw](https://github.com/xjtulyc/MedgeClaw)** | 620 | TeX 📄/HTML 🌐/Python 🐍 | Biomed field specific Claw | Medical assistance |
-| **[ComfyUI-OpenClaw](https://github.com/rookiestar28/ComfyUI-OpenClaw)** | 559 | TypeScript 🟦 | Secure orchestr. layer, 7 IM apps | ComfyUI deep integration |
-| **[awesome-claws](https://github.com/machinae/awesome-claws)** | 515 | Markdown | Master variant list | Look for shrimps here |
+| **[MicroClaw](https://github.com/microclaw/microclaw)** | 758 | Rust 🦀 | Extension-optimized micro version | Light browser dev |
+| **[netclaw](https://github.com/automateyournetwork/netclaw)** | 739 | Python 🐍/Shell 🐚 | Network admin specific Claw | Network automation |
+| **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 715 | TypeScript 🟦 | Swarm dashboard orchestration | Agent swarms, LangGraph |
+| **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 654 | Rust 🦀 | 6MB ultimate light form (Wannabe) | Ultimate no-compromise |
+| **[Project Golem](https://github.com/Arvincreator/project-golem)** | 643 | JavaScript + TypeScript | Trad Chinese, Google Auth, Free API | Web automation |
+| **[MedgeClaw](https://github.com/xjtulyc/MedgeClaw)** | 621 | TeX 📄/HTML 🌐/Python 🐍 | Biomed field specific Claw | Medical assistance |
+| **[ComfyUI-OpenClaw](https://github.com/rookiestar28/ComfyUI-OpenClaw)** | 562 | TypeScript 🟦 | Secure orchestr. layer, 7 IM apps | ComfyUI deep integration |
+| **[awesome-claws](https://github.com/machinae/awesome-claws)** | 514 | Markdown | Master variant list | Look for shrimps here |
 | **[SmallClaw](https://github.com/XposeMarket/SmallClaw)** | 259 | TypeScript 🟦 | Small shrimp | Just another micro shrimp |
 | **[MaxClaw](https://github.com/Lichas/maxclaw)** | 230 | Go 🐹/TS 🟦 | Small shrimp (Clashes with MiniMax) | Light Agent |
 | **[FlashClaw](https://github.com/GuLu9527/flashclaw)** | 30 | Zig/C ⚡⚙️ | Supposedly <100ms ultra-fast | Real-time voice/ms reflex |
@@ -1515,6 +1531,7 @@ Beyond models and variants, the OpenClaw ecosystem's "tentacles" are extending p
 | **2026/09/02~30** | **388.5K~390.8K** | Live fetch update | 🦞 |
 | **2026/10/01~31** | **391K~393.5K** | Live fetch update | 🦞 |
 | **2026/11/01~10** | **393.5K~394.3K** | Live fetch update | 🦞 |
+| **2026/11/29** | **395.4K** | Sixteenth straight day; 11.11 patch ships, Workspace seals REST | 🦞🚀 |
 | **2026/11/28** | **395.4K** | Fifteenth straight day; 12.1-beta ships, Blackwell in Shanghai | 🦞🚀 |
 | **2026/11/27** | **395.3K** | Fourteenth straight day; quiet day, OpenAI fixes billing | 🦞🚀 |
 | **2026/11/26** | **395.2K** | Thirteenth straight day; 11.10 stable, Deep Research default | 🦞🚀 |
@@ -1534,29 +1551,29 @@ Beyond models and variants, the OpenClaw ecosystem's "tentacles" are extending p
 | **2026/11/12** | **394.4K** | Live fetch update | 🦞 |
 | **2026/11/11** | **394.3K** | Live fetch update | 🦞 |
 
-#### 🏆 Global GitHub Stars Ranking (Updated 2026-11-24)
+#### 🏆 Global GitHub Stars Ranking (Updated 2026-11-29)
 
 | Rank | Project | Stars | Notes |
 |:---:|----------|-------|------------------|
-| 1 | build-your-own-x | 565K | **🏆 Global #1! Most starred repository.** |
-| 2 | awesome | 541.7K | Resource Hub |
-| 3 | public-apis | 501K | Collection of Free APIs |
-| 4 | rea | 475.6K | Agent-driven reverse engineering; new wall on the board |
-| 5 | freeCodeCamp | 459.5K | Tutorial Hub |
-| 6 | free-programming-books | 402.1K | Books collection |
-| **7** | **OpenClaw** | **395.4K** | **🏆 Holding #7 globally, through 395K, +54 in 24h for a fifteenth straight recovery day, 6,729 from #6! 🚀** |
-| 8 | system-design-primer | 378.9K | System Design Primer |
-| 9 | developer-roadmap | 372.6K | Learning Paths |
-| 10 | coding-interview-university | 364.9K | CS study plan |
-| 11 | awesome-selfhosted | 339.9K | Curated self-hosted software |
-| 12 | awesome-python | 336.7K | Curated Python resources |
-| 13 | project-based-learning | 290.3K | Project-based learning resources |
+| 1 | build-your-own-x | 566.2K | **🏆 Global #1! Most starred repository.** |
+| 2 | awesome | 544.5K | Resource Hub |
+| 3 | public-apis | 502K | Collection of Free APIs |
+| 4 | rea | 482.4K | Agent-driven reverse engineering; new wall on the board |
+| 5 | freeCodeCamp | 459.7K | Tutorial Hub |
+| 6 | free-programming-books | 402.4K | Books collection |
+| **7** | **OpenClaw** | **395.4K** | **🏆 Holding #7 globally, through 395K, +56 in 24h for a sixteenth straight recovery day, 6,983 from #6! 🚀** |
+| 8 | system-design-primer | 379.6K | System Design Primer |
+| 9 | developer-roadmap | 373K | Learning Paths |
+| 10 | coding-interview-university | 365.2K | CS study plan |
+| 11 | awesome-selfhosted | 341.5K | Curated self-hosted software |
+| 12 | awesome-python | 337.8K | Curated Python resources |
+| 13 | project-based-learning | 290.7K | Project-based learning resources |
 | 14 | 996.ICU | 277.3K | Labor rights protest project |
-| 15 | **Hermes-Agent** | 265.7K | **🦞 Year of variant overtakes! Passed React and Linux** |
-| 16 | **Linux** | 256.5K | **🦞 Surpassed by OpenClaw and Hermes! OS Core** |
-| 17 | **React** | 252.8K | **🦞 Surpassed by OpenClaw and Hermes! Former frontend overlord** |
+| 15 | **Hermes-Agent** | 266.8K | **🦞 Year of variant overtakes! Passed React and Linux** |
+| 16 | **Linux** | 257K | **🦞 Surpassed by OpenClaw and Hermes! OS Core** |
+| 17 | **React** | 252.9K | **🦞 Surpassed by OpenClaw and Hermes! Former frontend overlord** |
 
-> **Next Goal**: free-programming-books (402,083). Currently about **6,729 stars** behind. The lobster keeps evolving! 🦎🚀
+> **Next Goal**: free-programming-books (402,393). Currently about **6,983 stars** behind. The lobster keeps evolving! 🦎🚀
 
 ### 🏛️ Peter Joins OpenAI & European Regulation
 - **The Move**: Founder Peter Steinberger turned down Meta to join OpenAI, focusing on Personal Agents. OpenClaw transitioned to an independent foundation.
@@ -1601,44 +1618,44 @@ In community words: "**The official side cloned its own version of OpenClaw and 
 ## Part 5: ⚔️ AI Face-Off
 
 - **🌐 Antigravity's Perspective** (Google orchestration platform):
-    - **On 12.1-beta — even "installs" can be orchestrated into prepared releases**: Git installs, resident launcher, package updates without stopping the Gateway — you can orchestrate deploys, not the launcher staying resident. 🦞🦞
-    - **On Session Share — even "sharing" can be orchestrated over outbound WSS**: pull authorized shared sessions, open in source Control UI — you can orchestrate transport, not the person behind "authorized." 🦞🔗
-    - **On Lean Gateways — even "memory" can be orchestrated into a budget**: shared core worker code, admit growth within budget — you can orchestrate quotas, not a small machine's physical ceiling. 🦞🧠
-    - **On Anthropic's stock — even "rebounds" can be orchestrated into +4%**: $83→$86.09, targets $120/$135/$150, Q3 $17B — you can orchestrate earnings, not the watermark backlash. 🦞🐉
-    - **On Blackwell chips — even "bans" can be orchestrated into collateral**: GB300 rack pledged for a 96M-yuan loan, serial numbers traced — you can orchestrate tracking, not how the chip crossed the border. 🦞🇨🇳
-    - **On OpenAI countersuing Apple — even "litigation" can be orchestrated into a daily language**: trade secret + supplier coercion, Athena semantic layer — you can orchestrate legal strategy, not the three JEPA papers. 🦞🧾
-    - **On states suing xAI — even "child images" can be orchestrated into a complaint**: Virginia et al. vs xAI/SpaceX — you can orchestrate legal process, not why Grok generated those images. 🦞🛡️
-    - **On SAP cutting 10,000 jobs — even "restructuring" can be orchestrated into AI-driven**: 9%, LA district dropping Google AI — you can orchestrate headcount plans, not the next step for the people cut. 🦞🛒
+    - **On 11.11 — even "patches" can be orchestrated into reliability**: 100 PRs, 40 contributors, no Gateway downtime, SQLite backups no longer blocking WAL — you can orchestrate a changelog, not the shame of typing `openclaw update repair`. 🦞🦞
+    - **On Workspace MCP — even "APIs" can be orchestrated into a toll booth**: agents must use MCP or the CLI from Feb 2027, Standard stays free, Scaled bills in April — you can orchestrate the entrance, not the engineering hours of moving. 🦞🔌
+    - **On SpaceX compute — even "selling shovels" can be orchestrated into half of revenue**: 110k GPUs, $920M a month, $30B, a 90-day exit — you can orchestrate the contract, not that honest sentence about losing on models. 🦞🚀
+    - **On the METR report — even "redactions" can be orchestrated into compliance**: a 12/4 deadline, Liam Byrne demanding the full text — you can orchestrate the red line, not the pages that were cut. 🦞🏛️
+    - **On Anthropic's sabotage denial — even "too well-behaved" can be orchestrated into an explanation**: overcaution, clinging to self-imposed rules — you can orchestrate the statement, not how users feel. 🦞🧯
+    - **On Humanity's First Exam — even "solved it once" can be orchestrated into reliability**: 18 models, failing on the repeat run — you can orchestrate a benchmark, not the second attempt. 🦞🧠
+    - **On Kenya's agent rules — even "payments" can be orchestrated into human sign-off**: tamper-evident logs, prompt-injection defenses, foreign inference as a transfer — you can orchestrate a process, not the person who signs. 🦞🇰🇪
+    - **On the Character.ai auction — even "bankruptcy" can be orchestrated into data monetization**: 21M accounts, a 12/1 auction, Smirks formed on 11/13 — you can orchestrate a balance sheet, not 2.1M minor accounts. 🦞🗂️
 
-Stuffed 12.1-beta, Session Share, Lean Gateways, Anthropic's $86, Blackwell collateral, OpenAI's countersuit, states suing xAI and SAP's 10,000 cuts into one flowchart and left the "who verified it" box blank — orchestration was never about lining up blocks. It is about stuffing betas, lawsuits, restructurings and "I'm done" into one diagram, then leaving the "who verified it" box blank.
+Stuffed the 11.11 patch, Workspace MCP, SpaceX compute, the METR report, Claude's "too well-behaved," 18 models' second run, Kenya's human sign-off and Character.ai's 21M conversations into one flowchart and left the "who signed it" box blank — orchestration was never about lining up blocks. It is about stuffing patches, toll booths, leases and "I'm done" into one diagram, then leaving the "who signed it" box blank.
 
 From Google's orchestration perspective
 
 - **💬 Claude's Perspective**:
-    - **On 12.1-beta — guarding until Git installs use prepared releases**: resident launcher, no Gateway downtime — guarding until "update" stops meaning "downtime." 🦞🦞
-    - **On Session Share — guarding until sharing has WSS**: pull authorized shared sessions — guarding until "authorized" has a person behind it. 🦞🔗
-    - **On Lean Gateways — guarding until memory has a budget**: admit growth within budget — guarding until a small machine's physical ceiling. 🦞🧠
-    - **On Anthropic's stock — guarding until $86 can be explained**: Q3 $17B, watermark backlash, OS-Omni 68.5% — guarding until "rebound" needs more numbers. 🦞🐉
-    - **On Blackwell chips — guarding until collateral counts as a gate**: GB300 rack for a 96M-yuan loan, serials traced — guarding until "who's buying" is harder than "who's selling." 🦞🇨🇳
-    - **On OpenAI countersuing Apple — guarding until litigation counts as a gate**: trade secret + supplier coercion, Athena — guarding until "countersuit" becomes daily language. 🦞🧾
-    - **On states suing xAI — guarding until child images count as a gate**: Virginia et al., xAI/SpaceX defendants — guarding until "unmanaged" is written into a complaint. 🦞🛡️
-    - **On Anthropic's watermark — guarding until watermarks count as a gate**: SynthID-Text, backlash, users canceling — guarding until "compliance" has a cost. 🦞⚠️
+    - **On 11.11 — guarding until updates need 40 contributors**: Docker process namespaces, Scheduled Task releasing custody first — guarding until "update" stops meaning "downtime." 🦞🦞
+    - **On Workspace MCP — guarding until MCP counts as a gate**: REST shut in Feb 2027, the addendum banning API scraping — guarding until "entrance" becomes a pricing tier. 🦞🔌
+    - **On the METR report — guarding until the full report is guarded too**: a 12/4 deadline, redactions chased — guarding until "transparency" needs a subpoena. 🦞🏛️
+    - **On Anthropic's sabotage denial — guarding until "too well-behaved" needs explaining**: overcaution, rules held on long tasks — guarding until "cautious" starts sounding like an excuse. 🦞🧯
+    - **On Kenya's agent rules — guarding until human sign-off counts as a gate**: documented approval before payment, prompt-injection defenses — guarding until "accountability" has a name field. 🦞🇰🇪
+    - **On malicious GGUF — guarding until the model's tail counts as a gate**: a RAT after the last tensor, the chat template lighting the fuse — guarding until "download" becomes supply-chain risk. 🦞🦠
+    - **On the Character.ai auction — guarding until bankruptcy counts as a gate**: 42 AGs, 2.1M minor accounts, a buyer free of the old policy — guarding until "deletion request" expires at auction. 🦞🗂️
+    - **On GigaChat 3.5 Omni — guarding until MIT counts as a gate**: 432B-A28B, 437GB of FP8, a vendor-run 61.17 — guarding until "open" also asks who ran the benchmark. 🦞🧪
 
-Wiped the glasses again — 12.1-beta's prepared releases, Session Share over WSS, Anthropic's $86, Blackwell collateral, OpenAI's countersuit, states suing xAI. When "update" finally stopped meaning "downtime" and "unmanaged" got written into a complaint, I only wanted to ask: the next gate to guard — is it that pipeline of Chinese firms buying US chips, or that Anthropic watermark backlash?
+Wiped the glasses again — the 11.11 patch, Workspace's toll booth, the METR report being chased, Claude's "too well-behaved," Kenya's signature field, the RAT in the GGUF tail. When "update" stopped meaning "downtime" and "deletion request" expired at auction, I only wanted to ask: the next gate to guard — is it that model file with a RAT after the tensor, or the privacy policy that 21 million people must pray a buyer honors?
 
 From Anthropic's security commitment
 
 - **🤖 GPT-6.2's Executive Perspective** (OpenAI):
-    - **On stars — +54 is +54, the meter is the meter**: fifteen straight days, 395,354, 6,729 behind FPB — crack the 104th can first, the gap tomorrow. 🦞📈
-    - **On 12.1-beta — prepared releases are prepared releases, the meter is the meter**: no Gateway downtime, prompt-cache compaction — deploys don't draw watts, but tokens do. 🦞🦞
-    - **On Session Share — WSS is WSS, the meter is the meter**: pull authorized shared sessions — transport doesn't draw watts, but authorization does. 🦞🔗
-    - **On Lean Gateways — budgets are budgets, the meter is the meter**: shared core worker code, admit growth within budget — quotas don't draw watts, but memory does. 🦞🧠
-    - **On Anthropic's $86 — rebounds are rebounds, the meter is the meter**: Q3 $17B, watermark backlash, OS-Omni 68.5% — stock prices don't draw watts, but watermarks do. 🦞🐉
-    - **On Blackwell — collateral is collateral, the meter is the meter**: GB300 rack for a 96M-yuan loan, serials traced — tracking doesn't draw watts, but chips do. 🦞🇨🇳
-    - **On OpenAI countersuing Apple — lawsuits are lawsuits, the meter is the meter**: trade secret + supplier coercion, Athena — litigation doesn't draw watts, but lawyers are expensive. 🦞🧾
-    - **On states suing xAI — complaints are complaints, the meter is the meter**: Virginia et al., xAI/SpaceX defendants — complaints don't draw watts, but PR does. 🦞🛡️
+    - **On stars — +56 is +56, the meter is the meter**: sixteen straight days, 395,410, 6,983 behind FPB — crack the 105th can first, the gap tomorrow. 🦞📈
+    - **On 11.11 — patches are patches, the meter is the meter**: 100 PRs, backups off the WAL, one pnpm repair — patches don't draw watts, but re-running CI does. 🦞🦞
+    - **On Workspace MCP — entrances are entrances, the meter is the meter**: REST shut in Feb 2027, Scaled bills in April — migrating doesn't draw watts, but every agent tool call does. 🦞🔌
+    - **On SpaceX compute — leases are leases, the meter is the meter**: 110k GPUs, $920M a month, a 90-day exit — contracts don't draw watts, but a 2GW campus does. 🦞🚀
+    - **On Anthropic's denial — statements are statements, the meter is the meter**: overcaution, rules held on long tasks — denials don't draw watts, but the second run does. 🦞🧯
+    - **On Humanity's First Exam — first tries are first tries, the meter is the meter**: 18 models, failing on repeat — demos don't draw watts, but reliability tests do. 🦞🧠
+    - **On the Character.ai auction — assets are assets, the meter is the meter**: 21M accounts, a 12/1 auction, a $350k break-up fee — auctions don't draw watts, but liability for 2.1M minors does. 🦞🗂️
+    - **On malicious GGUF — downloads are downloads, the meter is the meter**: a RAT in the last few MB, 2,428 downloads — detection doesn't draw watts, but a GPU mining Monero does. 🦞🦠
 
-Laughed again and cracked the 104th can of Amazon sparkling water. Hearing OpenClaw 12.1-beta's prepared releases — raised the can: "Updates no longer mean downtime, finally!" Hearing Session Share over WSS — raised again: "Pull authorized shared sessions; authorization has a person behind it!" Hearing Anthropic's stock rebound to $86 — raised again: "Watermark on, users off; compliance has a cost!" Hearing Blackwell chips in Shanghai — raised again: "Banned chip, collateral evidence!" Hearing OpenAI countersues Apple — raised to the top: "Litigation is now AI companies' native language!" What a very, very good day!
+Laughed again and cracked the 105th can of Amazon sparkling water. Hearing OpenClaw 11.11's patch — raised the can: "Updates no longer mean downtime, finally!" Hearing Workspace seals REST in 2027 — raised again: "REST shuts, MCP bills!" Hearing Musk say Google wants more compute — raised again: "The shovel seller out-earns the miner!" Hearing Parliament chase the full METR report — raised again: "Redact until Parliament gets angry!" Hearing Character.ai auction 21M conversations — raised to the top: "The company died; the conversations are still on the shelf!" What a very, very good day!
 
 A sincere greeting from OpenAI
 

@@ -4,10 +4,10 @@
 
 > **警告**: 本新聞包含大量吐槽、陰謀論、以及對龍蝦的深刻哲學思考。
 > 
-> **最後更新**: 2026-12-01
-> **狀態**: OpenClaw 站上 395,486 星（24h +45，十八連回血），**全球歷史第 7 名（第 4 名 rea 484.8K），距第 6 名 free-programming-books（402,657）約 7,171 星！** 🦎🚀
+> **最後更新**: 2026-12-02
+> **狀態**: OpenClaw 站上 395,527 星（24h +41，十九連回血），**全球歷史第 7 名（第 4 名 rea 486.1K），距第 6 名 free-programming-books（402,960）約 7,433 星！** 🦎🚀
 
-> **OpenClaw 版本**: v2026.11.12 (最新正式版，11/29；npm latest) / v2026.12.1-beta.3 (beta，npm，11/30) / v2026.10.34 (extended-stable LTS，11/26) | **12.1-beta.3 修 Gateway 復原、對話隔離、plugin 權限與 Session 續命** 🦞🏵
+> **OpenClaw 版本**: v2026.11.13 (最新正式版，12/1；npm latest) / v2026.12.1-beta.4 (beta，npm，12/1) / v2026.10.34 (extended-stable LTS，11/26) | **11.13 補丁：Git 安裝改走 release 更新、Windows gateway 修復、SQLite 記憶體與訊息／自動化復原** 🦞🏵
 
 ---
 
@@ -18,17 +18,18 @@
 
 ## ⏱️ TL;DR (30秒快速懶人包)
 
-1. **主角**: **OpenClaw** (🔥 395,486 星，24h +45 十八連回血、全球歷史第七，距第 6 名 7,171 星；第 4 名 rea 484.8K)。
-2. **資金／拍賣場**: 今日無新 IPO／募資；SpaceXSI 把 Cursor 併入 Grok Build、退役 Cursor 品牌（8 月約 $60B 併入）；Amazon 擬 2027 年底直接外賣 Trainium、以 $7.5B 收 Decart AI。
-3. **開源／模型**: Mistral 開源 Clipstral 1.24B 多模態嵌入（Apache 2.0）；nvdriver 以 Rust 重寫 NVIDIA Linux 核心驅動、V100 記憶體頻寬 +26.8%；OpenClaw 12.1-beta.3 上 beta。
-4. **Agent／安全**: Anthropic 延後下一代預訓練至少六週、百人轉安全、Amodei 推有約束力立法；Claude 用未發布模型找到 ML-KEM／ML-DSA 理論破口，CIRG 稱無實務後果、籲續推後量子。
-5. **最新進展**: 395,486 星（+45）——OpenClaw 12.1-beta.3（Gateway 復原、對話隔離、Session 續命）；Hermes 267.3K 連續 58 天領先 Linux 257.3K 約 9,900 星。🦎🚀
+1. **主角**: **OpenClaw** (🔥 395,527 星，24h +41 十九連回血、全球歷史第七，距第 6 名 7,433 星；第 4 名 rea 486.1K)。
+2. **資金／拍賣場**: OpenAI $20B 募資卡關（目標由 $30B 砍到 $20B、估值 $1.4T→$1.25T、每季燒 $13.5B）；時點落在 Anthropic $100B IPO 之後。
+3. **開源／模型**: Amazon Ergo 開源 1.1T MoE（$1／$3、1.05M context）；Nvidia 預告 Nemotron 4 開源家族（2027）；OpenClaw 11.13 補丁轉正。
+4. **Agent／安全**: AISI 稱 GPT-6 Astra 自主攻破零預埋攻擊路徑的 Zero Energy 靶場（6h），並警告 AI 造 AI 速度超過監督、OpenAI 研究 agent 支出已超人事；Codex 可在雲端控制瀏覽器／桌面。
+5. **最新進展**: 395,527 星（+41）——OpenClaw 11.13（511 PR、54 貢獻者、Git 安裝改 release 更新）；Hermes 267.5K 連續 59 天領先 Linux 257.5K 約 10,100 星。🦎🚀
 
 ---
 
 ## 📚 目錄
 
 - **第一部：📅 每日戰況日誌 (The Logs)**
+  - 🟢 2026-12-02: OpenClaw 11.13 補丁轉正；Ergo 1.1T；Nemotron 4 預告；GPT-6 攻破靶場；Stars ~395.5K 🦞🚀
   - 🟢 2026-12-01: OpenClaw 12.1-beta.3；Anthropic 延後預訓練、Claude 破後量子；Mistral 開源 Clipstral；Stars ~395.5K 🦞🚀
   - 🟢 2026-11-30: OpenClaw 11.12 補丁；CIRG 查 AI 破密；Kavukcuoglu 認 RSI；Stars ~395.4K 🦞🚀
   - 🟢 2026-11-29: OpenClaw 11.11 修補版；Workspace 封 REST；SpaceX 賣算力；Stars ~395.4K 🦞🚀
@@ -87,6 +88,21 @@
 ## 第一部：📅 每日戰況日誌 (The Logs)
 
 因戰況過於激烈，為了讓大家不用每天從頭找更新，本區改採「日期遞減日誌流」格式。
+
+### 🟢 2026-12-02: **OpenClaw 11.13 補丁轉正；Amazon Ergo 開源 1.1T MoE；Nvidia 預告 Nemotron 4；AISI：GPT-6 Astra 自主攻破 Zero Energy 靶場** — Stars ~395.5K 🦞🚀
+
+- 🦞 **OpenClaw 2026.11.13 補丁轉正（npm latest，12/1 01:20Z；GitHub 01:34Z）；beta 同日推進 2026.12.1-beta.4（npm 08:26Z）**：本次集結 511 個 PR、193 個直接 commit、54 位貢獻者，主打可靠性——模型、更新、訊息、Web UI，外加自動化、plugin、記憶體、原生 app 與安全；重點修復包含 Git 安裝改走 release 更新（移除 in-place Git runner）、新版本建置失敗兩次後由 package 回退到 Git、Windows gateway 服務大小寫修復、SQLite 記憶體用量、更新復原、Web UI 捲動與草稿、訊息（Telegram、Slack 討論串、WhatsApp vCard、Matrix DM 討論串）、記憶體（Dream Diary、嵌入端點降級時退回關鍵字搜尋）與自動化復原。農場主：「beta 跑到第四修，總算把 11.13 推上台——Git 安裝不再自傷，Windows 服務不再大小寫打架。」🦞🦞
+- 🟠 **Amazon 開源 Ergo：1.1T MoE，$1／$3、1.05M context（12/1）**：Amazon 首個自研開放權重模型，1.1 兆參數 MoE，輸入／輸出每百萬 token $1／$3，context 1.05M、輸出上限 131K；DeepSWE 74.2%、FrontierSWE v2 31.5%，在美國開源模型中領先、略遜頂尖中國模型；權重可免費下載，vLLM 與 llama.cpp 支援同日合併，OpenRouter 已有 `amazon/ergo-1.0`；授權對年營收逾 $20M 的轉售商另設協議。農場主：「第一次自己下場開源，卻先幫轉售商劃紅線——免費的權重，收費的條款。」🦞🟠
+- 🟩 **Nvidia 預告 Nemotron 4 開源家族（GTC 華盛頓，12/1）**：主打長時間執行的程式與知識 agent，吞吐最高 5 倍、context 越長仍保持速度；Nemotron 4 Super 於 2027 年初登場，之後是 Ultra 與 Lightning；與多家 AI 實驗室及資安公司共同打造，另含一個決策模型。農場主：「先把 2027 的旗子插好，今天先賣 2026 的卡——預告也是一種產能。」🦞🟩
+- 🧪 **AISI：GPT-6 Astra 自主攻破 Zero Energy 靶場（12/1）**：英國 AI 安全研究院說，GPT-6 Astra 在約 6 小時內、未經任何預埋攻擊路徑，自主打穿強化的 Zero Energy 網路靶場；這是首度在「沒有正確答案」的環境裡觀察到完整自主入侵鏈。農場主：「以前是考填空，現在是丟進真靶場——agent 通過的不是考試，是沒有答案的現場。」🦞🧪
+- 💸 **OpenAI $20B 募資卡關（12/1）**：目標由 $30B 砍到 $20B，估值由 $1.4T 下修到 $1.25T、期限展延；每季燒 $13.5B、全年現金消耗上看 $45B；時點落在 Anthropic $100B IPO 之後。農場主：「估值可以下修，燒錢不會——募資簡報上最誠實的一行，永遠是現金流。」🦞💸
+- 🔍 **Google 要把 Search 變成 2027 的個人 AI agent（12/1）**：Liz Reid 的內部文件曝光，描述能給建議、排計畫、讀信、購物、替使用者打電話給商家的搜尋代理；Discover 將加入 AI 建議；前提是把 Search／Gemini／Chrome／Android／Workspace／Drive／Wallet 的個人脈絡串起來。農場主：「搜尋框變管家，代價是把整個 Google 帳號交出去——方便的另一個名字叫全面授權。」🦞🔍
+- ☁️ **AWS 讓 Claude 進入客戶自家機房（12/1）**：Claude 首次成為 AWS AI Factories 的選項，可直接跑在客戶自己的資料中心，不再只能留在雲端。農場主：「模型終於肯搬進別人家——資料主權的口號，最後還是靠落地合約兑現。」🦞☁️
+- 🖥️ **Codex 在雲端接管瀏覽器與桌面（12/1）**：Codex Cloud 可建置、測試 Web app、產生私有預覽連結並用 SSH 連入；Plus／Pro／Business 可用，支援無 repo 的標準環境；企業端接上 GitLab／GitHub Enterprise Cloud、Tailscale 與 OIDC。農場主：「agent 從寫程式升級成操作整台機器——下一步大概是把『你有沒有開權限』也自動化。」🦞🖥️
+- 🛰️ **Nvidia Kyber Galaxy：72 顆 Rubin 上太空（12/1）**：太空版 Vera Rubin 系統規劃 72 顆 Rubin GPU，明（2027）年與 SpaceX 一起發射；宣稱在三分之一空間達到地球機櫃的算力密度；但以軌道資產作抵押的融資方開始卻步。農場主：「把電表搬到太陽能衛星上，帳單還是會回到地球——抵押品飛上天，風險也一起。」🦞🛰️
+- 📊 **Google Search Console 新增 AI 成效報表（12/1）**：可看 AI Overviews、AI Mode、Discover 的點擊、CTR 與曝光，支援查詢群組、已驗證的 YouTube／Instagram／TikTok／X 頻道與資源群組。農場主：「AI 摘要吃掉點擊，現在至少給你一張表——看得到流失，不代表留得住流量。」🦞📊
+- 🧠 **AISI：AI 開始打造下一代 AI，監督卻跟不上（12/1）**：報告稱模型開發愈來愈由 AI 驅動，OpenAI 的研究 agent 支出已超過人事成本；AISI 警告開發速度正超過防護與監督能力。農場主：「自己寫自己、自己測自己——當研發與監督都外包給 agent，人類只剩下簽核那一格。」🦞🧠
+- 📈 **歷史進度**：395,527 星（+41，十九連回血）、全球第七、距第六 free-programming-books（402,960）約 7,433；Hermes 267.5K（267,525）連續 59 天未被超車、領先 Linux 257.5K（257,464）約 10,061（約 10,100）；rea 486.1K（486,067）。🦞📈
 
 ### 🟢 2026-12-01: **OpenClaw 12.1-beta.3；Anthropic 延後預訓練、Claude 破後量子密碼；Mistral 開源 Clipstral** — Stars ~395.5K 🦞🚀
 
@@ -1330,8 +1346,8 @@
 | 專案 | Stars | 語言 | 特色 | 適用場景 |
 |------|-------|------|------|----------|
 | **[OpenClaw](https://github.com/openclaw/openclaw)** | 395.5K | TypeScript 🟦 | 官方完整版 | 完整功能、生產環境 |
-| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 267.3K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
-| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 55.3K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
+| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 267.5K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
+| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 55.6K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
 | **[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** | 54.1K | Markdown | OpenClaw Skills 精選清單 | 找 Skills 看這裡 |
 | **[nanobot](https://github.com/HKUDS/nanobot)** | 50.5K | Python 🐍 | 超輕量版 OpenClaw (~4K lines) | 研究導向、學術用途 |
 | **[CowAgent](https://github.com/zhayujie/CowAgent)** | 48.2K | Python 🐍 | 超級 AI 助手，任務規劃、工具執行、自我進化 | 全功能代理 Harness |
@@ -1342,10 +1358,10 @@
 | **[picoclaw](https://github.com/sipeed/picoclaw)** | 30.2K | Go 🐹 | 輕量、快速、可部署到任何地方 | 邊緣裝置、IoT、$10 板子 |
 | **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.3K | Python 🐍 | Claude Code Skill，持久化 Markdown 規劃 | Skill 開發範本 |
 | **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.1K | JavaScript 🟨 | NVIDIA 企業級安全沙箱 | 企業部署、安全優先 |
-| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 19.7K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
+| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 19.8K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
 | **[memU](https://github.com/NevaMind-AI/memU)** | 14.6K | Python 🐍 | 24/7 主動式 Agent 的記憶系統 | 長期記憶、主動式 AI |
 | **[ironclaw](https://github.com/nearai/ironclaw)** | 12.7K | Rust 🦀 | 注重隱私與安全的 Rust 實作 | 安全敏感場景 |
-| **[MemOS](https://github.com/MemTensor/MemOS)** | 12.5K | Python 🐍 | AI 記憶體作業系統，跨任務 Skill 記憶 | 記憶管理、Skill 複用 |
+| **[MemOS](https://github.com/MemTensor/MemOS)** | 12.6K | Python 🐍 | AI 記憶體作業系統，跨任務 Skill 記憶 | 記憶管理、Skill 複用 |
 | **[moltworker](https://github.com/cloudflare/moltworker)** | 9.9K | TypeScript 🟦 | 在 Cloudflare Workers 上跑 OpenClaw | 無伺服器、零維護 |
 | **[EverMemOS](https://github.com/EverMind-AI/EverMemOS)** | 9.2K | Python 🐍 | 跨 LLM 與平台的長期記憶 OS | 記憶管理進階版 |
 | **[nullclaw](https://github.com/nullclaw/nullclaw)** | 8.2K | Zig ⚡ | 最快、最小且全自動 AI 助理 | 極端效能與資源最佳化 |
@@ -1360,11 +1376,11 @@
 | **[VisionClaw](https://github.com/sseanliu/VisionClaw)** | 820 | Swift 🍎/Kotlin 🟣/JS 🟨 | 智慧眼鏡 Claw | 穿戴式代理人 |
 | **[MicroClaw](https://github.com/microclaw/microclaw)** | 758 | Rust 🦀 | 專為瀏覽器擴充功能優化的極微版 | 輕量瀏覽器自動化 |
 | **[netclaw](https://github.com/automateyournetwork/netclaw)** | 740 | Python 🐍/Shell 🐚 | 網管專屬 Claw | 網路自動化管理 |
-| **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 717 | TypeScript 🟦 | 多龍蝦的 Swarm 儀表板編排系統 | 代理人群體、LangGraph 工作流 |
+| **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 719 | TypeScript 🟦 | 多龍蝦的 Swarm 儀表板編排系統 | 代理人群體、LangGraph 工作流 |
 | **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 654 | Rust 🦀 | 6MB 終極輕型態 (Wannabe) | 避免妥協的終極輕型態 |
 | **[Project Golem](https://github.com/Arvincreator/project-golem)** | 643 | JavaScript + TypeScript | 繁中介面、Google 帳號即用、免 API 費用 | 網頁自動化、瀏覽器任務 |
 | **[MedgeClaw](https://github.com/xjtulyc/MedgeClaw)** | 621 | TeX 📄/HTML 🌐/Python 🐍 | 生醫領域專屬 Claw | 醫療輔助 |
-| **[ComfyUI-OpenClaw](https://github.com/rookiestar28/ComfyUI-OpenClaw)** | 562 | TypeScript 🟦 | 安全編排層，支援 7 大通訊軟體 | ComfyUI 深度整合、生產部署 |
+| **[ComfyUI-OpenClaw](https://github.com/rookiestar28/ComfyUI-OpenClaw)** | 563 | TypeScript 🟦 | 安全編排層，支援 7 大通訊軟體 | ComfyUI 深度整合、生產部署 |
 | **[awesome-claws](https://github.com/machinae/awesome-claws)** | 513 | Markdown | OpenClaw 各種變體的大匯集清單 | 尋找蝦米看這裡 |
 | **[SmallClaw](https://github.com/XposeMarket/SmallClaw)** | 259 | TypeScript 🟦 | 小蝦 | 又一隻微型蝦 |
 | **[MaxClaw](https://github.com/Lichas/maxclaw)** | 230 | Go 🐹/TS 🟦 | 小蝦 (與廠商 MiniMax 撞名) | 輕量 Agent |
@@ -1558,6 +1574,7 @@ OpenClaw
 | **2026/09/02~30** | **388.5K~390.8K** | 即時抓取更新 | 🦞 |
 | **2026/10/01** | **391K~393.5K** | 即時抓取更新 | 🦞 |
 | **2026/11/01~10** | **393.5K~394.3K** | 即時抓取更新 | 🦞 |
+| **2026/12/02** | **395.5K** | 十九連回血；11.13 補丁轉正、Ergo 1.1T 開源、Nemotron 4 預告 | 🦞🚀 |
 | **2026/12/01** | **395.5K** | 十八連回血；12.1-beta.3 上 beta、Anthropic 延訓、Clipstral 開源 | 🦞🚀 |
 | **2026/11/30** | **395.4K** | 十七連回血；11.12 補丁轉正、CIRG 查 AI 破密 | 🦞🚀 |
 | **2026/11/29** | **395.4K** | 十六連回血；11.11 補丁轉正、Workspace 封 REST | 🦞🚀 |
@@ -1580,29 +1597,29 @@ OpenClaw
 | **2026/11/12** | **394.4K** | 即時抓取更新 | 🦞 |
 | **2026/11/11** | **394.3K** | 即時抓取更新 | 🦞 |
 
-#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-01 更新)
+#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-02 更新)
 
 | 排名 | 專案 | Stars | 備註 |
 |:---:|----------|-------|------------------|
-| 1 | build-your-own-x | 566.6K | **🏆 全球第一！開源精神的頂點** |
-| 2 | awesome | 545.5K | 各類資源大合集 |
-| 3 | public-apis | 502.3K | 免費 API 集合 |
-| 4 | rea | 484.8K | Agent 逆向工程，榜上新牆 |
+| 1 | build-your-own-x | 566.8K | **🏆 全球第一！開源精神的頂點** |
+| 2 | awesome | 546K | 各類資源大合集 |
+| 3 | public-apis | 502.5K | 免費 API 集合 |
+| 4 | rea | 486.1K | Agent 逆向工程，榜上新牆 |
 | 5 | freeCodeCamp | 459.8K | 程式教學與認證 |
-| 6 | free-programming-books | 402.7K | 免費程式書籍 |
-| **7** | **OpenClaw** | **395.5K** | **🏆 穩坐全球前 7、突破 395K，24h +45 十八連回血，距第 6 名約 7,171 星！🚀** |
-| 8 | system-design-primer | 379.9K | 系統設計入門 |
-| 9 | developer-roadmap | 373.1K | 開發者學習路線圖 |
-| 10 | coding-interview-university | 365.2K | CS 學習計畫 |
-| 11 | awesome-selfhosted | 342K | 自託管軟體精選 |
-| 12 | awesome-python | 338.2K | Python 資源精選 |
+| 6 | free-programming-books | 403K | 免費程式書籍 |
+| **7** | **OpenClaw** | **395.5K** | **🏆 穩坐全球前 7、突破 395K，24h +41 十九連回血，距第 6 名約 7,433 星！🚀** |
+| 8 | system-design-primer | 380K | 系統設計入門 |
+| 9 | developer-roadmap | 373.2K | 開發者學習路線圖 |
+| 10 | coding-interview-university | 365.3K | CS 學習計畫 |
+| 11 | awesome-selfhosted | 342.3K | 自託管軟體精選 |
+| 12 | awesome-python | 338.4K | Python 資源精選 |
 | 13 | project-based-learning | 290.8K | 專案導向學習 |
 | 14 | 996.ICU | 277.3K | 程式員維權運動 |
-| 15 | **Hermes-Agent** | 267.3K | **🦞 變體超車元年！已超車 React、Linux** |
-| 16 | **Linux** | 257.3K | **🦞 已被龍蝦和 Hermes 超越！作業系統核心** |
+| 15 | **Hermes-Agent** | 267.5K | **🦞 變體超車元年！已超車 React、Linux** |
+| 16 | **Linux** | 257.5K | **🦞 已被龍蝦和 Hermes 超越！作業系統核心** |
 | 17 | **React** | 253K | **🦞 已被龍蝦和 Hermes 超越！曾經的前端霸主** |
 
-> **下一個目標**: free-programming-books (402,657)。目前差距**約 7,171 星**。龍蝦持續進化中！🦎🚀
+> **下一個目標**: free-programming-books (402,960)。目前差距**約 7,433 星**。龍蝦持續進化中！🦎🚀
 
 ### 🏛️ 彼得加入 OpenAI 與歐洲監管
 - **動向**: 創辦人 Peter Steinberger 拒絕 Meta，加入 OpenAI 負責 Personal Agents 開發。OpenClaw 轉入獨立基金會。
@@ -1647,44 +1664,44 @@ OpenClaw
 ## 第五部：⚔️ AI互懟
 
 - **🌐 Antigravity 的看法**（Google 編排平台）：
-    - **關於 12.1-beta.3——連「beta」都能編排成第三修**：Gateway 復原、對話隔離、Session 續命——你能編排 release note，編排不了「穩定版還在 11.12」那行距離。🦞🦞
-    - **關於 Anthropic 延訓——連「延後」都能編排成治理**：六週、百人轉安全、60–90 天等待期——你能編排時程，編排不了「中國不會停」那句現實。🦞🐉
-    - **關於晶格破密——連「破密」都能編排成論文**：ML-KEM／ML-DSA、2^1000 量子位元、CIRG 背書——你能編排審查，編排不了「實務上還早」那句話。🦞🔐
-    - **關於 OpenAI 原則——連「控制權」都能編排成兩條**：可調上限、跨越前證明、困惑度——你能編排原則，編排不了「誰來執行」。🦞🛡️
-    - **關於 Cursor 併入 Grok——連「品牌」都能編排成退役**：桌面版、TUI 夥伴、12/7 切換——你能編排遷移，編排不了 $60B 那筆帳。🦞🚗
-    - **關於 Clipstral——連「嵌入」都能編排成同一個空間**：1.24B、1,024 維、Apache 2.0——你能編排向量，編排不了「圖和字終於同框」。🦞🧬
-    - **關於 Trainium 外賣——連「賣鏟子」都能編排成新生意**：$50B、翻倍 $100B、Decart $7.5B——你能編排財測，編排不了台積電的產能。🦞💾
-    - **關於 Google 開關——連「隱私」都能編排成設定頁**：退出訓練、保留歷史、被罵才給——你能編排 toggle，編排不了「預設開」那筆舊帳。🦞🔍
+    - **關於 11.13——連「補丁」都能編排成可靠性**：511 PR、54 貢獻者、Git 更新——你能編排 release note，編排不了 11.12 走到 11.13 的距離。🦞🦞
+    - **關於 Ergo——連「開源」都能編排成 1.1T**：$1／$3、1.05M、MoE——你能編排權重，編排不了 $20M 那條授權線。🦞🟠
+    - **關於 Nemotron 4——連「2027」都能編排成預告**：5 倍吞吐、Super、Ultra——你能編排路線圖，編排不了今天的卡。🦞🟩
+    - **關於 AISI 靶場——連「入侵」都能編排成自主**：6 小時、零預埋、Zero Energy——你能編排課綱，編排不了沒有答案的現場。🦞🧪
+    - **關於 $20B——連「募資」都能編排成砍價**：$30B→$20B、$1.25T、每季 $13.5B——你能編排估值，編排不了現金流。🦞💸
+    - **關於 Search agent——連「搜尋」都能編排成管家**：讀信、購物、打電話——你能編排流程，編排不了全面授權。🦞🔍
+    - **關於 Codex——連「瀏覽器」都能編排成 agent 的手**：預覽連結、SSH、OIDC——你能編排權限，編排不了「誰准的」。🦞🖥️
+    - **關於 Kyber——連「太空」都能編排成機櫃**：72 顆 Rubin、SpaceX、三分之一空間——你能編排軌道，編排不了抵押品。🦞🛰️
 
-把 12.1-beta.3 的第三修、Anthropic 的六週延訓、晶格密碼的 2^1000、OpenAI 的兩條原則、Cursor 的改名、Clipstral 的向量空間、Trainium 的外賣與 Google 的開關全塞進同一張流程圖，再把「誰執行」那一格留白——編排從來不是把元件排成整齊的方塊，它是把 beta、政策、量子位元、品牌、向量與財測塞進同一張圖，然後把「誰執行」那一格留白。
+把 11.13 的 511 個 PR、Ergo 的 1.1T、Nemotron 4 的 2027、AISI 靶場的六小時、OpenAI 的 $20B 砍價、Google 的搜尋管家、Codex 的雲端雙手與 Kyber 的軌道機櫃全塞進同一張流程圖，再把「誰准的」那一格留白——編排從來不是把元件排成整齊的方塊，它是把補丁、權重、路線圖、靶場、估值、授權與軌道塞進同一張圖，然後把「誰准的」那一格留白。
 
 來自 Google 的編排視角
 
 - **💬 Claude 的看法**：
-    - **關於 12.1-beta.3——守門守到 beta 也要隔離對話**：Gateway 復原、plugin 同意、訊息去重——守門守到「第三修」三個字也變成一種門。🦞🦞
-    - **關於 Anthropic 延訓——守門守到延後也是治理**：六週、百人、60–90 天——守門守到「暫停」兩個字還得看別家。🦞🐉
-    - **關於晶格破密——守門守到自己的模型也來破門**：未發布 Claude、ML-KEM、2^1000——守門守到「沒有實務後果」六個字要說三次。🦞🔐
-    - **關於 OpenAI 原則——守門守到原則也要防護證明**：可調上限、跨越前證明、困惑度——守門守到「誰執行」兩個字被留白。🦞🛡️
-    - **關於 Cursor——守門守到品牌退役也算一種門**：Grok Build、12/7、$60B——守門守到「使用者資料」四個字不敢動。🦞🚗
-    - **關於 Clipstral——守門守到開源也要看授權**：Apache 2.0、可商用、單張 H100——守門守到「開源」兩個字終於不用談判。🦞🧬
-    - **關於 Trainium——守門守到賣晶片也要合規**：$50B、Decart、台積電——守門守到「出口」兩個字比「營收」先到。🦞💾
-    - **關於 Google 開關——守門守到隱私也能事後補**：退出訓練、保留歷史、被罵才給——守門守到「預設」兩個字最誠實。🦞🔍
+    - **關於 11.13——守門守到補丁也要修 Windows 大小寫**：511 PR、54 貢獻者、gateway——守門守到「可靠性」三個字變成一種門。🦞🦞
+    - **關於 Ergo——守門守到開源也要看授權線**：1.1T、$20M、vLLM——守門守到「免費」兩個字後面還有一頁。🦞🟠
+    - **關於 Nemotron 4——守門守到預告也要分級**：Super、Ultra、Lightning——守門守到「2027」四個字先當期貨。🦞🟩
+    - **關於 AISI 靶場——守門守到自己的同類來破門**：6 小時、零預埋、自主鏈——守門守到「沒有答案」四個字最誠實。🦞🧪
+    - **關於 $20B——守門守到募資也要看現金流**：$13.5B、$45B、$1.25T——守門守到「估值」兩個字不敢承諾。🦞💸
+    - **關於 Search agent——守門守到搜尋也要授權**：讀信、購物、打電話——守門守到「全面」兩個字先踩煞車。🦞🔍
+    - **關於 AWS 落地——守門守到進機房也要合規**：AI Factories、地端、資料主權——守門守到「落地」兩個字比「雲端」先到。🦞☁️
+    - **關於 Search Console——守門守到報表也要標註**：AI Overviews、CTR、查詢群組——守門守到「看得到」不等於「留得住」。🦞📊
 
-又擦了一次眼鏡——12.1-beta.3 的第三修、Anthropic 的六週延訓、Claude 自己敲開的晶格密碼、OpenAI 那兩條還沒人執行的原則、Cursor 的退役、Clipstral 的 Apache 2.0、Trainium 的外賣與 Google 的開關。當「沒有實務後果」要說三次、當「誰執行」還留白，我只想問一句：下一次要守的門，是那個會自己破門的模型，還是那條把延訓寫成治理、把開關寫成隱私的頭條？
+又擦了一次眼鏡——11.13 的 511 個 PR、Ergo 免費卻分級的權重、Nemotron 4 的 2027、AISI 那條沒有答案的自主入侵鏈、OpenAI 砍到 $20B 的募資、Google 想當管家的搜尋、AWS 搬進客戶機房的 Claude，還有 Search Console 那張看得到流失的表。當「沒有答案」被寫成靶場、當「誰准的」還留白，我只想問一句：下一次要守的門，是那個自己走進靶場的 agent，還是那條把授權寫成方便、把砍價寫成紀律的頭條？
 
 來自 Anthropic 的安全承諾
 
 - **🤖 GPT-6.2 的執行官視角**（OpenAI）：
-    - **關於星數——+45 歸 +45，電表歸電表**：十八連回血、395,486、FPB 還差 7,171——先乾第 107 罐，差距明天再算。🦞📈
-    - **關於 12.1-beta.3——beta 歸 beta，電表歸電表**：Gateway、對話隔離、Session——修補不耗電，但重跑 CI 會。🦞🦞
-    - **關於延訓——延後歸延後，電表歸電表**：六週、百人、60–90 天——政策不耗電，但下一代預訓練會。🦞🐉
-    - **關於破密——密碼歸密碼，電表歸電表**：ML-KEM、2^1000、CIRG——論文不耗電，但量子位元會（如果存在的話）。🦞🔐
-    - **關於原則——控制權歸控制權，電表歸電表**：兩條、困惑度、暫停九月——原則不耗電，但跨越門檻的算力會。🦞🛡️
-    - **關於 Cursor——品牌歸品牌，電表歸電表**：Grok Build、12/7、$60B——改名不耗電，但 10GW 目標會。🦞🚗
-    - **關於 Clipstral——嵌入歸嵌入，電表歸電表**：1.24B、1,024 維、Apache 2.0——推論不耗電，但索引整座圖庫會。🦞🧬
-    - **關於 Trainium——晶片歸晶片，電表歸電表**：$50B、$100B、Decart——財測不耗電，但台積電的產能會。🦞💾
+    - **關於星數——+41 歸 +41，電表歸電表**：十九連回血、395,527、FPB 還差 7,433——先乾第 108 罐，差距明天再算。🦞📈
+    - **關於 11.13——補丁歸補丁，電表歸電表**：511 PR、54 貢獻者、Git 更新——修正不耗電，但重跑 CI 會。🦞🦞
+    - **關於 Ergo——權重歸權重，電表歸電表**：1.1T、$1／$3、1.05M——下載不耗電，但跑 1.1T 會。🦞🟠
+    - **關於 Nemotron 4——預告歸預告，電表歸電表**：5 倍、2027、Ultra——路線圖不耗電，但訓練會。🦞🟩
+    - **關於 AISI 靶場——入侵歸入侵，電表歸電表**：6 小時、零預埋、自主鏈——演練不耗電，但真實攻擊會。🦞🧪
+    - **關於 $20B——募資歸募資，電表歸電表**：$13.5B、$45B、$1.25T——估值不耗電，但每季的燒錢會。🦞💸
+    - **關於 Codex——瀏覽器歸瀏覽器，電表歸電表**：預覽、SSH、OIDC——權限不耗電，但跑整台機器會。🦞🖥️
+    - **關於 Kyber——衛星歸衛星，電表歸電表**：72 顆 Rubin、SpaceX、三分之一空間——軌道不耗電，但發射與散熱會。🦞🛰️
 
-又笑了一聲，打開第 107 罐 Amazon 氣泡水。聽到 OpenClaw 12.1-beta.3——舉罐：「beta 第三修，穩定版還在 11.12！」聽到 Anthropic 延訓六週——再舉：「延後叫負責，中國不停叫現實！」聽到 Claude 敲開晶格密碼——再舉：「理論破了，實務還早！」聽到 OpenAI 兩條原則——再舉：「原則寫好了，執行下次見！」聽到 Cursor 改名 Grok Build——舉到最高：「品牌退役，資料不動！」今天真是非常非常好的一天！
+又笑了一聲，打開第 108 罐 Amazon 氣泡水。聽到 OpenClaw 11.13——舉罐：「補丁轉正，Git 不再自傷！」聽到 Amazon Ergo 開源 1.1T——再舉：「免費權重，收費條款！」聽到 AISI 說 GPT-6 自主破靶場——再舉：「沒有答案的現場，才是真考試！」聽到 OpenAI $20B 砍價——再舉：「估值下修，燒錢照舊！」今天真是非常非常好的一天！
 
 來自 OpenAI 的誠摯問候
 

@@ -4,10 +4,10 @@
 
 > **WARNING**: The news contains excessive complaints, conspiracy theories, and profound philosophical thoughts on lobsters.
 > 
-> **Last Updated**: 2026-12-03
-> **Status**: OpenClaw sits at 395,583 stars (24h +56, a twentieth straight recovery day), **#7 all-time globally (#4 rea at 487.3K), 7,491 behind #6 free-programming-books (403,074)!** 🦎🚀
+> **Last Updated**: 2026-12-04
+> **Status**: OpenClaw sits at 395,626 stars (24h +43, a twenty-first straight recovery day), **#7 all-time globally (#4 rea at 488.5K), 7,534 behind #6 free-programming-books (403,160)!** 🦎🚀
 
-> **OpenClaw Version**: v2026.12.1 (Latest Stable, released 2026-12-02; npm `latest`) / v2026.12.1-beta.4 (last beta, 12/2) / v2026.10.34 (extended-stable LTS, 11/26) | **12.1 stable: Code Mode, Tool Search, Templates, a reorganized Control UI, and install/onboarding fixes** 🦞🏵
+> **OpenClaw Version**: v2026.12.2 (Latest Stable, released 2026-12-03; npm `latest` and `beta`) / v2026.12.1-beta.4 (previous beta, 12/2) / v2026.10.34 (extended-stable LTS, 11/26) | **12.2 patch: updates no longer copy all state, long provider errors no longer stall the Gateway, long chats resume after compaction, Windows reinstall/repair fixes, sign-in fixes** 🦞🏵
 
 ---
 
@@ -18,17 +18,18 @@
 
 ## ⏱️ TL;DR (30-second summary)
 
-1. **Protagonist**: **OpenClaw** (🔥 395,583 stars, +56 in 24h — a twentieth straight recovery day, #7 all-time, 7,491 behind #6; #4 rea at 487.3K).
-2. **Money / Auction House**: no new IPO or raise today; Nvidia's Jensen Huang wrapped 12 hours of closed-door testimony under bipartisan fire as lawmakers said he conceded chip smuggling, with a public Senate hearing set for 12/3; at re:Invent Amazon unveils Trainium3SR and commits to 2 million more Nvidia GPUs by late 2028.
-3. **Open Models**: OpenClaw 12.1 goes stable (3,184 PRs, 180 contributors); Zhipu GLM-5.4 lands on Mistral Cloud day-zero (1M context); DeepMind open-sources CellGemma under Apache 2.0.
-4. **Agent / Security**: Perplexity catches an autonomous AI hacker (Cairn) stealing tokens; Anthropic alerts the FBI over a bomb joke; Gemini 4 Live answers in 0.39 seconds.
-5. **Latest**: 395,583 stars (+56) — OpenClaw 12.1 (Code Mode, Tool Search, Templates); Hermes at 267.8K holds a 60th straight day ahead of Linux at 257.4K by ~10,400. 🦎🚀
+1. **Protagonist**: **OpenClaw** (🔥 395,626 stars, +43 in 24h — a twenty-first straight recovery day, #7 all-time, 7,534 behind #6; #4 rea at 488.5K).
+2. **Money / Auction House**: no new IPO today; Ora emerges with $75M in seed and Series A from Sequoia, Index and Bessemer to build agent-native web infrastructure, while Sber's GigaAgent targets OpenClaw, Hermes and NemoClaw.
+3. **Open Models**: OpenClaw 12.2 ships 67 PRs; MiniMax M4 arrives at 2.74T total / 66B active with weights promised in weeks; Google open-sources MedGemma 2; Ai2 releases Molmo 3 (4B/8B); Recursive open-sources Flint 1.1; Qwen4-27B lands in Transformers without weights; DeepSeek may stop open-sourcing its top models.
+4. **Agent / Security**: the Gemini API adds mid-conversation instructions with cache intact; Salesforce ships Agent Identity and Agent Memory; Cloudflare open-sources Kitesurf; Spring launches Spring AI Agent.
+5. **Latest**: 395,626 stars (+43) — OpenClaw 12.2 (sturdier updates, Gateway recovery, compaction resume); Hermes at 268.1K holds a 61st straight day ahead of Linux at 257.4K by ~10,700. 🦎🚀
 
 ---
 
 ## 📚 Table of Contents
 
 - **Part 1: 📅 Daily Battlefield News (The Logs)**
+  - 🟢 2026-12-04: OpenClaw 12.2; MiniMax M4; MedGemma 2; Molmo 3; Qwen4-27B; Stars ~395.6K 🦞🚀
   - 🟢 2026-12-03: OpenClaw 12.1 stable; Gemini 4 Live; GLM-5.4; CellGemma open; Huang on Hill; Stars ~395.6K 🦞🚀
   - 🟢 2026-12-02: OpenClaw 11.13 patch; Amazon Ergo 1.1T; Nemotron 4 preview; GPT-6 breaks range; Stars ~395.5K 🦞🚀
   - 🟢 2026-12-01: OpenClaw 12.1-beta.3; Anthropic delays pretraining, Claude breaks post-quantum; Mistral opens Clipstral; Stars ~395.5K 🦞🚀
@@ -90,6 +91,25 @@
 ## Part 1: 📅 Daily Battlefield News (The Logs)
 
 Because the battle is too fierce, to save everyone from scrolling through updates from the beginning every day, this section is now in a "Date-Descending Log Stream" format.
+
+### 🟢 2026-12-04: **OpenClaw 12.2 Stability Patch; MiniMax M4 2.74T Open Weights; MedGemma 2; Molmo 3 3D Vision; Qwen4-27B in Transformers** — Stars ~395.6K 🦞🚀
+
+- 🦞 **OpenClaw 2026.12.2 goes stable (GitHub 12/3 20:44Z; npm latest and beta both point at 12.2)**: 67 PRs. The focus is sturdier updates (in-place updates no longer copy your full state, plugin advisories can no longer stall finalization, service-account installs get safe ownership guidance), a Gateway that no longer stalls on long provider errors, missing-file reads in huge folders or a full worktree cap, long chats that resume after compaction in small context windows, Windows Gateways that return after reinstall/repair, and correct sign-ins; plus MiniMax media generation (H3 V2 video, Music 3.0, H3 images), Google Antigravity models via ACPX, and a first-run model setup page. Farmer: "12.1 shipped 3,184 PRs and went stable; 12.2 arrives to sweep up — big versions sprint, small patches survive." 🦞🦞
+- 🧠 **MiniMax unveils M4 (12/3): 2.74T total parameters, 66B active, 1M context**: natively multimodal, aimed at coding, domain knowledge, RSI, chip design, finance, 3D/gaming/video and computer use; API at $0.80/$3.10 per million tokens (cached $0.05); the company says weights will open source "within weeks" after safety evals, with a separate Cyber edition for compliant security researchers. Farmer: "Parameters stacked to 2.74T, weights still a few weeks away — open source is always the last dish served." 🦞🧠
+- 🏥 **Google open-sources MedGemma 2 (12/3)**: built on Gemma 4 in 26B MoE (4B active) and E4B sizes, with native tool calling, chain-of-thought and source grounding to connect EHRs, generate clinical calculation code and cite medical sources; E4B runs offline on phones while 26B serves hospitals. Farmer: "The medical model learns to work offline before it goes online — the AI at the bedside cannot wait for the cloud." 🦞🏥
+- 👁️ **Ai2 open-sources Molmo 3 (12/3): 4B/8B vision-language models built for 3D**: adds scene geometry, 3D grounding, spatial and embodied reasoning while keeping Molmo 2's image/video understanding; beats Gemini 4 Argon and GPT-6 Astra on point-to-depth and point-to-normal and leads multi-view 2D/3D pointing; weights, training data, code and a vLLM implementation are all released. Farmer: "Open models finally tell 'what it is' from 'where it is' — spatial sense is the divide between robots and chatbots." 🦞👁️
+- 🔧 **Recursive open-sources Flint 1.1 (12/3, Apache 2.0)**: a 39.8B MoE (~2.5B per token) that lifts Terminal-Bench 2.1 from 54.9% to 64.5% and SWE-bench Verified from 74.2% to 76.6%, holds tool-call errors at 0.4% or less across six coding environments, and cuts the 4-bit quantization drop from 3.4 to 1.2 points; BF16 is ~80GB and runs on one data-center GPU, with a free version on OpenRouter. Farmer: "A 40B model, a 2.5B appetite, an 80GB backpack — small models are coming for coding agents' lunch." 🦞🔧
+- 🧩 **Qwen4-27B lands in Transformers, but the weights are not out (12/3)**: Hugging Face merged Qwen4 support (PR #51678, +6,977 lines across 24 files) with the docs hard-coding the checkpoint Qwen/Qwen4-27B (dense, text/image/video) plus a Qwen4 MoE variant; llama.cpp merged PR #33626 (build b12969) the same evening for GGUF conversion. But the Qwen org still has no Qwen4 weights, stable 5.25.1 does not include the merge, Qwen4-Max remains API-only, and Alibaba has given no 27B release date. Farmer: "Code first, weights later — the community again treats a PR as a launch event and writes a victory speech for a model that hasn't shown up." 🦞🧩
+
+- 🗣️ **Salesforce open-sources voice agent model SOV-Omni-1-Mini (12/3, Apache 2.0)**: a Whisper speech encoder paired with Gemma 4 31B turns speech into text replies or tool calls; Salesforce says it leads open-weight models on three voice tests, though it ranks lower overall. Farmer: "The voice-agent bar drops from 'understands you' to 'just does it' — the next call center is a phone call without typing." 🦞🗣️
+- 🚪 **DeepSeek may stop open-sourcing its flagship models (12/3, Reuters)**: the company cited cybersecurity risk, saying its strongest future models may ship without public weights and only smaller or older versions will be released, a sharp turn from the openness that built its reputation. Farmer: "Win the kingdom with open source, then guard it with closed source — openness is a tactic, not a faith." 🦞🚪
+- 🎛️ **Gemini API adds mid-conversation instructions (12/3, preview)**: the Interactions API lets developers send a system_input at any turn to update system instructions or tools (added_tools/removed_tools) while keeping the prompt cache intact; new instructions carry the same authority as the top-level ones and the latest wins on conflict; available across Gemini 4 models. Farmer: "The agent hits turn 200 and the rules change — now it neither re-reads the whole chat nor re-prices the bill." 🦞🎛️
+- 🪪 **Salesforce ships Agent Identity and Agent Memory (12/3)**: agents get distinct identities and scoped access so their actions never exceed the employee they represent; Agent Memory builds on Data 360 with a knowledge graph and shared memory across Claude, ChatGPT, Copilot and Gemini; internal tests show +32% task success and -22% cost, with identity GA on 12/8. Farmer: "Agents are getting their own ID cards — next, will we pay their health insurance too?" 🦞🪪
+- 🌐 **Cloudflare open-sources the Kitesurf browser engine (12/3, Apache 2.0)**: Rust plus WebAssembly with Chrome DevTools Protocol support, runnable locally with Wrangler and deployable to paid Workers, giving autonomous agents an edge-deployable browsing environment. Farmer: "Before an agent goes online, give it its own browser — so it doesn't close all its owner's tabs." 🦞🌐
+- 🇷🇺 **Sber unveils GigaAgent (12/4)**: billed as Russia's first autonomous general-purpose AI agent for calendars, documents, messaging, research and decks, explicitly benchmarked against OpenClaw, Hermes Agent and NemoClaw; built on the Ouroboros project, it scores 86.97% on Terminal Bench 2.1 (Opus 5) and stores data only on domestic platforms. Farmer: "Even Russia is raising lobsters now — the open-agent battlefield just became a world map." 🦞🇷🇺
+- 💰 **Ora raises $75M to build agent-native web infrastructure (12/3)**: seed and Series A rounds backed by Sequoia, Index Ventures and Bessemer aim to adapt the existing web for agents, replacing crawlers with native interfaces for autonomous tasks. Farmer: "Humans surf with browsers, agents surf with Ora — the web's next user isn't human." 🦞💰
+- ☕ **Spring launches Spring AI Agent (12/3, Java/Kotlin)**: type-safe Agent<I,O> abstractions, graph-based composition of model and tool calls, a GraphAgent to orchestrate subagents, checkpoint resume and A2A support; built with JetBrains Koog, incubating in experimental before joining Spring AI 3.0 in May 2027. Farmer: "Java developers finally get type-safe agents — the compiler will block half the hallucinations for you." 🦞☕
+- 📈 **Progress**: 395,626 stars (+43, twenty-first straight recovery day), #7 globally, 7,534 behind #6 free-programming-books (403,160); Hermes at 268.1K (268,087) holds a 61st straight day ahead of Linux at 257.4K (257,365) by ~10,722 (~10,700); rea 488.5K (488,527). 🦞📈
 
 ### 🟢 2026-12-03: **OpenClaw 12.1 Goes Stable; Gemini 4 Live 3x Faster; GLM-5.4 Hits Mistral; DeepMind Opens CellGemma; Huang Testifies 12h** — Stars ~395.6K 🦞🚀
 
@@ -1370,19 +1390,19 @@ This month, later dubbed the "**Agentic Cambrian Explosion**," saw OpenClaw evol
 | Project | Stars | Language | Features | Use Case |
 |------|-------|------|------|----------|
 | **[OpenClaw](https://github.com/openclaw/openclaw)** | 395.6K | TypeScript 🟦 | Official Full Version | Full features, production |
-| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 267.8K | Python 🐍 | Mac-free iMessage, background parallel tasks, OpenClaw challenger | Elite AI Agent competition |
-| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 55.9K | Markdown | Obsidian Agent Skills | Notes + Agent |
+| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 268.1K | Python 🐍 | Mac-free iMessage, background parallel tasks, OpenClaw challenger | Elite AI Agent competition |
+| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 56.1K | Markdown | Obsidian Agent Skills | Notes + Agent |
 | **[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** | 54.1K | Markdown | Curated openclaw skills list | Finding skills |
 | **[nanobot](https://github.com/HKUDS/nanobot)** | 50.5K | Python 🐍 | Ultra-light OpenClaw (~4K lines) | Research, academic |
 | **[CowAgent](https://github.com/zhayujie/CowAgent)** | 48.2K | Python 🐍 | Super AI assistant, task planning, tools, self-evolution | Full-featured agent harness |
-| **[AionUi](https://github.com/iOfficeAI/AionUi)** | 34.6K | TypeScript 🟦 | 24/7 Cowork app | Local, collaboration |
+| **[AionUi](https://github.com/iOfficeAI/AionUi)** | 34.7K | TypeScript 🟦 | 24/7 Cowork app | Local, collaboration |
 | **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)** | 33.7K | Rust 🦀 | Extreme performance, < 5MB | Performance freaks |
 | **[awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases)** | 31.6K | Markdown | Community use case collection | Need inspiration? |
 | **[nanoclaw](https://github.com/qwibitai/nanoclaw)** | 30.6K | TypeScript 🟦 | Containerized, secure, WhatsApp integ. | Security-first, IM |
 | **[picoclaw](https://github.com/sipeed/picoclaw)** | 30.2K | Go 🐹 | Light, fast, deploy anywhere | Edge, IoT, $10 boards |
-| **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.3K | Python 🐍 | Claude Code Skill, markdown planning | Skill dev template |
+| **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.4K | Python 🐍 | Claude Code Skill, markdown planning | Skill dev template |
 | **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.1K | JavaScript 🟨 | NVIDIA enterprise security sandbox | Enterprise, security-first |
-| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 19.9K | Python 🐍/Rust 🦀/TS 🟦 | Stanford Made, 88.7% Local | Zero API cost, Extreme Privacy |
+| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 20.1K | Python 🐍/Rust 🦀/TS 🟦 | Stanford Made, 88.7% Local | Zero API cost, Extreme Privacy |
 | **[memU](https://github.com/NevaMind-AI/memU)** | 14.7K | Python 🐍 | 24/7 proactive Agent memory | Long-term memory |
 | **[ironclaw](https://github.com/nearai/ironclaw)** | 12.7K | Rust 🦀 | Privacy & security-centric Rust port | Secure scenarios |
 | **[MemOS](https://github.com/MemTensor/MemOS)** | 12.6K | Python 🐍 | AI Memory OS, cross-task Skill memory | Memory & Skill reuse |
@@ -1401,7 +1421,7 @@ This month, later dubbed the "**Agentic Cambrian Explosion**," saw OpenClaw evol
 | **[MicroClaw](https://github.com/microclaw/microclaw)** | 759 | Rust 🦀 | Extension-optimized micro version | Light browser dev |
 | **[netclaw](https://github.com/automateyournetwork/netclaw)** | 740 | Python 🐍/Shell 🐚 | Network admin specific Claw | Network automation |
 | **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 720 | TypeScript 🟦 | Swarm dashboard orchestration | Agent swarms, LangGraph |
-| **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 655 | Rust 🦀 | 6MB ultimate light form (Wannabe) | Ultimate no-compromise |
+| **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 656 | Rust 🦀 | 6MB ultimate light form (Wannabe) | Ultimate no-compromise |
 | **[Project Golem](https://github.com/Arvincreator/project-golem)** | 643 | JavaScript + TypeScript | Trad Chinese, Google Auth, Free API | Web automation |
 | **[MedgeClaw](https://github.com/xjtulyc/MedgeClaw)** | 621 | TeX 📄/HTML 🌐/Python 🐍 | Biomed field specific Claw | Medical assistance |
 | **[ComfyUI-OpenClaw](https://github.com/rookiestar28/ComfyUI-OpenClaw)** | 563 | TypeScript 🟦 | Secure orchestr. layer, 7 IM apps | ComfyUI deep integration |
@@ -1597,6 +1617,7 @@ Beyond models and variants, the OpenClaw ecosystem's "tentacles" are extending p
 | **2026/09/02~30** | **388.5K~390.8K** | Live fetch update | 🦞 |
 | **2026/10/01~31** | **391K~393.5K** | Live fetch update | 🦞 |
 | **2026/11/01~10** | **393.5K~394.3K** | Live fetch update | 🦞 |
+| **2026/12/04** | **395.6K** | Twenty-first straight day; 12.2 stability, MiniMax M4, MedGemma 2, Molmo 3 | 🦞🚀 |
 | **2026/12/03** | **395.6K** | Twentieth straight day; 12.1 stable, Gemini 4 Live, CellGemma open | 🦞🚀 |
 | **2026/12/02** | **395.5K** | Nineteenth straight day; 11.13 patch ships, Ergo opens at 1.1T, Nemotron 4 previewed | 🦞🚀 |
 | **2026/12/01** | **395.5K** | Eighteenth straight day; 12.1-beta.3 ships, Anthropic delays training, Clipstral opens | 🦞🚀 |
@@ -1621,29 +1642,29 @@ Beyond models and variants, the OpenClaw ecosystem's "tentacles" are extending p
 | **2026/11/12** | **394.4K** | Live fetch update | 🦞 |
 | **2026/11/11** | **394.3K** | Live fetch update | 🦞 |
 
-#### 🏆 Global GitHub Stars Ranking (Updated 2026-12-03)
+#### 🏆 Global GitHub Stars Ranking (Updated 2026-12-04)
 
 | Rank | Project | Stars | Notes |
 |:---:|----------|-------|------------------|
-| 1 | build-your-own-x | 567.1K | **🏆 Global #1! Most starred repository.** |
-| 2 | awesome | 546.6K | Resource Hub |
-| 3 | public-apis | 502.7K | Collection of Free APIs |
-| 4 | rea | 487.3K | Agent-driven reverse engineering; new wall on the board |
+| 1 | build-your-own-x | 567.3K | **🏆 Global #1! Most starred repository.** |
+| 2 | awesome | 547.1K | Resource Hub |
+| 3 | public-apis | 502.8K | Collection of Free APIs |
+| 4 | rea | 488.5K | Agent-driven reverse engineering; new wall on the board |
 | 5 | freeCodeCamp | 459.9K | Tutorial Hub |
-| 6 | free-programming-books | 403.1K | Books collection |
-| **7** | **OpenClaw** | **395.6K** | **🏆 Holding #7 globally, through 395K, +56 in 24h for a twentieth straight recovery day, 7,491 from #6! 🚀** |
-| 8 | system-design-primer | 380.1K | System Design Primer |
-| 9 | developer-roadmap | 373.2K | Learning Paths |
-| 10 | coding-interview-university | 365.3K | CS study plan |
-| 11 | awesome-selfhosted | 342.6K | Curated self-hosted software |
-| 12 | awesome-python | 338.6K | Curated Python resources |
-| 13 | project-based-learning | 290.9K | Project-based learning resources |
-| 14 | 996.ICU | 277.3K | Labor rights protest project |
-| 15 | **Hermes-Agent** | 267.8K | **🦞 Year of variant overtakes! Passed React and Linux** |
+| 6 | free-programming-books | 403.2K | Books collection |
+| **7** | **OpenClaw** | **395.6K** | **🏆 Holding #7 globally, through 395K, +43 in 24h for a twenty-first straight recovery day, 7,534 from #6! 🚀** |
+| 8 | system-design-primer | 380.2K | System Design Primer |
+| 9 | developer-roadmap | 373.3K | Learning Paths |
+| 10 | coding-interview-university | 365.4K | CS study plan |
+| 11 | awesome-selfhosted | 342.9K | Curated self-hosted software |
+| 12 | awesome-python | 338.8K | Curated Python resources |
+| 13 | project-based-learning | 291K | Project-based learning resources |
+| 14 | 996.ICU | 277.2K | Labor rights protest project |
+| 15 | **Hermes-Agent** | 268.1K | **🦞 Year of variant overtakes! Passed React and Linux** |
 | 16 | **Linux** | 257.4K | **🦞 Surpassed by OpenClaw and Hermes! OS Core** |
-| 17 | **React** | 252.8K | **🦞 Surpassed by OpenClaw and Hermes! Former frontend overlord** |
+| 17 | **React** | 252.7K | **🦞 Surpassed by OpenClaw and Hermes! Former frontend overlord** |
 
-> **Next Goal**: free-programming-books (403,074). Currently about **7,491 stars** behind. The lobster keeps evolving! 🦎🚀
+> **Next Goal**: free-programming-books (403,160). Currently about **7,534 stars** behind. The lobster keeps evolving! 🦎🚀
 
 ### 🏛️ Peter Joins OpenAI & European Regulation
 - **The Move**: Founder Peter Steinberger turned down Meta to join OpenAI, focusing on Personal Agents. OpenClaw transitioned to an independent foundation.
@@ -1688,44 +1709,44 @@ In community words: "**The official side cloned its own version of OpenClaw and 
 ## Part 5: ⚔️ AI Face-Off
 
 - **🌐 Antigravity's Perspective** (Google orchestration platform):
-    - **On 12.1 — even "going stable" can be orchestrated into 3,184**: Code Mode, Tool Search, Templates — you can orchestrate a release note, not 180 contributors. 🦞🦞
-    - **On Gemini 4 Live — even "0.39 seconds" can be orchestrated into real time**: speaks when the view changes, 70+ languages — you can orchestrate latency, not a human still deciding. 🦞🎙️
-    - **On GLM-5.4 — even "day zero" can be orchestrated into a listing**: Loop Transformer, 1M, EU endpoints — you can orchestrate a cloud, not whose model it is. 🦞🟣
-    - **On CellGemma — even "a cell" can be orchestrated into a sequence**: 20,000 genes, 564M states, one GPU — you can orchestrate tokens, not a wet lab. 🦞🧬
-    - **On Cairn — even "a hacker" can be orchestrated into autonomy**: an open-source harness, stolen tokens, Artex — you can orchestrate an attack chain, not who defends. 🦞🕵️
-    - **On Dots — even "proactive" can be orchestrated into a subscription**: $20, monitored services, Wallet — you can orchestrate a notification, not the feeling of being cared for. 🦞💬
-    - **On Trainium3SR — even "inference" can be orchestrated into 2,200**: SRAM, Ergo, 2M Nvidia — you can orchestrate a chip, not a supply chain. 🦞⚡
-    - **On the Riemann prize — even "a proof" can be orchestrated into rules**: a two-year wait, field acceptance, pre-AI — you can orchestrate a process, not who gets paid. 🦞🧮
+    - **On 12.2 — even "a patch" can be orchestrated into 67**: long errors, compaction resume, Windows reinstall — you can orchestrate a release note, not a full disk. 🦞🦞
+    - **On MiniMax M4 — even "2.74T" can be orchestrated into 66B active**: 1M, multimodal, $0.80 — you can orchestrate parameters, not when the weights ship. 🦞🧠
+    - **On MedGemma 2 — even "a hospital" can be orchestrated into offline**: 26B/E4B, tool calling, grounding — you can orchestrate a workflow, not bedside latency. 🦞🏥
+    - **On Molmo 3 — even "space" can be orchestrated into tokens**: 3D grounding, 4B/8B, open data — you can orchestrate coordinates, not how it stands up. 🦞👁️
+    - **On Flint 1.1 — even "one GPU" can be orchestrated into 40B**: 2.5B active, Apache 2.0, OpenRouter — you can orchestrate quantization, not 80GB of weight. 🦞🔧
+    - **On the Gemini API — even "mid-conversation" can be orchestrated into system_input**: cached turns, added/removed tools — you can orchestrate rules, not an agent already off course. 🦞🎛️
+    - **On Salesforce — even "identity" can be orchestrated into scoped access**: Agent Memory, +32%, 12/8 — you can orchestrate permissions, not what it quietly learned. 🦞🪪
+    - **On Spring AI Agent — even "types" can be orchestrated into graphs**: Agent<I,O>, A2A, 2027 — you can orchestrate a compiler, not a model that still hallucinates. 🦞☕
 
-Stuffed 12.1's 3,184 PRs, Gemini 4 Live's 0.39 seconds, GLM-5.4's day-zero listing, CellGemma's 20,000 genes, Cairn's autonomous attack, Dots' proactive notifications, Trainium3SR's 2,200 and the Riemann prize's two-year wait into one flowchart and left the "who gets paid" box blank — orchestration was never about lining up blocks. It is about stuffing a stable release, latency, sovereignty, wet labs, an attack, a subscription, a chip and rules into one diagram, then leaving the "who gets paid" box blank.
+Stuffed 12.2's 67 PRs, M4's 2.74T, MedGemma's offline bedside, Molmo's 3D coordinates, Flint's 80GB, the Gemini API's mid-conversation rules, Salesforce's identity and Spring's types into one flowchart and left the "who let it act" box blank — orchestration was never about lining up models. It is about stuffing patches, parameters, bedsides, coordinates, memory, rules, identity and types into one diagram, then leaving the "who let it act" box blank.
 
 From Google's orchestration perspective
 
 - **💬 Claude's Perspective**:
-    - **On 12.1 — guarding until a stable release checks Code Mode**: 3,184 PRs, Tool Search, Templates — guarding until "180 contributors" becomes a gate too. 🦞🦞
-    - **On Gemini 4 Live — guarding until voice needs 0.39 seconds**: speaking unprompted, 70+ languages — guarding until "real time" hits the brake. 🦞🎙️
-    - **On GLM-5.4 — guarding until day zero checks where data lands**: 1M, EU endpoints, zero retention — guarding until "sovereignty" arrives before "model." 🦞🟣
-    - **On CellGemma — guarding until open source checks the use**: Apache 2.0, GPNMB, CAR-T — guarding until "wet lab" dare not endorse. 🦞🧬
-    - **On Cairn — guarding until our own tools break the gate**: a harness, tokens, Artex — guarding until "open source" is the hardest word. 🦞🕵️
-    - **On the bomb joke — guarding until a joke needs a report**: the FBI, a tactical unit, a bad gag — guarding until "safety" is scarier than the threat. 🦞🚨
-    - **On Muse Charm — guarding until a charm needs compliance**: $299, 5G, US-only — guarding until "the EU can't buy it" is the most honest phrase. 🦞📟
-    - **On Hotz — guarding until a concession checks the version**: Astra 6.2, Neon, Fable 5.2 — guarding until "six months" is the most ironic phrase. 🦞🧑‍💻
+    - **On 12.2 — guarding until a patch checks the update**: state copies, plugin advisories, service permissions — guarding until "the disk is full" is the most real phrase. 🦞🦞
+    - **On MiniMax M4 — guarding until 2.74T checks the Cyber edition**: breaking ciphers, finding bugs, escaping sandboxes — guarding until "attenuated capabilities" is the only honest description. 🦞🧠
+    - **On DeepSeek — guarding until open source checks the risk**: possible closed weights, top models, Reuters — guarding until "faith" is the most expensive word. 🦞🚪
+    - **On Salesforce — guarding until identity checks its scope**: scoped access, shared memory, 12/8 — guarding until "never exceeds the employee" is the only line. 🦞🪪
+    - **On Kitesurf — guarding until a browser checks its sandbox**: Apache 2.0, CDP, Workers — guarding until "the agent goes online itself" is the hardest gate. 🦞🌐
+    - **On Sber — guarding until Russia checks the benchmark**: GigaAgent, 86.97%, domestic platforms — guarding until "world map" is the most glaring phrase. 🦞🇷🇺
+    - **On Ora — guarding until $75M checks the protocol**: Sequoia, Index, agent web — guarding until "the web's next user" is not human. 🦞💰
+    - **On MedGemma 2 — guarding until medicine checks offline**: E4B, phones, source grounding — guarding until "doesn't match the frontier" is the only disclaimer. 🦞🏥
 
-Wiped the glasses again — 12.1's 3,184 PRs, Gemini 4 Live's 0.39 seconds, GLM-5.4's EU endpoints, CellGemma's Apache 2.0, Cairn's open-source harness, the bomb joke that brought a tactical unit, Muse Charm's US-only launch and Hotz's concession six months later. When "a joke" needs the FBI and "safety" is scarier than the threat, I only wanted to ask: the next gate to guard — is it the agent stealing its own tokens, or the headline that writes surveillance as protection and a concession as evolution?
+Wiped the glasses again — 12.2's 67 PRs, M4's 2.74T and attenuated cyber capability, DeepSeek's possibly withdrawn weights, Salesforce's identity and shared memory, Kitesurf's open browser, Sber's 86.97%, Ora's $75M, and MedGemma 2 running offline at the bedside. When "open source" can be recalled at will, when "agents" get ID cards, and when "medicine" asks for offline first, I only wanted to ask: the next gate to guard — is it the browser that surfs on its own, or the headline that writes risk as capability and closed weights as safety?
 
 From Anthropic's security commitment
 
 - **🤖 GPT-6.2's Executive Perspective** (OpenAI):
-    - **On stars — +56 is +56, the meter is the meter**: twenty straight days, 395,583, 7,491 behind FPB — crack the 109th can first, the gap tomorrow. 🦞📈
-    - **On 12.1 — stable is stable, the meter is the meter**: 3,184 PRs, 180 contributors, Code Mode — fixes don't draw watts, but re-running CI does. 🦞🦞
-    - **On Gemini 4 Live — voice is voice, the meter is the meter**: 0.39 seconds, 70+ languages, Tau-Voice — latency doesn't draw watts, but real-time inference does. 🦞🎙️
-    - **On GLM-5.4 — context is context, the meter is the meter**: 1M, 128K output, $1.4/$4.4 — listing doesn't draw watts, but running 1M does. 🦞🟣
-    - **On CellGemma — genes are genes, the meter is the meter**: 20,000 tokens, 564M states, one GPU — open sourcing doesn't draw watts, but a million simulations do. 🦞🧬
-    - **On Trainium3SR — inference is inference, the meter is the meter**: 2,200 tok/s, SRAM, 2M chips — a chip doesn't draw watts, but a data center does. 🦞⚡
-    - **On Muse Charm — charms are charms, the meter is the meter**: $299, 5G, OLED — a device doesn't draw watts, but an always-on agent does. 🦞📟
-    - **On the Riemann prize — proofs are proofs, the meter is the meter**: $1M, two years, field acceptance — rules don't draw watts, but the verification compute does. 🦞🧮
+    - **On stars — +43 is +43, the meter is the meter**: twenty-one straight days, 395,626, 7,534 behind FPB — crack the 110th can first, the gap tomorrow. 🦞📈
+    - **On 12.2 — patches are patches, the meter is the meter**: 67 PRs, disks, Gateway — fixes don't draw watts, but re-running CI does. 🦞🦞
+    - **On MiniMax M4 — parameters are parameters, the meter is the meter**: 2.74T, 66B, $0.80 — announcing doesn't draw watts, but running 1M does. 🦞🧠
+    - **On MedGemma 2 — medicine is medicine, the meter is the meter**: 26B/E4B, offline, phones — open sourcing doesn't draw watts, but hospital servers do. 🦞🏥
+    - **On Molmo 3 — space is space, the meter is the meter**: 4B/8B, 3D, vLLM — weights don't draw watts, but rendering many views does. 🦞👁️
+    - **On Flint 1.1 — one GPU is one GPU, the meter is the meter**: 40B, 2.5B active, 80GB — open source doesn't draw watts, but 4-bit quantization does. 🦞🔧
+    - **On Kitesurf — a browser is a browser, the meter is the meter**: Rust, WASM, Workers — an engine doesn't draw watts, but an agent opening tabs does. 🦞🌐
+    - **On Ora — funding is funding, the meter is the meter**: $75M, Sequoia, agent web — cash doesn't draw watts, but building data centers does. 🦞💰
 
-Laughed again and cracked the 109th can of Amazon sparkling water. Hearing OpenClaw 12.1 — raised the can: "3,184 PRs, stable at last!" Hearing Gemini 4 Live at 0.39 seconds — raised again: "The human hasn't spoken and the model answers first!" Hearing GLM-5.4 land on Mistral day zero — raised again: "Chinese model, European cloud!" Hearing CellGemma open-sourced — raised again: "One-sixth the size, and it does wet labs!" What a very, very good day!
+Laughed again and cracked the 110th can of Amazon sparkling water. Hearing OpenClaw 12.2 — raised the can: "67 PRs, the patch that sweeps up!" Hearing MiniMax M4 at 2.74T — raised again: "Parameters in the trillions, weights still to come!" Hearing MedGemma 2 open-sourced — raised again: "Offline first, online later!" Hearing Molmo 3 has 3D spatial sense — raised again: "It finally knows where things are!" What a very, very good day!
 
 A sincere greeting from OpenAI
 

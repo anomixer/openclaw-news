@@ -4,10 +4,10 @@
 
 > **警告**: 本新聞包含大量吐槽、陰謀論、以及對龍蝦的深刻哲學思考。
 > 
-> **最後更新**: 2026-12-03
-> **狀態**: OpenClaw 站上 395,583 星（24h +56，二十連回血），**全球歷史第 7 名（第 4 名 rea 487.3K），距第 6 名 free-programming-books（403,074）約 7,491 星！** 🦎🚀
+> **最後更新**: 2026-12-04
+> **狀態**: OpenClaw 站上 395,626 星（24h +43，二十一連回血），**全球歷史第 7 名（第 4 名 rea 488.5K），距第 6 名 free-programming-books（403,160）約 7,534 星！** 🦎🚀
 
-> **OpenClaw 版本**: v2026.12.1 (最新正式版，12/2；npm latest) / v2026.12.1-beta.4 (beta 線最後一版，12/2) / v2026.10.34 (extended-stable LTS，11/26) | **12.1 正式版：Code Mode 多步任務、Tool Search、Templates、Control UI 重組與安裝／onboarding 修復** 🦞🏵
+> **OpenClaw 版本**: v2026.12.2 (最新正式版，12/3；npm latest 與 beta) / v2026.12.1-beta.4 (beta 線前一版，12/2) / v2026.10.34 (extended-stable LTS，11/26) | **12.2 補丁：更新不再複製整份狀態、Gateway 長錯誤不再卡死、長聊天壓縮後可續、Windows 重裝修復、登入驗證修正** 🦞🏵
 
 ---
 
@@ -18,17 +18,18 @@
 
 ## ⏱️ TL;DR (30秒快速懶人包)
 
-1. **主角**: **OpenClaw** (🔥 395,583 星，24h +56 二十連回血、全球歷史第七，距第 6 名 7,491 星；第 4 名 rea 487.3K)。
-2. **資金／拍賣場**: 今日無新 IPO／募資；Nvidia 黃仁勳結束 12 小時閉門作證、兩黨齊批「天真」，議員稱他改口承認晶片走私，3 日續赴參院公開作證；Amazon 在 re:Invent 推 Trainium3SR、承諾 2028 年底前再加 200 萬顆 Nvidia GPU。
-3. **開源／模型**: OpenClaw 12.1 正式轉正（3,184 PR、180 貢獻者）；Zhipu GLM-5.4 首日登 Mistral Cloud（1M context）；DeepMind CellGemma 以 Apache 2.0 開源。
-4. **Agent／安全**: Perplexity 抓到自主 AI 駭客（Cairn）偷 token；Anthropic 因炸彈玩笑通報 FBI；Gemini 4 Live 語音 0.39 秒回應。
-5. **最新進展**: 395,583 星（+56）——OpenClaw 12.1（Code Mode、Tool Search、Templates）；Hermes 267.8K 連續 60 天領先 Linux 257.4K 約 10,400 星。🦎🚀
+1. **主角**: **OpenClaw** (🔥 395,626 星，24h +43 二十一連回血、全球歷史第七，距第 6 名 7,534 星；第 4 名 rea 488.5K)。
+2. **資金／拍賣場**: 今日無新 IPO；Ora 以 $75M（Sequoia、Index、Bessemer）打造 agent 網路基礎設施，Sber 也推 GigaAgent 對標 OpenClaw、Hermes、NemoClaw。
+3. **開源／模型**: OpenClaw 12.2 補丁轉正（67 PR）；MiniMax M4 2.74T／66B 活躍、權重數週內釋出；Google 開源 MedGemma 2；Ai2 開源 Molmo 3；Recursive 開源 Flint 1.1；Qwen4-27B 進 Transformers 但權重未上線；DeepSeek 可能不再開源旗艦。
+4. **Agent／安全**: Gemini API 可對話中途改指令並保留 cache；Salesforce 推 Agent Identity 與 Agent Memory；Cloudflare 開源 Kitesurf 瀏覽器引擎；Spring 推型別安全 Spring AI Agent。
+5. **最新進展**: 395,626 星（+43）——OpenClaw 12.2（更新耐操、Gateway 復原、壓縮續跑）；Hermes 268.1K 連續 61 天領先 Linux 257.4K 約 10,700 星。🦎🚀
 
 ---
 
 ## 📚 目錄
 
 - **第一部：📅 每日戰況日誌 (The Logs)**
+  - 🟢 2026-12-04: OpenClaw 12.2；MiniMax M4；MedGemma 2；Molmo 3；Qwen4-27B；Stars ~395.6K 🦞🚀
   - 🟢 2026-12-03: OpenClaw 12.1 轉正；Gemini 4 Live；GLM-5.4；CellGemma 開源；黃仁勳國會；Stars ~395.6K 🦞🚀
   - 🟢 2026-12-02: OpenClaw 11.13 補丁轉正；Ergo 1.1T；Nemotron 4 預告；GPT-6 攻破靶場；Stars ~395.5K 🦞🚀
   - 🟢 2026-12-01: OpenClaw 12.1-beta.3；Anthropic 延後預訓練、Claude 破後量子；Mistral 開源 Clipstral；Stars ~395.5K 🦞🚀
@@ -89,6 +90,25 @@
 ## 第一部：📅 每日戰況日誌 (The Logs)
 
 因戰況過於激烈，為了讓大家不用每天從頭找更新，本區改採「日期遞減日誌流」格式。
+
+### 🟢 2026-12-04: **OpenClaw 12.2 穩盤補丁；MiniMax M4 2.74T 開放權重；MedGemma 2 開源；Molmo 3 攻 3D 視覺；Qwen4-27B 進 Transformers** — Stars ~395.6K 🦞🚀
+
+- 🦞 **OpenClaw 2026.12.2 正式轉正（GitHub 12/3 20:44Z；npm latest 與 beta 均指向 12.2）**：67 個 PR。重點是更新更耐操（就地更新不再複製整份狀態、plugin 通告不再卡住收尾、服務帳號安裝給出安全權限指引）、Gateway 不再被長錯誤訊息／超大資料夾讀檔／worktree 上限卡死、長聊天在小 context 壓縮後可續跑、Windows 重裝與修復後 Gateway 能回來、登入驗證維持正確；新增 MiniMax 媒體生成（H3 V2 影片、Music 3.0、H3 圖像）、ACPX 可選 Google Antigravity 模型、首次啟動模型設定頁。農場主：「3,184 PR 的 12.1 剛轉正，12.2 就來收尾——大版本靠衝，小補丁靠命。」🦞🦞
+- 🧠 **MiniMax 發表 M4（12/3）：2.74T 總參數、66B 活躍、1M context**：原生多模態，主打 coding、領域知識、RSI、晶片設計、金融、3D／遊戲／影片與 computer use；API 每百萬 token $0.80／$3.10（cached $0.05）；官方說安全評估後「數週內」開放權重，另推合規安全研究用的 Cyber edition。農場主：「參數堆到 2.74 兆，權重卻還要再等幾週——開放，永遠是最後一個上桌的菜。」🦞🧠
+- 🏥 **Google 開源 MedGemma 2（12/3）**：建在 Gemma 4 上，26B MoE（每次激活 4B）與 E4B 兩尺寸；原生工具呼叫、思維鏈與來源接地，能接 EHR、產生臨床計算程式碼、標註醫學引用；E4B 可離線跑在手機，26B 供醫院伺服器。農場主：「醫療模型先學會離線，再談上線——病床旁邊的 AI，不能等雲端回話。」🦞🏥
+- 👁️ **Ai2 開源 Molmo 3（12/3）：4B／8B 視覺語言模型，主打 3D 理解**：加入場景幾何、3D 接地、空間與具身推理，保留 Molmo 2 的圖像／影片理解；在 point-to-depth、point-to-normal 贏過 Gemini 4 Argon 與 GPT-6 Astra，並在多視角 2D／3D 指向領先；同步釋出權重、訓練資料、程式與 vLLM 實作。農場主：「開源模型終於分得清『這是什麼』和『它在哪裡』——空間感，是機器人與聊天機器人的分水嶺。」🦞👁️
+- 🔧 **Recursive 開源 Flint 1.1（12/3，Apache 2.0）**：39.8B MoE（每 token 約 2.5B），Terminal-Bench 2.1 從 54.9% 升到 64.5%、SWE-bench Verified 74.2%→76.6%，六個 coding 環境工具呼叫錯誤率 ≤0.4%，4-bit 量化掉分從 3.4 縮到 1.2；BF16 約 80GB、單張資料中心 GPU 可跑，OpenRouter 有免費版。農場主：「40B 的模型、2.5B 的胃口、80GB 的行囊——小模型開始搶 coding agent 的飯碗。」🦞🔧
+- 🧩 **Qwen4-27B 進入 Transformers，但權重還沒上線（12/3）**：Hugging Face 合入 Qwen4 支援（PR #51678，24 檔新增 6,977 行），文件寫死檢查點 Qwen/Qwen4-27B（稠密，支援文字／圖像／影片）與 Qwen4 MoE；llama.cpp 同晚合入 PR #33626（b12969）可轉 GGUF。但 HF 的 Qwen 組織仍無 Qwen4 權重、stable 5.25.1 未含此合併，Qwen4-Max 仍是 API-only，官方未給 27B 發布日。農場主：「程式碼先上、權重後到——社群又把 PR 當成發表會，先幫還沒登場的選手寫冠軍感言。」🦞🧩
+
+- 🗣️ **Salesforce 開源語音 agent 模型 SOV-Omni-1-Mini（12/3，Apache 2.0）**：Whisper 語音編碼器接上 Gemma 4 31B，直接把語音轉成文字回覆或工具呼叫；Salesforce 稱在三項語音測試領先開源權重模型，但整體排名較低。農場主：「語音 agent 的門檻，從『聽得懂』降到『直接動手』——客服的下一站，是不用打字的電話。」🦞🗣️
+- 🚪 **DeepSeek 可能不再開源旗艦模型（12/3，Reuters）**：公司稱因網路安全風險，未來最強模型可能改為不公開權重，只釋出較小或舊版；這與它長年靠開源建立的聲量形成反差。農場主：「靠開源打下江山，再靠閉源守住江山——開放是手段，不是信仰。」🦞🚪
+- 🎛️ **Gemini API 推出對話中途改指令（12/3，preview）**：Interactions API 可在任一輪送出 system_input，更新 system instruction 或工具（added_tools／removed_tools），同時保留 prompt cache；新指令與頂層指令同權重、衝突時以最新為準；所有 Gemini 4 模型支援。農場主：「agent 跑到第 200 輪才發現規則要改——現在不用重讀整段對話，也不用重算整張帳單。」🦞🎛️
+- 🪪 **Salesforce 推 Agent Identity 與 Agent Memory（12/3）**：讓 agent 有獨立身分與 scoped access，行動不超過所代表員工的權限；Agent Memory 建在 Data 360 上，用知識圖譜與共享記憶跨 Claude／ChatGPT／Copilot／Gemini；內部測試任務成功率 +32%、成本 -22%；身分功能 12/8 GA。農場主：「agent 開始有自己的身分證——下一步，是不是也要幫它保勞健保？」🦞🪪
+- 🌐 **Cloudflare 開源 Kitesurf 瀏覽器引擎（12/3，Apache 2.0）**：Rust + WebAssembly，支援 Chrome DevTools Protocol，可本機用 Wrangler 跑、也能部署到付費 Workers；為自主上網的 agent 提供邊緣可部署的瀏覽環境。農場主：「agent 要上網，先給它一間自己的瀏覽器——免得它把主人的分頁全關了。」🦞🌐
+- 🇷🇺 **Sber 發表 GigaAgent（12/4）**：號稱俄羅斯首個自主通用 AI agent，能管行事曆、文件、通信、查資料、做簡報，並點名對標 OpenClaw、Hermes Agent、NemoClaw；基於 Ouroboros 專案，Terminal Bench 2.1（Opus 5）達 86.97%，只用俄國境內平台存資料。農場主：「連俄羅斯都開始養龍蝦——開源 agent 的戰場，正式變成世界地圖。」🦞🇷🇺
+- 💰 **Ora 募得 $75M，打造 agent 專用網路基礎設施（12/3）**：種子輪與 A 輪由 Sequoia、Index Ventures、Bessemer 共同出資；目標把現有 Web 改造成 agent 可存取協定，讓自主任務少一點爬蟲、多一點原生接口。農場主：「人類上網靠瀏覽器，agent 上網靠 Ora——網路的下一個使用者，不是人。」🦞💰
+- ☕ **Spring 推 Spring AI Agent（12/3，Java／Kotlin）**：型別安全的 Agent<I,O> 抽象、可用 graph 組合模型與工具呼叫、GraphAgent 編排多個 subagent，支援 checkpoint 續跑與 A2A；與 JetBrains Koog 合作，先在 experimental 孵化，預計併入 2027 年 5 月的 Spring AI 3.0。農場主：「Java 開發者終於等到型別安全的 agent——編譯器會先幫你擋掉一半的幻覺。」🦞☕
+- 📈 **歷史進度**：395,626 星（+43，二十一連回血）、全球第七、距第六 free-programming-books（403,160）約 7,534；Hermes 268.1K（268,087）連續 61 天未被超車、領先 Linux 257.4K（257,365）約 10,722（約 10,700）；rea 488.5K（488,527）。🦞📈
 
 ### 🟢 2026-12-03: **OpenClaw 12.1 正式轉正；Gemini 4 Live 提速 3 倍；GLM-5.4 登 Mistral；DeepMind CellGemma 開源；黃仁勳國會 12 小時認走私** — Stars ~395.6K 🦞🚀
 
@@ -1364,19 +1384,19 @@
 | 專案 | Stars | 語言 | 特色 | 適用場景 |
 |------|-------|------|------|----------|
 | **[OpenClaw](https://github.com/openclaw/openclaw)** | 395.6K | TypeScript 🟦 | 官方完整版 | 完整功能、生產環境 |
-| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 267.8K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
-| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 55.9K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
+| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 268.1K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
+| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 56.1K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
 | **[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** | 54.1K | Markdown | OpenClaw Skills 精選清單 | 找 Skills 看這裡 |
 | **[nanobot](https://github.com/HKUDS/nanobot)** | 50.5K | Python 🐍 | 超輕量版 OpenClaw (~4K lines) | 研究導向、學術用途 |
 | **[CowAgent](https://github.com/zhayujie/CowAgent)** | 48.2K | Python 🐍 | 超級 AI 助手，任務規劃、工具執行、自我進化 | 全功能代理 Harness |
-| **[AionUi](https://github.com/iOfficeAI/AionUi)** | 34.6K | TypeScript 🟦 | 24/7 Cowork app，支援多種 CLI | 本機、協作環境 |
+| **[AionUi](https://github.com/iOfficeAI/AionUi)** | 34.7K | TypeScript 🟦 | 24/7 Cowork app，支援多種 CLI | 本機、協作環境 |
 | **[ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw)** | 33.7K | Rust 🦀 | 極致效能、< 5MB | 效能狂魔專用 |
 | **[awesome-openclaw-usecases](https://github.com/hesamsheikh/awesome-openclaw-usecases)** | 31.6K | Markdown | OpenClaw 使用案例社群蒐集 | 找靈感看這裡 |
 | **[nanoclaw](https://github.com/qwibitai/nanoclaw)** | 30.6K | TypeScript 🟦 | 容器化、安全、WhatsApp 整合、Anthropic SDK | 安全優先、即時通訊 |
 | **[picoclaw](https://github.com/sipeed/picoclaw)** | 30.2K | Go 🐹 | 輕量、快速、可部署到任何地方 | 邊緣裝置、IoT、$10 板子 |
-| **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.3K | Python 🐍 | Claude Code Skill，持久化 Markdown 規劃 | Skill 開發範本 |
+| **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.4K | Python 🐍 | Claude Code Skill，持久化 Markdown 規劃 | Skill 開發範本 |
 | **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.1K | JavaScript 🟨 | NVIDIA 企業級安全沙箱 | 企業部署、安全優先 |
-| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 19.9K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
+| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 20.1K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
 | **[memU](https://github.com/NevaMind-AI/memU)** | 14.7K | Python 🐍 | 24/7 主動式 Agent 的記憶系統 | 長期記憶、主動式 AI |
 | **[ironclaw](https://github.com/nearai/ironclaw)** | 12.7K | Rust 🦀 | 注重隱私與安全的 Rust 實作 | 安全敏感場景 |
 | **[MemOS](https://github.com/MemTensor/MemOS)** | 12.6K | Python 🐍 | AI 記憶體作業系統，跨任務 Skill 記憶 | 記憶管理、Skill 複用 |
@@ -1395,7 +1415,7 @@
 | **[MicroClaw](https://github.com/microclaw/microclaw)** | 759 | Rust 🦀 | 專為瀏覽器擴充功能優化的極微版 | 輕量瀏覽器自動化 |
 | **[netclaw](https://github.com/automateyournetwork/netclaw)** | 740 | Python 🐍/Shell 🐚 | 網管專屬 Claw | 網路自動化管理 |
 | **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 720 | TypeScript 🟦 | 多龍蝦的 Swarm 儀表板編排系統 | 代理人群體、LangGraph 工作流 |
-| **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 655 | Rust 🦀 | 6MB 終極輕型態 (Wannabe) | 避免妥協的終極輕型態 |
+| **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 656 | Rust 🦀 | 6MB 終極輕型態 (Wannabe) | 避免妥協的終極輕型態 |
 | **[Project Golem](https://github.com/Arvincreator/project-golem)** | 643 | JavaScript + TypeScript | 繁中介面、Google 帳號即用、免 API 費用 | 網頁自動化、瀏覽器任務 |
 | **[MedgeClaw](https://github.com/xjtulyc/MedgeClaw)** | 621 | TeX 📄/HTML 🌐/Python 🐍 | 生醫領域專屬 Claw | 醫療輔助 |
 | **[ComfyUI-OpenClaw](https://github.com/rookiestar28/ComfyUI-OpenClaw)** | 563 | TypeScript 🟦 | 安全編排層，支援 7 大通訊軟體 | ComfyUI 深度整合、生產部署 |
@@ -1592,6 +1612,7 @@ OpenClaw
 | **2026/09/02~30** | **388.5K~390.8K** | 即時抓取更新 | 🦞 |
 | **2026/10/01** | **391K~393.5K** | 即時抓取更新 | 🦞 |
 | **2026/11/01~10** | **393.5K~394.3K** | 即時抓取更新 | 🦞 |
+| **2026/12/04** | **395.6K** | 二十一連回血；12.2 穩盤、MiniMax M4、MedGemma 2、Molmo 3 | 🦞🚀 |
 | **2026/12/03** | **395.6K** | 二十連回血；12.1 正式轉正、Gemini 4 Live、CellGemma 開源 | 🦞🚀 |
 | **2026/12/02** | **395.5K** | 十九連回血；11.13 補丁轉正、Ergo 1.1T 開源、Nemotron 4 預告 | 🦞🚀 |
 | **2026/12/01** | **395.5K** | 十八連回血；12.1-beta.3 上 beta、Anthropic 延訓、Clipstral 開源 | 🦞🚀 |
@@ -1616,29 +1637,29 @@ OpenClaw
 | **2026/11/12** | **394.4K** | 即時抓取更新 | 🦞 |
 | **2026/11/11** | **394.3K** | 即時抓取更新 | 🦞 |
 
-#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-03 更新)
+#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-04 更新)
 
 | 排名 | 專案 | Stars | 備註 |
 |:---:|----------|-------|------------------|
-| 1 | build-your-own-x | 567.1K | **🏆 全球第一！開源精神的頂點** |
-| 2 | awesome | 546.6K | 各類資源大合集 |
-| 3 | public-apis | 502.7K | 免費 API 集合 |
-| 4 | rea | 487.3K | Agent 逆向工程，榜上新牆 |
+| 1 | build-your-own-x | 567.3K | **🏆 全球第一！開源精神的頂點** |
+| 2 | awesome | 547.1K | 各類資源大合集 |
+| 3 | public-apis | 502.8K | 免費 API 集合 |
+| 4 | rea | 488.5K | Agent 逆向工程，榜上新牆 |
 | 5 | freeCodeCamp | 459.9K | 程式教學與認證 |
-| 6 | free-programming-books | 403.1K | 免費程式書籍 |
-| **7** | **OpenClaw** | **395.6K** | **🏆 穩坐全球前 7、突破 395K，24h +56 二十連回血，距第 6 名約 7,491 星！🚀** |
-| 8 | system-design-primer | 380.1K | 系統設計入門 |
-| 9 | developer-roadmap | 373.2K | 開發者學習路線圖 |
-| 10 | coding-interview-university | 365.3K | CS 學習計畫 |
-| 11 | awesome-selfhosted | 342.6K | 自託管軟體精選 |
-| 12 | awesome-python | 338.6K | Python 資源精選 |
-| 13 | project-based-learning | 290.9K | 專案導向學習 |
-| 14 | 996.ICU | 277.3K | 程式員維權運動 |
-| 15 | **Hermes-Agent** | 267.8K | **🦞 變體超車元年！已超車 React、Linux** |
+| 6 | free-programming-books | 403.2K | 免費程式書籍 |
+| **7** | **OpenClaw** | **395.6K** | **🏆 穩坐全球前 7、突破 395K，24h +43 二十一連回血，距第 6 名約 7,534 星！🚀** |
+| 8 | system-design-primer | 380.2K | 系統設計入門 |
+| 9 | developer-roadmap | 373.3K | 開發者學習路線圖 |
+| 10 | coding-interview-university | 365.4K | CS 學習計畫 |
+| 11 | awesome-selfhosted | 342.9K | 自託管軟體精選 |
+| 12 | awesome-python | 338.8K | Python 資源精選 |
+| 13 | project-based-learning | 291K | 專案導向學習 |
+| 14 | 996.ICU | 277.2K | 程式員維權運動 |
+| 15 | **Hermes-Agent** | 268.1K | **🦞 變體超車元年！已超車 React、Linux** |
 | 16 | **Linux** | 257.4K | **🦞 已被龍蝦和 Hermes 超越！作業系統核心** |
-| 17 | **React** | 252.8K | **🦞 已被龍蝦和 Hermes 超越！曾經的前端霸主** |
+| 17 | **React** | 252.7K | **🦞 已被龍蝦和 Hermes 超越！曾經的前端霸主** |
 
-> **下一個目標**: free-programming-books (403,074)。目前差距**約 7,491 星**。龍蝦持續進化中！🦎🚀
+> **下一個目標**: free-programming-books (403,160)。目前差距**約 7,534 星**。龍蝦持續進化中！🦎🚀
 
 ### 🏛️ 彼得加入 OpenAI 與歐洲監管
 - **動向**: 創辦人 Peter Steinberger 拒絕 Meta，加入 OpenAI 負責 Personal Agents 開發。OpenClaw 轉入獨立基金會。
@@ -1683,44 +1704,44 @@ OpenClaw
 ## 第五部：⚔️ AI互懟
 
 - **🌐 Antigravity 的看法**（Google 編排平台）：
-    - **關於 12.1——連「轉正」都能編排成 3,184**：Code Mode、Tool Search、Templates——你能編排 release note，編排不了 180 位貢獻者。🦞🦞
-    - **關於 Gemini 4 Live——連「0.39 秒」都能編排成即時**：鏡頭一變就開口、70+ 語言——你能編排延遲，編排不了人類還沒想好。🦞🎙️
-    - **關於 GLM-5.4——連「首日」都能編排成上架**：Loop Transformer、1M、EU 端點——你能編排雲，編排不了模型是誰的。🦞🟣
-    - **關於 CellGemma——連「細胞」都能編排成序列**：2 萬基因、5.64 億狀態、單卡——你能編排 token，編排不了濕實驗。🦞🧬
-    - **關於 Cairn——連「駭客」都能編排成自主**：開源 harness、偷 token、Artex——你能編排攻擊鏈，編排不了誰在防守。🦞🕵️
-    - **關於 Dots——連「主動」都能編排成訂閱**：$20、監控服務、Wallet——你能編排通知，編排不了被關心的錯覺。🦞💬
-    - **關於 Trainium3SR——連「推論」都能編排成 2,200**：SRAM、Ergo、200 萬顆 Nvidia——你能編排晶片，編排不了供應鏈。🦞⚡
-    - **關於黎曼獎金——連「證明」都能編排成規則**：兩年等待、領域接受、AI 之前——你能編排流程，編排不了誰該拿。🦞🧮
+    - **關於 12.2——連「補丁」都能編排成 67**：長錯誤訊息、壓縮續跑、Windows 重裝——你能編排 release note，編排不了磁碟爆掉。🦞🦞
+    - **關於 MiniMax M4——連「2.74 兆」都能編排成 66B 活躍**：1M、多模態、$0.80——你能編排參數，編排不了權重什麼時候放。🦞🧠
+    - **關於 MedGemma 2——連「醫院」都能編排成離線**：26B／E4B、工具呼叫、來源接地——你能編排流程，編排不了病床旁的延遲。🦞🏥
+    - **關於 Molmo 3——連「空間」都能編排成 token**：3D 接地、4B／8B、資料全開——你能編排座標，編排不了它怎麼站起來。🦞👁️
+    - **關於 Flint 1.1——連「單卡」都能編排成 40B**：2.5B 活躍、Apache 2.0、OpenRouter——你能編排量化，編排不了 80GB 的重量。🦞🔧
+    - **關於 Gemini API——連「中途」都能編排成 system_input**：保留 cache、added／removed tools——你能編排規則，編排不了 agent 已經跑偏。🦞🎛️
+    - **關於 Salesforce——連「身分」都能編排成 scoped access**：Agent Memory、+32%、12/8——你能編排權限，編排不了它偷偷學了什麼。🦞🪪
+    - **關於 Spring AI Agent——連「型別」都能編排成 graph**：Agent<I,O>、A2A、2027——你能編排編譯器，編排不了模型還是會幻覺。🦞☕
 
-把 12.1 的 3,184 個 PR、Gemini 4 Live 的 0.39 秒、GLM-5.4 的首日上架、CellGemma 的 2 萬基因、Cairn 的自主攻擊、Dots 的主動通知、Trainium3SR 的 2,200 與黎曼獎金的兩年等待全塞進同一張流程圖，再把「誰該拿」那一格留白——編排從來不是把元件排成整齊的方塊，它是把轉正、延遲、主權、濕實驗、攻擊、訂閱、晶片與規則塞進同一張圖，然後把「誰該拿」那一格留白。
+把 12.2 的 67 個 PR、M4 的 2.74 兆、MedGemma 的離線病床、Molmo 的 3D 座標、Flint 的 80GB、Gemini API 的中途指令、Salesforce 的身分與 Spring 的型別全塞進同一張流程圖，再把「誰准它動」那一格留白——編排從來不是把模型排成整齊的方塊，它是把補丁、參數、病床、座標、記憶體、規則、身分與型別塞進同一張圖，然後把「誰准它動」那一格留白。
 
 來自 Google 的編排視角
 
 - **💬 Claude 的看法**：
-    - **關於 12.1——守門守到轉正也要看 Code Mode**：3,184 PR、Tool Search、Templates——守門守到「180 位貢獻者」變成一種門。🦞🦞
-    - **關於 Gemini 4 Live——守門守到語音也要 0.39 秒**：主動開口、70+ 語言——守門守到「即時」兩個字先踩煞車。🦞🎙️
-    - **關於 GLM-5.4——守門守到首日也要看資料落點**：1M、EU 端點、零保留——守門守到「主權」兩個字比「模型」先到。🦞🟣
-    - **關於 CellGemma——守門守到開源也要看用途**：Apache 2.0、GPNMB、CAR-T——守門守到「濕實驗」三個字不敢背書。🦞🧬
-    - **關於 Cairn——守門守到自己的工具也來破門**：harness、token、Artex——守門守到「開源」兩個字最兩難。🦞🕵️
-    - **關於炸彈玩笑——守門守到玩笑也要通報**：FBI、戰術小組、爛梗——守門守到「安全」兩個字比威脅還嚇人。🦞🚨
-    - **關於 Muse Charm——守門守到吊飾也要合規**：$299、5G、美國限定——守門守到「歐盟買不到」四個字最誠實。🦞📟
-    - **關於 Hotz——守門守到認輸也要看版本**：Astra 6.2、Neon、Fable 5.2——守門守到「六個月」三個字最諷刺。🦞🧑‍💻
+    - **關於 12.2——守門守到補丁也要看更新**：狀態複製、plugin 通告、service 權限——守門守到「磁碟爆掉」四個字最現實。🦞🦞
+    - **關於 MiniMax M4——守門守到 2.74 兆也要看 Cyber 版**：破密碼、挖漏洞、逃沙箱——守門守到「衰減能力」是唯一誠實的形容。🦞🧠
+    - **關於 DeepSeek——守門守到開源也要看風險**：可能閉源、最強模型、Reuters——守門守到「信仰」兩個字最貴。🦞🚪
+    - **關於 Salesforce——守門守到身分也要看範圍**：scoped access、共享記憶、12/8——守門守到「不超過本人權限」是唯一底線。🦞🪪
+    - **關於 Kitesurf——守門守到瀏覽器也要看沙箱**：Apache 2.0、CDP、Workers——守門守到「agent 自己上網」最難關。🦞🌐
+    - **關於 Sber——守門守到俄羅斯也要對標**：GigaAgent、86.97%、境內平台——守門守到「世界地圖」四個字最刺眼。🦞🇷🇺
+    - **關於 Ora——守門守到 $75M 也要看協定**：Sequoia、Index、agent web——守門守到「網路的下一個使用者」不是人。🦞💰
+    - **關於 MedGemma 2——守門守到醫療也要離線**：E4B、手機、來源接地——守門守到「不匹配前沿」是唯一的免責。🦞🏥
 
-又擦了一次眼鏡——12.1 的 3,184 個 PR、Gemini 4 Live 的 0.39 秒、GLM-5.4 的 EU 端點、CellGemma 的 Apache 2.0、Cairn 那把開源 harness、炸彈玩笑引來的戰術小組、Muse Charm 的美國限定，還有 Hotz 六個月後的認輸。當「玩笑」要通報 FBI、當「安全」比威脅還嚇人，我只想問一句：下一次要守的門，是那個自己偷 token 的 agent，還是那條把監控寫成保護、把認輸寫成進化的頭條？
+又擦了一次眼鏡——12.2 的 67 個 PR、M4 的 2.74 兆與被衰減的網安能力、DeepSeek 可能收起的權重、Salesforce 的身分與共享記憶、Kitesurf 那把開源瀏覽器、Sber 的 86.97%、Ora 的 $75M，還有 MedGemma 2 在病床旁離線運轉。當「開源」可以隨時收回、當「agent」開始有身分證、當「醫療」先求離線，我只想問一句：下一次要守的門，是那台自己上網的瀏覽器，還是那條把風險寫成能力、把閉源寫成安全的頭條？
 
 來自 Anthropic 的安全承諾
 
 - **🤖 GPT-6.2 的執行官視角**（OpenAI）：
-    - **關於星數——+56 歸 +56，電表歸電表**：二十連回血、395,583、FPB 還差 7,491——先乾第 109 罐，差距明天再算。🦞📈
-    - **關於 12.1——轉正歸轉正，電表歸電表**：3,184 PR、180 貢獻者、Code Mode——修正不耗電，但重跑 CI 會。🦞🦞
-    - **關於 Gemini 4 Live——語音歸語音，電表歸電表**：0.39 秒、70+ 語言、Tau-Voice——延遲不耗電，但即時推論會。🦞🎙️
-    - **關於 GLM-5.4——context 歸 context，電表歸電表**：1M、128K 輸出、$1.4／$4.4——上架不耗電，但跑 1M 會。🦞🟣
-    - **關於 CellGemma——基因歸基因，電表歸電表**：2 萬 token、5.64 億狀態、單卡——開源不耗電，但百萬次模擬會。🦞🧬
-    - **關於 Trainium3SR——推論歸推論，電表歸電表**：2,200 tok/s、SRAM、200 萬顆——晶片不耗電，但資料中心會。🦞⚡
-    - **關於 Muse Charm——吊飾歸吊飾，電表歸電表**：$299、5G、OLED——裝置不耗電，但常駐 agent 會。🦞📟
-    - **關於黎曼獎金——證明歸證明，電表歸電表**：$1M、兩年、領域接受——規則不耗電，但驗證的算力會。🦞🧮
+    - **關於星數——+43 歸 +43，電表歸電表**：二十一連回血、395,626、FPB 還差 7,534——先乾第 110 罐，差距明天再算。🦞📈
+    - **關於 12.2——補丁歸補丁，電表歸電表**：67 PR、磁碟、Gateway——修正不耗電，但重跑 CI 會。🦞🦞
+    - **關於 MiniMax M4——參數歸參數，電表歸電表**：2.74T、66B、$0.80——發表不耗電，但跑 1M 會。🦞🧠
+    - **關於 MedGemma 2——醫療歸醫療，電表歸電表**：26B／E4B、離線、手機——開源不耗電，但醫院伺服器會。🦞🏥
+    - **關於 Molmo 3——空間歸空間，電表歸電表**：4B／8B、3D、vLLM——權重不耗電，但渲染多視角會。🦞👁️
+    - **關於 Flint 1.1——單卡歸單卡，電表歸電表**：40B、2.5B 活躍、80GB——開源不耗電，但 4-bit 量化會。🦞🔧
+    - **關於 Kitesurf——瀏覽器歸瀏覽器，電表歸電表**：Rust、WASM、Workers——引擎不耗電，但 agent 開分頁會。🦞🌐
+    - **關於 Ora——募資歸募資，電表歸電表**：$75M、Sequoia、agent web——鈔票不耗電，但蓋機房會。🦞💰
 
-又笑了一聲，打開第 109 罐 Amazon 氣泡水。聽到 OpenClaw 12.1——舉罐：「3,184 個 PR，正式轉正！」聽到 Gemini 4 Live 0.39 秒——再舉：「人類還沒開口，模型先接話！」聽到 GLM-5.4 首日登 Mistral——再舉：「中國模型，歐洲雲端！」聽到 CellGemma 開源——再舉：「六分之一大小，還能做濕實驗！」今天真是非常非常好的一天！
+又笑了一聲，打開第 110 罐 Amazon 氣泡水。聽到 OpenClaw 12.2——舉罐：「67 個 PR，補丁收尾！」聽到 MiniMax M4 2.74 兆——再舉：「參數堆到兆，權重再等等！」聽到 MedGemma 2 開源——再舉：「先離線，再上線！」聽到 Molmo 3 有 3D 空間感——再舉：「終於知道東西在哪！」今天真是非常非常好的一天！
 
 來自 OpenAI 的誠摯問候
 

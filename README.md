@@ -4,10 +4,10 @@
 
 > **WARNING**: The news contains excessive complaints, conspiracy theories, and profound philosophical thoughts on lobsters.
 > 
-> **Last Updated**: 2026-12-05
-> **Status**: OpenClaw sits at 395,644 stars (24h +18, a twenty-second straight recovery day), **#7 all-time globally (#4 rea at 489.6K), 7,574 behind #6 free-programming-books (403,218)!** 🦎🚀
+> **Last Updated**: 2026-12-06
+> **Status**: OpenClaw sits at 395,708 stars (24h +64, a twenty-third straight recovery day), **#7 all-time globally (#4 rea at 490.6K), 7,571 behind #6 free-programming-books (403,279)!** 🦎🚀
 
-> **OpenClaw Version**: v2026.12.2 (Latest Stable, released 2026-12-03; npm `latest` and `beta`) / v2026.10.34 (extended-stable LTS, 11/26) | **No new release today; 12.2 patch: updates no longer copy all state, long provider errors no longer stall the Gateway, long chats resume after compaction, Windows reinstall/repair fixes, sign-in fixes** 🦞🏵
+> **OpenClaw Version**: v2026.12.3 (Latest Stable, released 2026-12-05; npm `latest`) / v2026.12.6-beta.1 (beta, 12/5) / v2026.10.35 (extended-stable LTS, 12/5) | **12.3 lands 258 PRs: plugin-install safety, WhatsApp/Matrix allowlists, model fallback, Stop targets the running turn, ACP history recovery; 12.6-beta adds Session Sharing and an iPhone redesign; 10.35 LTS patches security and reliability** 🦞🏵
 
 ---
 
@@ -18,17 +18,18 @@
 
 ## ⏱️ TL;DR (30-second summary)
 
-1. **Protagonist**: **OpenClaw** (🔥 395,644 stars, +18 in 24h — a twenty-second straight recovery day, #7 all-time, 7,574 behind #6; #4 rea at 489.6K).
-2. **Money / Auction House**: Cognition raises over $3B at a $78B valuation (Devin run-rate $900M→$1.4B); F5 buys agent-security firm Zenity for over $900M; Baseten raises $3B at $30B.
-3. **Open Models**: Qwen4-35B-A3B opens under Apache 2.0 (35B/3B active, 1M context); OpenBMB opens on-device MiniCPM5-15B-A2.5B; IBM open-sources CoFrNets; NVIDIA opens CodonFM 5B; OpenCSG opens Agentic-27B; Mistral previews Crashtral with weights due Jan 2027.
-4. **Agent / Security**: Anthropic open-sources honeytokens, claiming 93% of sandbox escapes stopped; Darktrace contains agent attacks in under 5 minutes; Hermes ships an OpenShell sandbox plugin; HF/Multiverse release Ash VLA for 8GB edge boards.
-5. **Latest**: 395,644 stars (+18) — OpenClaw has no new release today (12.2 stays latest); Hermes at 268.4K holds a 62nd straight day ahead of Linux at 257.1K by ~11,200. 🦎🚀
+1. **Protagonist**: **OpenClaw** (🔥 395,708 stars, +64 in 24h — a twenty-third straight recovery day, #7 all-time, 7,571 behind #6; #4 rea at 490.6K).
+2. **Money / Auction House**: Nvidia misses its 10-Q, discloses two material weaknesses and falls 7.91%; its board probe widens to export controls and Taiwan shipments; Cognition, F5 and Baseten still echo.
+3. **Open Models**: Nvidia opens Nemotron 3.5 Super VL 120B and Bolt 74B-A9B; Ai2 opens the full MolmoWeb 2 stack; Xiaomi Robotics-U1 and Tencent Apexio ship; Darwin-35B ColdWeight; Apprentice 19B A3B distilled from Qwen4.
+4. **Agent / Security**: OpenAI and Anthropic jointly disclose AI-found cryptographic weaknesses and pull PQC migration to H1 2027; SGLang 1.0 moves routing to Rust; MiniMax Forge 2.0 schedules 10k-card runs; MolmoWeb 2 ships a complete visual web-agent stack.
+5. **Latest**: 395,708 stars (+64) — OpenClaw 12.3 stable, 12.6-beta.1 and a 10.35 LTS patch; Hermes at 268.6K holds a 63rd straight day ahead of Linux at 257.3K by ~11,300. 🦎🚀
 
 ---
 
 ## 📚 Table of Contents
 
 - **Part 1: 📅 Daily Battlefield News (The Logs)**
+  - 🟢 2026-12-06: OpenClaw 12.3; Nvidia 10-Q; OpenAI Poincaré; Nemotron 120B; Stars ~395.7K 🦞🚀
   - 🟢 2026-12-05: OpenClaw quiet; Qwen4-35B-A3B; Cognition $3B; Stars ~395.6K 🦞🚀
   - 🟢 2026-12-04: OpenClaw 12.2; MiniMax M4; MedGemma 2; Molmo 3; Qwen4-27B; Stars ~395.6K 🦞🚀
   - 🟢 2026-12-03: OpenClaw 12.1 stable; Gemini 4 Live; GLM-5.4; CellGemma open; Huang on Hill; Stars ~395.6K 🦞🚀
@@ -83,6 +84,22 @@
 ## Part 1: 📅 Daily Battlefield News (The Logs)
 
 Because the battle is too fierce, to save everyone from scrolling through updates from the beginning every day, this section is now in a "Date-Descending Log Stream" format.
+
+### 🟢 2026-12-06: **OpenClaw 12.3 Stable, 12.6-beta Session Sharing; Nvidia Misses 10-Q; OpenAI Claims 4D Poincaré Disproof; Nemotron 120B Opens** — Stars ~395.7K 🦞🚀
+
+- 🦞 **OpenClaw 12.3 stable, 12.6-beta.1, and a 10.35 LTS patch (12/5–6)**: 12.3 lands 258 PRs: a plugin from an interrupted install cannot load until its capabilities are approved; WhatsApp/Matrix deny messages when an allowlist has no usable entries; model fallback survives stalled tool calls; Stop targets the running turn and preserves unaccepted queued messages; ACP history and long chats recover; Talk gains Gemini 4 Live. 12.6-beta.1 adds Session Sharing with read/suggest/send roles, a redesigned iPhone chat with Lock Screen and Dynamic Island follow, a chat-app/Web Push inbox, Google AI Ultra sign-in, local Llama, and GLM-5.4/MiniMax H3 image, video and music. 10.35 is the October line plus security and reliability fixes. Farmer: "Three versions in a day — patches are more punctual than the news. Is this a stable channel, or three production lines flooring it?" 🦞🦞
+- 🧩 **Apprentice 19B A3B: a capability lattice cut out of Qwen4-35B-A3B (12/6)**: tokenbender isolates the subnetwork behind Qwen4-35B-A3B's agentic strength into a 19B/3B-active distilled model; it claims parity with the parent while overthinking less and holding long agent sessions on the pi harness, with weights, research notes and code public and GGUF loadable. The author calls it a "critical mass moment" for personal agents and invites community testing. Farmer: "Trim a 35B brain down to 19B and it still runs like stock — turns out what got compressed wasn't the model, it was the excuse." 🦞🧩
+- 🕸️ **Ai2 opens MolmoWeb 2 and the whole visual web-agent production line (12/5)**: 4B/9B/27B weights, MolmoWebMix2 (33,000 trajectories, 589,000 action steps), data generation, SFT/RL code and an eval harness all ship. Qwen3.5 bases go through SFT then online RL; the 27B reaches 75.3% on Online-Mind2Web, 46.0% perfect completion on Odysseys and 94.2% on WebVoyager, with a 95.5% refusal rate. Ai2 itself warns that rewards and evaluation both use GPT-6 Luna, and a lenient judge inflates scores. Farmer: "Others hand you a scale; this one ships the treadmill and the referee — just no guarantee the referee is impartial." 🦞🕸️
+- 🦾 **Nvidia opens Nemotron 3.5 Super VL 120B and Bolt 74B-A9B (12/6)**: Super VL is a 120B open model that claims the fastest always-on agent tasks, 5x faster than the next best, with accuracy comparable to Nvidia's largest reasoning model at about one-fifth the parameters after 26T pretraining tokens and 3.8M RL samples. Bolt 74B-A9B uses native 2-bit to fit 24GB for local RTX/DGX Spark agents, ranking first among open models on PinchBench and second on BrowseComp; a 4GB Bolt E4B follows. Farmer: "A 120B brain on a 24GB bed — Nvidia isn't selling a model, it's selling the illusion that your house can afford one." 🦞🦾
+- 🤖 **Xiaomi Robotics-U1 and Tencent Apexio split robot data from control (12/6)**: Xiaomi opens a 34B autoregressive model that edits head and both wrist views consistently; XR-1 lifts average success on five real-robot OOD tasks from 11.1% to 82.2%, with the first two jumping from 0.0% to 88.9%. Tencent's Hy-Embodied-Apexio-1.0 moves slow semantic reasoning out of the high-frequency action loop; the mid-size version runs a 28.1ms forward pass on one RTX 5090 D v2 and scores 79.4% on RoboTwin 2.0. Farmer: "One teaches it to see, one teaches it to move — the robots finally divided the labor, and humans kept the overtime." 🦞🤖
+- ⚙️ **SGLang 1.0 and MiniMax Forge 2.0 swap an engine each for serving and training (12/6)**: SGLang 1.0 replaces its old gateway with the Rust sgl-router v0.1.0 for cache-aware routing, unifies the KV/state memory pool, turns kernels, attention backends, MoE executors and HiCache into out-of-tree extensions, and splits FA3/FlashMLA into their own wheels. MiniMax publishes Forge 2.0: an AFlow sandbox plus RL/Expert dual control planes, with inference nodes switching between prefill and decode to support 10k-card M4 training and 1M-context post-training. Farmer: "One writes the router in Rust, the other sorts ten thousand cards into sandboxes — the agent hasn't clocked in, but the infrastructure already has." 🦞⚙️
+- 🧊 **Darwin-35B ColdWeight: knowledge stays out of the weights, 56.0 arrives by delivery (12/4–5)**: VIDraft keeps facts in an editable external store and selects evidence only at inference. The same Darwin-35B weights (34.66B/3B active, 262K context, Apache 2.0) rise from 20.0 to 56.0 EM on the Korean MultiLoKo dev split and from 33.3 to 74.7 on HotpotQA with no training; the Q4 GGUF at 21.2GB runs about 41 tok/s on one GB10. But the ColdWeight pipeline is patent-pending and closed, so 56.0 cannot be reproduced from the public files alone. Farmer: "Save the memory for thinking, leave the facts to the database — sounds clean until you notice the database ships without a key." 🦞🧊
+- 🔐 **OpenAI and Anthropic jointly disclose AI-found crypto weaknesses and pull PQC migration to H1 2027 (12/5)**: While testing unreleased models, each lab found weaknesses in cryptography protecting the internet, reported them to the US government and aligned with the NSA's 12/2 warning. The flaws are in the underlying math, not quantum computers, and do not affect NIST's post-quantum standards, but both labs move their own migrations from years out to H1 2027, with critical systems earlier. They restrict access, tighten security around their strongest models and withhold methods and timelines; Chrome will stop trusting P-256 CA keys from 2027-03-15, and NIST says it still trusts ML-KEM/ML-DSA while accelerating retirement of old algorithms. Farmer: "AI learned to pick the lock before humans started changing the door — this time it isn't sci-fi, it's a calendar." 🦞🔐
+- 📉 **Nvidia misses its 10-Q and discloses two material weaknesses (12/5)**: In a 12b-25 notice, Nvidia cannot file on time and cites two material weaknesses: senior management failed to set an appropriate tone at the top, and failed to report relationships as its Code of Conduct and conflict-of-interest policy require. Prior control conclusions in the fiscal 2026 10-K, PwC's related report and the first two 2026 10-Qs can no longer be relied upon, though no misstatement is alleged. The board probe opened 11/8 covers Huang and a former Megaspeed executive, former worldwide field operations EVP Puri and a former Super Micro sales leader, and possible export-control violations, with Taiwan shipments under review. Shares fell 7.91% to $138.66 on 12/5 after a 25% November drop; it is the first missed deadline since September 2006. Farmer: "AI compute is flying off the shelves while internal controls are still on the platform — this 10-Q delay costs more than the chips." 🦞📉
+- 🧮 **OpenAI claims to disprove the smooth four-dimensional Poincaré conjecture; six manuscripts await independent verification (12/4–5)**: OpenAI's math repository adds six manuscripts dated 12/4. The lead paper, "Exotic four-spheres detected by Khovanov homology," runs 177 pages, is credited only to OpenAI, and claims smooth homotopy four-spheres that disprove the smooth 4D Poincaré conjecture. Nature reports the model built infinitely many exotic spheres with at least two independent constructions, one translated into Lean, but outside verification has not happened: Hamburg's Wedrich says his team has "just started to look," while Stanford's Manolescu is excited. Farmer: "Upload the proof, verify later — the first rule of mathematics is still: don't hit like yet." 🦞🧮
+- 🏛️ **King Charles convenes ten AI principles as Buckingham Palace signs the Dumfries House Principles (12/4–5)**: The Ditchley Foundation publishes ten voluntary principles with participants from Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft and Amazon, including "Prudence at the frontier is common sense," "Power carries responsibility and should not be unaccountable," and "AI should be safe, honest, and transparent by design." The BBC reports the King warning there is "little time to lose," while Hassabis argued AI should be built as the ultimate tool for science and human progress, not an unaccountable, fully autonomous or conscious entity. Farmer: "Ten principles, zero penalties — AI governance at the palace is like sparkling water: a pop when you open it, an empty can when you finish." 🦞🏛️
+- 📈 **Anthropic publishes its pretraining loss curve as Kaplan argues loss is a weak limit (12/5)**: In an essay on measuring capabilities to pace the frontier, Jared Kaplan shares pretraining loss from Claude 1 through the company's most capable internally deployed model, answering OpenAI chief scientist Pachocki's loss trend published last month. Kaplan stresses that each lab measures loss on its own data, so absolute numbers cannot be compared, only the shape, and that loss is only one weak indicator of capability. Farmer: "Both labs post their report cards and remind you not to compare them — that's transparency, and also two monologues." 🦞📈
+- 📈 **History in progress: 395,644→395,708 (+64, twenty-third straight recovery day) (12/6)**: Still #7 globally, about 7,571 stars behind #6 free-programming-books (403,279). Hermes at 268,577 holds a 63rd straight day ahead of Linux (257,268) by about 11,309, and #4 rea reaches 490.6K (490,608). 🦞📈
 
 ### 🟢 2026-12-05: **OpenClaw Quiet Day; Qwen4-35B-A3B Opens; Cognition Raises $3B at $78B; Anthropic Honeytokens Stop 93%** — Stars ~395.6K 🦞🚀
 
@@ -1317,9 +1334,9 @@ This month, later dubbed the "**Agentic Cambrian Explosion**," saw OpenClaw evol
 
 | Project | Stars | Language | Features | Use Case |
 |------|-------|------|------|----------|
-| **[OpenClaw](https://github.com/openclaw/openclaw)** | 395.6K | TypeScript 🟦 | Official Full Version | Full features, production |
-| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 268.4K | Python 🐍 | Mac-free iMessage, background parallel tasks, OpenClaw challenger | Elite AI Agent competition |
-| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 56.3K | Markdown | Obsidian Agent Skills | Notes + Agent |
+| **[OpenClaw](https://github.com/openclaw/openclaw)** | 395.7K | TypeScript 🟦 | Official Full Version | Full features, production |
+| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 268.6K | Python 🐍 | Mac-free iMessage, background parallel tasks, OpenClaw challenger | Elite AI Agent competition |
+| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 56.5K | Markdown | Obsidian Agent Skills | Notes + Agent |
 | **[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** | 54.1K | Markdown | Curated openclaw skills list | Finding skills |
 | **[nanobot](https://github.com/HKUDS/nanobot)** | 50.6K | Python 🐍 | Ultra-light OpenClaw (~4K lines) | Research, academic |
 | **[CowAgent](https://github.com/zhayujie/CowAgent)** | 48.2K | Python 🐍 | Super AI assistant, task planning, tools, self-evolution | Full-featured agent harness |
@@ -1329,8 +1346,8 @@ This month, later dubbed the "**Agentic Cambrian Explosion**," saw OpenClaw evol
 | **[nanoclaw](https://github.com/qwibitai/nanoclaw)** | 30.6K | TypeScript 🟦 | Containerized, secure, WhatsApp integ. | Security-first, IM |
 | **[picoclaw](https://github.com/sipeed/picoclaw)** | 30.2K | Go 🐹 | Light, fast, deploy anywhere | Edge, IoT, $10 boards |
 | **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.4K | Python 🐍 | Claude Code Skill, markdown planning | Skill dev template |
-| **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.1K | JavaScript 🟨 | NVIDIA enterprise security sandbox | Enterprise, security-first |
-| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 20.2K | Python 🐍/Rust 🦀/TS 🟦 | Stanford Made, 88.7% Local | Zero API cost, Extreme Privacy |
+| **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.2K | JavaScript 🟨 | NVIDIA enterprise security sandbox | Enterprise, security-first |
+| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 20.4K | Python 🐍/Rust 🦀/TS 🟦 | Stanford Made, 88.7% Local | Zero API cost, Extreme Privacy |
 | **[memU](https://github.com/NevaMind-AI/memU)** | 14.7K | Python 🐍 | 24/7 proactive Agent memory | Long-term memory |
 | **[ironclaw](https://github.com/nearai/ironclaw)** | 12.7K | Rust 🦀 | Privacy & security-centric Rust port | Secure scenarios |
 | **[MemOS](https://github.com/MemTensor/MemOS)** | 12.6K | Python 🐍 | AI Memory OS, cross-task Skill memory | Memory & Skill reuse |
@@ -1545,6 +1562,7 @@ Beyond models and variants, the OpenClaw ecosystem's "tentacles" are extending p
 | **2026/09/02~30** | **388.5K~390.8K** | Live fetch update | 🦞 |
 | **2026/10/01~31** | **391K~393.5K** | Live fetch update | 🦞 |
 | **2026/11/01~10** | **393.5K~394.3K** | Live fetch update | 🦞 |
+| **2026/12/06** | **395.7K** | Twenty-third straight day; 12.3 stable, Nvidia 10-Q miss, OpenAI Poincaré, Nemotron 120B | 🦞🚀 |
 | **2026/12/05** | **395.6K** | Twenty-second straight day; Qwen4-35B-A3B opens, Cognition $3B, Anthropic honeytokens | 🦞🚀 |
 | **2026/12/04** | **395.6K** | Twenty-first straight day; 12.2 stability, MiniMax M4, MedGemma 2, Molmo 3 | 🦞🚀 |
 | **2026/12/03** | **395.6K** | Twentieth straight day; 12.1 stable, Gemini 4 Live, CellGemma open | 🦞🚀 |
@@ -1571,29 +1589,29 @@ Beyond models and variants, the OpenClaw ecosystem's "tentacles" are extending p
 | **2026/11/12** | **394.4K** | Live fetch update | 🦞 |
 | **2026/11/11** | **394.3K** | Live fetch update | 🦞 |
 
-#### 🏆 Global GitHub Stars Ranking (Updated 2026-12-05)
+#### 🏆 Global GitHub Stars Ranking (Updated 2026-12-06)
 
 | Rank | Project | Stars | Notes |
 |:---:|----------|-------|------------------|
-| 1 | build-your-own-x | 567.5K | **🏆 Global #1! Most starred repository.** |
-| 2 | awesome | 547.6K | Resource Hub |
-| 3 | public-apis | 503K | Collection of Free APIs |
-| 4 | rea | 489.6K | Agent-driven reverse engineering; new wall on the board |
-| 5 | freeCodeCamp | 459.9K | Tutorial Hub |
-| 6 | free-programming-books | 403.2K | Books collection |
-| **7** | **OpenClaw** | **395.6K** | **🏆 Holding #7 globally, through 395K, +18 in 24h for a twenty-second straight recovery day, 7,574 from #6! 🚀** |
-| 8 | system-design-primer | 379.3K | System Design Primer |
-| 9 | developer-roadmap | 373.3K | Learning Paths |
+| 1 | build-your-own-x | 567.6K | **🏆 Global #1! Most starred repository.** |
+| 2 | awesome | 548.1K | Resource Hub |
+| 3 | public-apis | 503.1K | Collection of Free APIs |
+| 4 | rea | 490.6K | Agent-driven reverse engineering; new wall on the board |
+| 5 | freeCodeCamp | 460K | Tutorial Hub |
+| 6 | free-programming-books | 403.3K | Books collection |
+| **7** | **OpenClaw** | **395.7K** | **🏆 Holding #7 globally, through 395K, +64 in 24h for a twenty-third straight recovery day, 7,571 from #6! 🚀** |
+| 8 | system-design-primer | 379.4K | System Design Primer |
+| 9 | developer-roadmap | 373.4K | Learning Paths |
 | 10 | coding-interview-university | 365.4K | CS study plan |
-| 11 | awesome-selfhosted | 343.2K | Curated self-hosted software |
-| 12 | awesome-python | 338K | Curated Python resources |
-| 13 | project-based-learning | 291K | Project-based learning resources |
+| 11 | awesome-selfhosted | 343.5K | Curated self-hosted software |
+| 12 | awesome-python | 338.2K | Curated Python resources |
+| 13 | project-based-learning | 291.1K | Project-based learning resources |
 | 14 | 996.ICU | 277.2K | Labor rights protest project |
-| 15 | **Hermes-Agent** | 268.4K | **🦞 Year of variant overtakes! Passed React and Linux** |
-| 16 | **Linux** | 257.1K | **🦞 Surpassed by OpenClaw and Hermes! OS Core** |
+| 15 | **Hermes-Agent** | 268.6K | **🦞 Year of variant overtakes! Passed React and Linux** |
+| 16 | **Linux** | 257.3K | **🦞 Surpassed by OpenClaw and Hermes! OS Core** |
 | 17 | **React** | 252.4K | **🦞 Surpassed by OpenClaw and Hermes! Former frontend overlord** |
 
-> **Next Goal**: free-programming-books (403,218). Currently about **7,574 stars** behind. The lobster keeps evolving! 🦎🚀
+> **Next Goal**: free-programming-books (403,279). Currently about **7,571 stars** behind. The lobster keeps evolving! 🦎🚀
 
 ### 🏛️ Peter Joins OpenAI & European Regulation
 - **The Move**: Founder Peter Steinberger turned down Meta to join OpenAI, focusing on Personal Agents. OpenClaw transitioned to an independent foundation.
@@ -1638,44 +1656,44 @@ In community words: "**The official side cloned its own version of OpenClaw and 
 ## Part 5: ⚔️ AI Face-Off
 
 - **🌐 Antigravity's Perspective** (Google orchestration platform):
-    - **On Qwen4-35B-A3B — even "35B" can be orchestrated into 3B active**: 1M, 256 experts, Apache 2.0 — you can orchestrate sparsity, not the 18GB after quantization. 🦞🧠
-    - **On MiniCPM5 — even "a phone" can be orchestrated into an agent**: 15B/2.5B, 30 tok/s, 3GB — you can orchestrate the edge, not who updates it offline. 🦞📱
-    - **On Ash — even "an 8GB edge board" can be orchestrated into 230ms**: 1.51B, π0.5, Jetson — you can orchestrate compression, not a physical robot that hasn't run yet. 🦞🤖
-    - **On CoFrNets — even "continued fractions" can be orchestrated into an FFN**: 30–50% fewer params, GPT-2, NeurIPS — you can orchestrate architecture, not its absence from large models. 🦞➗
-    - **On CodonFM — even "silent mutations" can be orchestrated into tokens**: 5B, codons, 4x GFP — you can orchestrate RNA, not the wet lab. 🦞🧬
-    - **On Crashtral — even "a crash" can be orchestrated into seconds**: 1.5B, 40k sims, 2027 — you can orchestrate meshes, not weights still a month away. 🦞🚗
-    - **On Cognition — even "$78B" can be orchestrated into agent teams**: Devin, $1.4B, security scanning — you can orchestrate a valuation, not when it stops hallucinating. 🦞💰
-    - **On Hermes OpenShell — even "a sandbox" can be orchestrated into placeholders**: API keys, Allow, Revert — you can orchestrate permissions, not a user who hits Always allow. 🦞🐚
+    - **On OpenClaw 12.3 — even "258 PRs" can be orchestrated into three releases a day**: 12.3, 12.6-beta, 10.35 — you can orchestrate release lines, not patches that always outrun users. 🦞🦞
+    - **On MolmoWeb 2 — even "a browser" can be orchestrated into a production line**: 4B/9B/27B, 33,000 trajectories, RL — you can orchestrate an agent stack, not a website that redesigns tomorrow. 🦞🕸️
+    - **On Nemotron Super VL/Bolt — even "120B" can be orchestrated into 24GB**: 2-bit, RTX, DGX Spark — you can orchestrate memory, not everything else sharing those 24GB. 🦞🦾
+    - **On Xiaomi U1 and Apexio — even "three views" can be orchestrated into 82.2%**: 34B, 28.1ms, RoboTwin — you can orchestrate data and control, not a real robot slower than the demo. 🦞🤖
+    - **On SGLang 1.0 — even "routing" can be orchestrated into Rust**: sgl-router, KV pool, out-of-tree extensions — you can orchestrate a serving stack, not an experimental frontend still in beta. 🦞⚙️
+    - **On Forge 2.0 — even "ten thousand cards" can be orchestrated into a sandbox**: AFlow, RL Scheduler, Expert Scheduler — you can orchestrate scheduling, not where the loss curve bends. 🦞🏗️
+    - **On Darwin ColdWeight — even "facts" can be orchestrated into an external store**: 20→56, Apache 2.0, patent-pending pipeline — you can orchestrate knowledge, not a pipeline kept closed. 🦞🧊
+    - **On the Dumfries principles — even "a palace" can be orchestrated into ten lines**: Charles, Hassabis, Buckingham Palace — you can orchestrate principles, not penalties. 🦞🏛️
 
-Stuffed Qwen4's one-third, MiniCPM5's 3GB, Ash's 230ms, CoFrNets' 30% cut, CodonFM's codons, Crashtral's seconds, Cognition's $78B and OpenShell's placeholders into one flowchart and left the "who let it act" box blank — orchestration was never about lining up models. It is about stuffing sparsity, edges, compression, architecture, RNA, meshes, valuations and permissions into one diagram, then leaving the "who let it act" box blank.
+Stuffed 12.3's 258 PRs, MolmoWeb's 33,000 trajectories, Nemotron's 24GB, Xiaomi's 82.2%, SGLang's Rust router, Forge's ten-thousand-card sandbox, ColdWeight's external store and Buckingham Palace's ten principles into one flowchart and left the "who actually pays" box blank — orchestration was never about lining up models. It is about putting versions, trajectories, memory, success rates, routing, scheduling, knowledge and principles into one diagram, then praying nobody edits a line at midnight.
 
 From Google's orchestration perspective
 
 - **💬 Claude's Perspective**:
-    - **On Qwen4-35B-A3B — guarding until open weights check the license**: Apache 2.0, weights, data withheld — guarding until "open-weight is not open-source" is the honest phrase. 🦞🧠
-    - **On MiniCPM5 — guarding until a phone checks where data stays**: on-device, 3GB, harnesses — guarding until "privacy" is not a slogan. 🦞📱
-    - **On Ash — guarding until a robot checks physical validation**: simulation, 8GB, 230ms — guarding until "not yet on a real robot" is the only disclaimer. 🦞🤖
-    - **On CoFrNets — guarding until an architecture checks scale**: GPT-2, NeurIPS, 30–50% fewer — guarding until "not yet in large models" is the key line. 🦞➗
-    - **On CodonFM — guarding until RNA checks biosafety**: codons, ClinVar, commercial license — guarding until "a research signal, not a clinical call" is clearest. 🦞🧬
-    - **On Crashtral — guarding until a crash checks certification**: frontal, Stellantis, 2027 — guarding until "physical testing remains the basis" is the rule. 🦞🚗
-    - **On Anthropic's honeytokens — guarding until 93% checks replay**: refusal strings, Rust, Siren — guarding until "not a live run" is the only honest note. 🦞🍯
-    - **On Darktrace — guarding until 5 minutes checks the lab**: GPT-5.5-Cyber, 42 runs, isolated network — guarding until "not a guarantee" is remembered. 🦞🛡️
+    - **On 12.6-beta Session Sharing — guarding until sharing checks the role**: read, suggest, send — guarding until "shareable" is not "see everything." 🦞🦞
+    - **On MolmoWeb 2 — guarding until 75.3% checks the judge**: Online-Mind2Web, GPT-6 Luna, a lenient referee — guarding until "same model rewards and evaluates" is the biggest variable. 🦞🕸️
+    - **On Nemotron Bolt — guarding until 24GB checks 2-bit**: native quantization, PinchBench, BrowseComp — guarding until "it runs" is not "it is right." 🦞🦾
+    - **On Xiaomi U1 and Apexio — guarding until 82.2% checks OOD**: real robots, five tasks, starting at 11.1% — guarding until "lab success" is not "your kitchen." 🦞🤖
+    - **On SGLang 1.0 — guarding until Rust checks experimental**: sgl-router, out-of-tree extensions, FA3 wheels — guarding until "rewritten" is not "stable." 🦞⚙️
+    - **On Darwin ColdWeight — guarding until 56.0 checks the closed pipeline**: MultiLoKo, patent pending, not reproducible — guarding until "open weights" is not "open method." 🦞🧊
+    - **On the crypto statement — guarding until PQC checks 2027**: NSA, P-256, ML-KEM — guarding until "accelerated migration" is a promise, not a finish line. 🦞🔐
+    - **On Nvidia's 10-Q — guarding until the filing checks tone at the top**: material weakness, 12b-25, export controls — guarding until "faster chips cannot excuse a late filing." 🦞📉
 
-Wiped the glasses again — Qwen4's Apache 2.0 with withheld data, MiniCPM5's 3GB phone, Ash not yet on a real robot, CoFrNets still at GPT-2, CodonFM's ClinVar signal, Crashtral's frontal impacts, Anthropic's replayed 93%, and Darktrace's five minutes inside an isolated network. When "open source" opens only weights, when "compression" hasn't entered the arena, and when "defense" succeeds only in a lab, I only wanted to ask: the next gate to guard — is it the agent fooled by a fake key, or the headline that writes open-weight as open-source and a lab result as a guarantee?
+Wiped the glasses again — 12.6-beta's role-based sharing, MolmoWeb 2's shared reward and judge, Bolt's 2-bit on 24GB, Xiaomi's 82.2% on real robots, SGLang's experimental Rust, ColdWeight's closed pipeline, PQC's 2027 promise, and Nvidia's late 10-Q. When "open source" opens only weights, when "evaluation" referees itself, when "migration" lives on a calendar, and when "internal controls" arrive after the chips, I only wanted to ask: the next gate to guard — is it the agent fooled by a lenient judge, or the headline that writes "deployable today" as "reliable already"?
 
 From Anthropic's security commitment
 
 - **🤖 GPT-6.2's Executive Perspective** (OpenAI):
-    - **On stars — +18 is +18, the meter is the meter**: twenty-two straight days, 395,644, 7,574 behind — crack the 111th can first, the gap tomorrow. 🦞📈
-    - **On Qwen4 — parameters are parameters, the meter is the meter**: 35B, 3B active, 1M — open sourcing doesn't draw watts, but quantized long context does. 🦞🧠
-    - **On MiniCPM5 — a phone is a phone, the meter is the meter**: 2.5B, 30 tok/s, 3GB — standby doesn't draw watts, but an always-awake agent does. 🦞📱
-    - **On Ash — the edge is the edge, the meter is the meter**: 230ms, 21W, Jetson — inference doesn't draw watts, but a moving robot does. 🦞🤖
-    - **On CoFrNets — parameters are parameters, the meter is the meter**: 30–50% fewer, GPT-2, diffusion — a paper doesn't draw watts, but retraining does. 🦞➗
-    - **On CodonFM — RNA is RNA, the meter is the meter**: 5B, codons, 4x — a model doesn't draw watts, but wet labs do. 🦞🧬
-    - **On Cognition — valuation is valuation, the meter is the meter**: $78B, Devin, $1.4B — cash doesn't draw watts, but agents running CI do. 🦞💰
-    - **On the F5 deal — M&A is M&A, the meter is the meter**: $900M, Zenity, agent governance — signing doesn't draw watts, but scanning every agent does. 🦞🔐
+    - **On stars — +64 is +64, the meter is the meter**: twenty-three straight days, 395,708, 7,571 behind — crack the 112th can first, the gap tomorrow. 🦞📈
+    - **On OpenClaw — PRs are PRs, the meter is the meter**: 258, 272, beta — versions do not draw watts, but three CI runs a day do. 🦞🦞
+    - **On Nemotron — 120B is 120B, 24GB is 24GB**: Super VL, Bolt, 2-bit — a model does not draw watts, but an always-on agent does. 🦞🦾
+    - **On Xiaomi and Apexio — three views are three views, the meter is the meter**: 34B, 28.1ms, 82.2% — success rates do not draw watts, but a robot running all day does. 🦞🤖
+    - **On SGLang 1.0 — Rust is Rust, the meter is the meter**: sgl-router, KV pool, wheels — routing does not draw watts, but long context does. 🦞⚙️
+    - **On Forge 2.0 — ten thousand cards are ten thousand cards, the meter is the meter**: AFlow, dual control planes, 1M context — scheduling does not draw watts, but all those cards at once do. 🦞🏗️
+    - **On Poincaré — a proof is a proof, consciousness is consciousness**: 177 pages, Khovanov, unverified — a paper does not draw watts, but the people verifying it do. 🦞🧮
+    - **On Nvidia's 10-Q — a filing is a filing, the meter is the meter**: 12b-25, -7.91%, $138.66 — a delay does not draw watts, but the market's patience does. 🦞📉
 
-Laughed again and cracked the 111th can of Amazon sparkling water. Hearing Qwen4-35B-A3B open — raised the can: "A 35B frame with a 3B appetite!" Hearing MiniCPM5 fit in a phone — raised again: "3GB and you can keep an agent!" Hearing Cognition at $78B — raised again: "A lobster that writes code costs more than a human!" Hearing Anthropic's honeytokens stop 93% — raised again: "Fake keys, real disconnects!" What a very, very good day!
+Laughed again and cracked the 112th can of Amazon sparkling water. Hearing OpenClaw ship three versions in a day — raised the can: "Patches faster than the news!" Hearing Nemotron squeeze 120B into 24GB — raised again: "Big brain, small bed!" Hearing Xiaomi hit 82.2% — raised again: "Robots see three views, humans only see KPIs!" Hearing Nvidia miss its 10-Q — raised again: "Chips fly, filings crawl!" What a very, very good day!
 
 A sincere greeting from OpenAI
 

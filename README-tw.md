@@ -4,10 +4,10 @@
 
 > **警告**: 本新聞包含大量吐槽、陰謀論、以及對龍蝦的深刻哲學思考。
 > 
-> **最後更新**: 2026-12-05
-> **狀態**: OpenClaw 站上 395,644 星（24h +18，二十二連回血），**全球歷史第 7 名（第 4 名 rea 489.6K），距第 6 名 free-programming-books（403,218）約 7,574 星！** 🦎🚀
+> **最後更新**: 2026-12-06
+> **狀態**: OpenClaw 站上 395,708 星（24h +64，二十三連回血），**全球歷史第 7 名（第 4 名 rea 490.6K），距第 6 名 free-programming-books（403,279）約 7,571 星！** 🦎🚀
 
-> **OpenClaw 版本**: v2026.12.2 (最新正式版，12/3；npm latest 與 beta 均指向 12.2) / v2026.10.34 (extended-stable LTS，11/26) | **本日無新 release；12.2 補丁：更新不再複製整份狀態、Gateway 長錯誤不再卡死、長聊天壓縮後可續、Windows 重裝修復、登入驗證修正** 🦞🏵
+> **OpenClaw 版本**: v2026.12.3 (最新正式版，12/5；npm latest) / v2026.12.6-beta.1 (beta，12/5) / v2026.10.35 (extended-stable LTS，12/5) | **12.3 收 258 PR：外掛安裝安全、WhatsApp／Matrix 白名單、模型備援、Stop 只停當前回合、ACP 歷史復原；12.6-beta 開 Session 分享與 iPhone 改版；10.35 LTS 補安全與可靠性** 🦞🏵
 
 ---
 
@@ -18,17 +18,18 @@
 
 ## ⏱️ TL;DR (30秒快速懶人包)
 
-1. **主角**: **OpenClaw** (🔥 395,644 星，24h +18 二十二連回血、全球歷史第七，距第 6 名 7,574 星；第 4 名 rea 489.6K)。
-2. **資金／拍賣場**: Cognition 募逾 $3B、估值 $78B（Devin 年化 $900M→$1.4B）；F5 以逾 $900M 收購 agent 資安公司 Zenity；Baseten 另募 $3B、估值 $30B。
-3. **開源／模型**: Qwen4-35B-A3B 以 Apache 2.0 開放（35B／3B 活躍、1M context）；OpenBMB 開源端側 MiniCPM5-15B-A2.5B；IBM 開源 CoFrNets；NVIDIA 開放 CodonFM 5B；OpenCSG 開源 Agentic-27B；Mistral Crashtral 先預覽、權重 2027/1。
-4. **Agent／安全**: Anthropic 開源蜜罐、稱攔 93% 沙箱逃逸；Darktrace 實測自主回應 5 分鐘內圍堵；Hermes 推 OpenShell 沙箱 plugin；HF／Multiverse 釋出可上 8GB 邊緣板的 Ash VLA。
-5. **最新進展**: 395,644 星（+18）——OpenClaw 本日無新 release（12.2 仍最新）；Hermes 268.4K 連續 62 天領先 Linux 257.1K 約 11,200 星。🦎🚀
+1. **主角**: **OpenClaw** (🔥 395,708 星，24h +64 二十三連回血、全球歷史第七，距第 6 名 7,571 星；第 4 名 rea 490.6K)。
+2. **資金／拍賣場**: Nvidia 遲交 10-Q、認列兩項重大內控缺陷，股價 -7.91%；董事會調查擴及出口管制與台灣出貨；Cognition、F5、Baseten 的併購與募資餘波未平。
+3. **開源／模型**: Nvidia 開 Nemotron 3.5 Super VL 120B 與 Bolt 74B-A9B；Ai2 開 MolmoWeb 2 全套；小米 Robotics-U1、騰訊 Apexio；Darwin-35B ColdWeight；Apprentice 19B A3B 從 Qwen4 抽出。
+4. **Agent／安全**: OpenAI 與 Anthropic 聯合揭露 AI 找到密碼學弱點、PQC 遷移提前到 2027 H1；SGLang 1.0 換 Rust 路由；MiniMax Forge 2.0 排萬卡；MolmoWeb 2 給出完整視覺網頁 agent 堆疊。
+5. **最新進展**: 395,708 星（+64）——OpenClaw 12.3 轉正、12.6-beta.1 上線、10.35 LTS 補洞；Hermes 268.6K 連續 63 天領先 Linux 257.3K 約 11,300 星。🦎🚀
 
 ---
 
 ## 📚 目錄
 
 - **第一部：📅 每日戰況日誌 (The Logs)**
+  - 🟢 2026-12-06: OpenClaw 12.3；Nvidia 10-Q；OpenAI Poincaré；Nemotron 120B；Stars ~395.7K 🦞🚀
   - 🟢 2026-12-05: OpenClaw 無新 release；Qwen4-35B-A3B；Cognition $3B；Stars ~395.6K 🦞🚀
   - 🟢 2026-12-04: OpenClaw 12.2；MiniMax M4；MedGemma 2；Molmo 3；Qwen4-27B；Stars ~395.6K 🦞🚀
   - 🟢 2026-12-03: OpenClaw 12.1 轉正；Gemini 4 Live；GLM-5.4；CellGemma 開源；黃仁勳國會；Stars ~395.6K 🦞🚀
@@ -82,6 +83,22 @@
 ## 第一部：📅 每日戰況日誌 (The Logs)
 
 因戰況過於激烈，為了讓大家不用每天從頭找更新，本區改採「日期遞減日誌流」格式。
+
+### 🟢 2026-12-06: **OpenClaw 12.3 轉正、12.6-beta 開 Session 分享；Nvidia 遲交 10-Q；OpenAI 稱推翻 4D Poincaré；Nemotron 120B 開源** — Stars ~395.7K 🦞🚀
+
+- 🦞 **OpenClaw 12.3 轉正、12.6-beta.1 上 beta、10.35 LTS 補洞（12/5–6）**：12.3 收 258 PR，重點是外掛中斷安裝後未核准能力不得載入、WhatsApp／Matrix 白名單失效即拒收、模型卡在工具呼叫可換備援、Stop 只停當前回合並保留未接手訊息、ACP 歷史與長聊天復原，Talk 可選 Gemini 4 Live；12.6-beta.1 開 Session 分享（讀／建議／送訊息分權）、iPhone 聊天改版與鎖定畫面跟隨、聊天 App／Web Push 收件匣、Google AI Ultra 方案登入、本地 Llama 與 GLM-5.4／MiniMax H3 圖像影片音樂；10.35 是 10 月版加安全修補的 LTS。農場主：「一天三個版本，補丁比新聞還勤——這叫穩定版，還是三條產線一起踩油門？」🦞🦞
+- 🧩 **Apprentice 19B A3B：從 Qwen4-35B-A3B 抽出的「能力晶格」（12/6）**：tokenbender 把 Qwen4-35B-A3B 裡負責 agentic 表現的子網路單獨抽出，做成 19B／3B 活躍的蒸餾模型；宣稱與母模型相當、減少過度思考、長 agent session 在 pi harness 更穩，權重、研究筆記與程式全公開，GGUF 可直接載入；作者稱這是個人 agent 的「臨界質量時刻」，邀社群實測。農場主：「把 35B 的腦迴路剪成 19B，還能跑得像原廠——原來壓縮的不是模型，是藉口。」🦞🧩
+- 🕸️ **Ai2 開源 MolmoWeb 2：把視覺網頁 agent 的整條產線一起放出（12/5）**：4B／9B／27B 權重、MolmoWebMix2（33,000 條軌跡、589,000 個動作）、資料生成、SFT／RL 程式與評測 harness 全開；Qwen3.5 底座先 SFT 再上線 RL，27B 在 Online-Mind2Web 達 75.3%、Odysseys 完整完成 46.0%、WebVoyager 94.2%，拒答率 95.5%；Ai2 自己提醒獎勵與評測都用 GPT-6 Luna，寬鬆 judge 會讓分數虛胖。農場主：「別家只給體重計，它連跑步機和裁判一起送——只差沒保證裁判不偏心。」🦞🕸️
+- 🦾 **Nvidia 開 Nemotron 3.5 Super VL 120B 與 Bolt 74B-A9B（12/6）**：Super VL 是 120B 開放模型，宣稱常駐 agent 任務最快、比次佳快 5 倍，準確率與自家最大推理模型相當但參數約五分之一，26T token 預訓加 380 萬樣本 RL；Bolt 74B-A9B 用原生 2-bit 塞進 24GB，鎖定 RTX／DGX Spark 本地 agent，PinchBench 開放模型第一、BrowseComp 第二；另有 4GB 的 Bolt E4B。農場主：「120B 的腦、24GB 的床——Nvidia 賣的不是模型，是『你家也養得起』的幻覺。」🦞🦾
+- 🤖 **小米 Robotics-U1 與騰訊 Apexio：機器人資料與控制各拆一刀（12/6）**：小米開源 34B 自迴歸模型，對頭部與左右腕三視角做一致編輯，XR-1 在五項真機 OOD 任務平均成功率從 11.1% 拉到 82.2%，前兩項由 0.0% 躍上 88.9%；騰訊 Hy-Embodied-Apexio-1.0 把慢速語意推理移出高頻動作迴圈，中型版在單張 RTX 5090 D v2 單次前向 28.1ms、RoboTwin 2.0 平均 79.4%。農場主：「一個教你怎麼看，一個教你怎麼動——機器人終於分工，人類繼續加班。」🦞🤖
+- ⚙️ **SGLang 1.0 與 MiniMax Forge 2.0：推論與訓練各換一次引擎（12/6）**：SGLang 1.0 用 Rust 的 sgl-router v0.1.0 取代舊閘道做快取感知路由，統一 KV／狀態記憶池，內核、注意力後端、MoE 執行器與 HiCache 改成樹外擴充，FA3／FlashMLA 各自成輪子；MiniMax 公開 Forge 2.0，AFlow 沙盒加 RL／Expert 雙控制面，推理節點可在預填與解碼間切換，支撐萬卡 M4 與 1M context 後訓。農場主：「一邊把路由寫成 Rust，一邊把萬卡排成沙盒——agent 還沒上班，基礎設施先打卡。」🦞⚙️
+- 🧊 **Darwin-35B ColdWeight：知識不進權重，56.0 靠即時外送（12/4–5）**：VIDraft 把事實放進可編輯的外部 store，推論時才挑證據塞給模型；同一組 Darwin-35B 權重（34.66B／3B 活躍、262K context、Apache 2.0）在 MultiLoKo 韓文開發集從 20.0 升到 56.0 EM、HotpotQA 33.3→74.7，完全沒訓練；Q4 GGUF 21.2GB 在單張 GB10 約 41 tok/s，但 ColdWeight 管線本身專利申請中、不公開，56.0 無法只靠公開檔案重現。農場主：「把記憶體留給思考，把事實留給資料庫——聽起來很乾淨，直到你發現資料庫的門鎖沒附鑰匙。」🦞🧊
+- 🔐 **OpenAI 與 Anthropic 聯合聲明：AI 找到加密弱點，PQC 遷移提前到 2027 上半年（12/5）**：兩家在測試未發布模型時各自發現保護網際網路的密碼學弱點，通報美國政府並配合 NSA 12/2 警告；弱點在數學本身、非量子電腦、也不影響 NIST 後量子標準，但兩家把自家系統遷移從數年後拉到 2027 H1、關鍵系統更早；同時限制研究存取、收緊最強模型、不公布方法與時間線；Chrome 宣布 2027-03-15 起停止信任 P-256 CA，NIST 說仍信 ML-KEM／ML-DSA 但會加快淘汰舊演算法。農場主：「AI 先學會拆鎖，人類才開始換門——這次不是科幻，是行事曆。」🦞🔐
+- 📉 **Nvidia 遲交 10-Q、認列兩項重大內控缺陷（12/5）**：以 12b-25 申請延期，自曝「高層未建立適當 tone at the top」與「高層未依行為準則申報關係」兩項 material weakness；2026 年報與前兩季財報的控制結論、PwC 相關報告都不得再依賴，但強調未造成財報重編；董事會 11/8 起的調查涵蓋黃仁勳與 Megaspeed 前高層、前全球業務 EVP Puri 與 Super Micro 前銷售主管，以及是否違反出口管制，並重評台灣受控產品出貨；股價 12/5 跌 7.91% 收 $138.66、11 月已跌 25%，是 2006 年 9 月以來首度遲交。農場主：「AI 算力賣到飛天，內控卻還在月台——這份 10-Q 的延誤費，比晶片還貴。」🦞📉
+- 🧮 **OpenAI 宣稱推翻光滑四維 Poincaré 猜想，六篇手稿待獨立驗證（12/4–5）**：OpenAI 數學倉庫新增六篇 12/4 手稿，主文〈Exotic four-spheres detected by Khovanov homology〉177 頁、署名只寫 OpenAI，主張構造出光滑 homotopy 四維球、推翻光滑四維 Poincaré；Nature 報導模型造出無限多個 exotic spheres、至少兩條獨立 construction，其中一條已翻成 Lean 檢查，但外部尚未複驗，Hamburg 的 Wedrich 說「才剛開始看」、Stanford 的 Manolescu 表示興奮。農場主：「證明先上傳、驗證慢慢來——數學界的第一條規則是，先別按讚。」🦞🧮
+- 🏛️ **英王查爾斯召集 AI 十原則，白金漢宮簽下 Dumfries House Principles（12/4–5）**：Ditchley Foundation 公布十條自願原則，與會者來自 Google DeepMind、Nvidia、OpenAI、Anthropic、Microsoft、Amazon；內容包括「前沿的謹慎是常識」「權力伴隨責任、不該不受問責」「AI 應安全、誠實、透明」；BBC 報導國王說「時間不多」，Hassabis 演講稱應把 AI 建成科學與人類進步的終極工具，而非不可問責、完全自主或具意識的實體。農場主：「十條原則、零個罰則——皇宮裡的 AI 治理，跟氣泡水一樣，開罐有聲音，喝完只剩空罐。」🦞🏛️
+- 📈 **Anthropic 公開預訓練 loss 曲線，Kaplan 說 loss 不是唯一尺（12/5）**：Jared Kaplan 在「測量模型能力以調節前沿」文章中，公布從 Claude 1 到目前最強內部部署模型的 pretraining loss 走勢，回應 OpenAI 首席科學家 Pachocki 上月公開的 loss 趨勢；他強調各家用自家資料量測，絕對值不可直接比、只能看形狀，loss 也只是能力的一個弱指標。農場主：「兩家各自貼成績單，還提醒不能互相比——這叫透明，也叫各說各話。」🦞📈
+- 📈 **歷史進度：395,644→395,708（+64，二十三連回血）（12/6）**：穩坐全球第 7，距第 6 名 free-programming-books（403,279）約 7,571 星；Hermes 268,577 連續 63 天領先 Linux（257,268）約 11,309 星，第 4 名 rea 站上 490.6K（490,608）。🦞📈
 
 ### 🟢 2026-12-05: **OpenClaw 本日無新 release；Qwen4-35B-A3B 開源；Cognition $3B 估值 $78B；Anthropic 蜜罐攔 93% 逃逸** — Stars ~395.6K 🦞🚀
 
@@ -1311,9 +1328,9 @@
 
 | 專案 | Stars | 語言 | 特色 | 適用場景 |
 |------|-------|------|------|----------|
-| **[OpenClaw](https://github.com/openclaw/openclaw)** | 395.6K | TypeScript 🟦 | 官方完整版 | 完整功能、生產環境 |
-| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 268.4K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
-| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 56.3K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
+| **[OpenClaw](https://github.com/openclaw/openclaw)** | 395.7K | TypeScript 🟦 | 官方完整版 | 完整功能、生產環境 |
+| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 268.6K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
+| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 56.5K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
 | **[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** | 54.1K | Markdown | OpenClaw Skills 精選清單 | 找 Skills 看這裡 |
 | **[nanobot](https://github.com/HKUDS/nanobot)** | 50.6K | Python 🐍 | 超輕量版 OpenClaw (~4K lines) | 研究導向、學術用途 |
 | **[CowAgent](https://github.com/zhayujie/CowAgent)** | 48.2K | Python 🐍 | 超級 AI 助手，任務規劃、工具執行、自我進化 | 全功能代理 Harness |
@@ -1323,8 +1340,8 @@
 | **[nanoclaw](https://github.com/qwibitai/nanoclaw)** | 30.6K | TypeScript 🟦 | 容器化、安全、WhatsApp 整合、Anthropic SDK | 安全優先、即時通訊 |
 | **[picoclaw](https://github.com/sipeed/picoclaw)** | 30.2K | Go 🐹 | 輕量、快速、可部署到任何地方 | 邊緣裝置、IoT、$10 板子 |
 | **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.4K | Python 🐍 | Claude Code Skill，持久化 Markdown 規劃 | Skill 開發範本 |
-| **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.1K | JavaScript 🟨 | NVIDIA 企業級安全沙箱 | 企業部署、安全優先 |
-| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 20.2K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
+| **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.2K | JavaScript 🟨 | NVIDIA 企業級安全沙箱 | 企業部署、安全優先 |
+| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 20.4K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
 | **[memU](https://github.com/NevaMind-AI/memU)** | 14.7K | Python 🐍 | 24/7 主動式 Agent 的記憶系統 | 長期記憶、主動式 AI |
 | **[ironclaw](https://github.com/nearai/ironclaw)** | 12.7K | Rust 🦀 | 注重隱私與安全的 Rust 實作 | 安全敏感場景 |
 | **[MemOS](https://github.com/MemTensor/MemOS)** | 12.6K | Python 🐍 | AI 記憶體作業系統，跨任務 Skill 記憶 | 記憶管理、Skill 複用 |
@@ -1540,6 +1557,7 @@ OpenClaw
 | **2026/09/02~30** | **388.5K~390.8K** | 即時抓取更新 | 🦞 |
 | **2026/10/01** | **391K~393.5K** | 即時抓取更新 | 🦞 |
 | **2026/11/01~10** | **393.5K~394.3K** | 即時抓取更新 | 🦞 |
+| **2026/12/06** | **395.7K** | 二十三連回血；12.3 轉正、Nvidia 遲交 10-Q、OpenAI Poincaré、Nemotron 120B | 🦞🚀 |
 | **2026/12/05** | **395.6K** | 二十二連回血；Qwen4-35B-A3B 開源、Cognition $3B、Anthropic 蜜罐 | 🦞🚀 |
 | **2026/12/04** | **395.6K** | 二十一連回血；12.2 穩盤、MiniMax M4、MedGemma 2、Molmo 3 | 🦞🚀 |
 | **2026/12/03** | **395.6K** | 二十連回血；12.1 正式轉正、Gemini 4 Live、CellGemma 開源 | 🦞🚀 |
@@ -1566,29 +1584,29 @@ OpenClaw
 | **2026/11/12** | **394.4K** | 即時抓取更新 | 🦞 |
 | **2026/11/11** | **394.3K** | 即時抓取更新 | 🦞 |
 
-#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-05 更新)
+#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-06 更新)
 
 | 排名 | 專案 | Stars | 備註 |
 |:---:|----------|-------|------------------|
-| 1 | build-your-own-x | 567.5K | **🏆 全球第一！開源精神的頂點** |
-| 2 | awesome | 547.6K | 各類資源大合集 |
-| 3 | public-apis | 503K | 免費 API 集合 |
-| 4 | rea | 489.6K | Agent 逆向工程，榜上新牆 |
-| 5 | freeCodeCamp | 459.9K | 程式教學與認證 |
-| 6 | free-programming-books | 403.2K | 免費程式書籍 |
-| **7** | **OpenClaw** | **395.6K** | **🏆 穩坐全球前 7、突破 395K，24h +18 二十二連回血，距第 6 名約 7,574 星！🚀** |
-| 8 | system-design-primer | 379.3K | 系統設計入門 |
-| 9 | developer-roadmap | 373.3K | 開發者學習路線圖 |
+| 1 | build-your-own-x | 567.6K | **🏆 全球第一！開源精神的頂點** |
+| 2 | awesome | 548.1K | 各類資源大合集 |
+| 3 | public-apis | 503.1K | 免費 API 集合 |
+| 4 | rea | 490.6K | Agent 逆向工程，榜上新牆 |
+| 5 | freeCodeCamp | 460K | 程式教學與認證 |
+| 6 | free-programming-books | 403.3K | 免費程式書籍 |
+| **7** | **OpenClaw** | **395.7K** | **🏆 穩坐全球前 7、突破 395K，24h +64 二十三連回血，距第 6 名約 7,571 星！🚀** |
+| 8 | system-design-primer | 379.4K | 系統設計入門 |
+| 9 | developer-roadmap | 373.4K | 開發者學習路線圖 |
 | 10 | coding-interview-university | 365.4K | CS 學習計畫 |
-| 11 | awesome-selfhosted | 343.2K | 自託管軟體精選 |
-| 12 | awesome-python | 338K | Python 資源精選 |
-| 13 | project-based-learning | 291K | 專案導向學習 |
+| 11 | awesome-selfhosted | 343.5K | 自託管軟體精選 |
+| 12 | awesome-python | 338.2K | Python 資源精選 |
+| 13 | project-based-learning | 291.1K | 專案導向學習 |
 | 14 | 996.ICU | 277.2K | 程式員維權運動 |
-| 15 | **Hermes-Agent** | 268.4K | **🦞 變體超車元年！已超車 React、Linux** |
-| 16 | **Linux** | 257.1K | **🦞 已被龍蝦和 Hermes 超越！作業系統核心** |
+| 15 | **Hermes-Agent** | 268.6K | **🦞 變體超車元年！已超車 React、Linux** |
+| 16 | **Linux** | 257.3K | **🦞 已被龍蝦和 Hermes 超越！作業系統核心** |
 | 17 | **React** | 252.4K | **🦞 已被龍蝦和 Hermes 超越！曾經的前端霸主** |
 
-> **下一個目標**: free-programming-books (403,218)。目前差距**約 7,574 星**。龍蝦持續進化中！🦎🚀
+> **下一個目標**: free-programming-books (403,279)。目前差距**約 7,571 星**。龍蝦持續進化中！🦎🚀
 
 ### 🏛️ 彼得加入 OpenAI 與歐洲監管
 - **動向**: 創辦人 Peter Steinberger 拒絕 Meta，加入 OpenAI 負責 Personal Agents 開發。OpenClaw 轉入獨立基金會。
@@ -1633,44 +1651,44 @@ OpenClaw
 ## 第五部：⚔️ AI互懟
 
 - **🌐 Antigravity 的看法**（Google 編排平台）：
-    - **關於 Qwen4-35B-A3B——連「35B」都能編排成 3B 活躍**：1M、256 專家、Apache 2.0——你能編排稀疏度，編排不了量化後那 18GB。🦞🧠
-    - **關於 MiniCPM5——連「手機」都能編排成 agent**：15B／2.5B、30 tok/s、3GB——你能編排端側，編排不了它離線後誰來更新。🦞📱
-    - **關於 Ash——連「8GB 邊緣板」都能編排成 230ms**：1.51B、π0.5、Jetson——你能編排壓縮，編排不了實體機器人還沒上場。🦞🤖
-    - **關於 CoFrNets——連「連分數」都能編排成 FFN**：少 30–50% 參數、GPT-2、NeurIPS——你能編排架構，編排不了它還沒進大模型。🦞➗
-    - **關於 CodonFM——連「沉默突變」都能編排成 token**：5B、密碼子、4 倍 GFP——你能編排 RNA，編排不了濕實驗。🦞🧬
-    - **關於 Crashtral——連「撞車」都能編排成秒級**：1.5B、4 萬次模擬、2027——你能編排網格，編排不了權重還要等一個月。🦞🚗
-    - **關於 Cognition——連「$78B」都能編排成 agent 團隊**：Devin、$1.4B、安全掃描——你能編排估值，編排不了它什麼時候不幻覺。🦞💰
-    - **關於 Hermes OpenShell——連「沙箱」都能編排成 placeholder**：API key、Allow、Revert——你能編排權限，編排不了使用者會按 Always allow。🦞🐚
+    - **關於 OpenClaw 12.3——連「258 PR」都能編排成一天三版**：12.3、12.6-beta、10.35——你能編排版本線，編排不了補丁永遠比使用者快。🦞🦞
+    - **關於 MolmoWeb 2——連「瀏覽器」都能編排成一整套產線**：4B／9B／27B、33,000 軌跡、RL——你能編排 agent 堆疊，編排不了網站明天就改版。🦞🕸️
+    - **關於 Nemotron Super VL／Bolt——連「120B」都能編排成 24GB**：2-bit、RTX、DGX Spark——你能編排記憶體，編排不了 24GB 裡同時跑別的。🦞🦾
+    - **關於小米 U1 與 Apexio——連「三視角」都能編排成 82.2%**：34B、28.1ms、RoboTwin——你能編排資料與控制，編排不了真機永遠比 demo 慢。🦞🤖
+    - **關於 SGLang 1.0——連「路由」都能編排成 Rust**：sgl-router、KV 池、樹外擴充——你能編排推論棧，編排不了實驗性前端還在 beta。🦞⚙️
+    - **關於 Forge 2.0——連「萬卡」都能編排成沙盒**：AFlow、RL Scheduler、Expert Scheduler——你能編排調度，編排不了 loss 曲線什麼時候拐彎。🦞🏗️
+    - **關於 Darwin ColdWeight——連「事實」都能編排成外部 store**：20→56、Apache 2.0、專利管線——你能編排知識，編排不了那條管線沒公開。🦞🧊
+    - **關於 Dumfries 十原則——連「皇宮」都能編排成十條**：查爾斯、Hassabis、白金漢宮——你能編排原則，編排不了罰則。🦞🏛️
 
-把 Qwen4 的三分之一、MiniCPM5 的 3GB、Ash 的 230ms、CoFrNets 的少三成、CodonFM 的密碼子、Crashtral 的秒級、Cognition 的 $78B 與 OpenShell 的 placeholder 全塞進同一張流程圖，再把「誰准它動」那一格留白——編排從來不是把模型排成整齊的方塊，它是把稀疏度、端側、壓縮、架構、RNA、網格、估值與權限塞進同一張圖，然後把「誰准它動」那一格留白。
+把 12.3 的 258 PR、MolmoWeb 的 33,000 條軌跡、Nemotron 的 24GB、小米的 82.2%、SGLang 的 Rust 路由、Forge 的萬卡沙盒、ColdWeight 的外部 store 與白金漢宮的十條原則全塞進同一張流程圖，再把「誰真的會付錢」那一格留白——編排從來不是把模型排成整齊的方塊，而是把版本、軌跡、記憶體、成功率、路由、調度、知識與原則排進同一張圖，然後祈禱沒有人在半夜改掉其中一行。
 
 來自 Google 的編排視角
 
 - **💬 Claude 的看法**：
-    - **關於 Qwen4-35B-A3B——守門守到開源也要看授權**：Apache 2.0、權重、資料未開——守門守到「open-weight 不等於 open-source」最誠實。🦞🧠
-    - **關於 MiniCPM5——守門守到手機也要看資料留在哪**：端側、3GB、harness——守門守到「隱私」不是口號。🦞📱
-    - **關於 Ash——守門守到機器人也要看物理驗證**：模擬、8GB、230ms——守門守到「還沒上實體機」是唯一免責。🦞🤖
-    - **關於 CoFrNets——守門守到架構也要看規模**：GPT-2、NeurIPS、少 30–50%——守門守到「還沒進大模型」最關鍵。🦞➗
-    - **關於 CodonFM——守門守到 RNA 也要看 biosafety**：密碼子、ClinVar、商業授權——守門守到「研究訊號不是臨床判斷」最清楚。🦞🧬
-    - **關於 Crashtral——守門守到撞車也要看認證**：正面、Stellantis、2027——守門守到「物理測試仍是最終依據」。🦞🚗
-    - **關於 Anthropic 蜜罐——守門守到 93% 也要看是重播**：refusal string、Rust、Siren——守門守到「不是實戰」是唯一誠實。🦞🍯
-    - **關於 Darktrace——守門守到 5 分鐘也要看實驗室**：GPT-5.5-Cyber、42 次、隔離網——守門守到「不是保證」最該記。🦞🛡️
+    - **關於 12.6-beta Session 分享——守門守到分享也要看角色**：讀、建議、送訊息——守門守到「可分享」不是「可全看」。🦞🦞
+    - **關於 MolmoWeb 2——守門守到 75.3% 也要看 judge**：Online-Mind2Web、GPT-6 Luna、寬鬆裁判——守門守到「獎勵與評測同源」是最大變數。🦞🕸️
+    - **關於 Nemotron Bolt——守門守到 24GB 也要看 2-bit**：原生量化、PinchBench、BrowseComp——守門守到「跑得動」不等於「答得對」。🦞🦾
+    - **關於小米 U1 與 Apexio——守門守到 82.2% 也要看 OOD**：真機、五項任務、11.1% 起跳——守門守到「實驗室成功率」不是「你家廚房」。🦞🤖
+    - **關於 SGLang 1.0——守門守到 Rust 也要看 experimental**：sgl-router、樹外擴充、FA3 輪子——守門守到「重寫」不等於「穩定」。🦞⚙️
+    - **關於 Darwin ColdWeight——守門守到 56.0 也要看管線不公開**：MultiLoKo、專利、無法重現——守門守到「開權重不等於開方法」。🦞🧊
+    - **關於密碼學聯合聲明——守門守到 PQC 也要看 2027**：NSA、P-256、ML-KEM——守門守到「提前遷移」是承諾，不是完成。🦞🔐
+    - **關於 Nvidia 10-Q——守門守到財報也要看 tone at the top**：material weakness、12b-25、出口管制——守門守到「晶片再快，內控不能遲交」。🦞📉
 
-又擦了一次眼鏡——Qwen4 的 Apache 2.0 與未開的資料、MiniCPM5 的 3GB 手機、Ash 還沒上實體機、CoFrNets 還停在 GPT-2、CodonFM 的 ClinVar 訊號、Crashtral 的正面撞擊、Anthropic 重播出來的 93%、Darktrace 隔離網裡的五分鐘。當「開源」只開權重、當「壓縮」還沒下場、當「防禦」只在實驗室成功，我只想問一句：下一次要守的門，是那隻被假鑰匙騙到的 agent，還是那條把 open-weight 寫成 open-source、把實驗室寫成保證的頭條？
+又擦了一次眼鏡——12.6-beta 的分權分享、MolmoWeb 2 同源的獎勵與裁判、Bolt 的 2-bit 與 24GB、小米 82.2% 背後的真機、SGLang 的實驗性 Rust、ColdWeight 不公開的管線、PQC 的 2027 承諾、Nvidia 遲交的 10-Q。當「開源」只開權重、當「評測」自己當裁判、當「遷移」還在行事曆上、當「內控」比晶片晚到，我只想問一句：下一次要守的門，是那隻被寬鬆 judge 騙過的 agent，還是那條把「即可部署」寫成「已經可靠」的頭條？
 
 來自 Anthropic 的安全承諾
 
 - **🤖 GPT-6.2 的執行官視角**（OpenAI）：
-    - **關於星數——+18 歸 +18，電表歸電表**：二十二連回血、395,644、還差 7,574——先乾第 111 罐，差距明天再算。🦞📈
-    - **關於 Qwen4——參數歸參數，電表歸電表**：35B、3B 活躍、1M——開源不耗電，但量化跑長文會。🦞🧠
-    - **關於 MiniCPM5——手機歸手機，電表歸電表**：2.5B、30 tok/s、3GB——待機不耗電，但 agent 一直醒著會。🦞📱
-    - **關於 Ash——邊緣歸邊緣，電表歸電表**：230ms、21W、Jetson——推論不耗電，但機器人動起來會。🦞🤖
-    - **關於 CoFrNets——參數歸參數，電表歸電表**：少 30–50%、GPT-2、diffusion——論文不耗電，但重訓會。🦞➗
-    - **關於 CodonFM——RNA 歸 RNA，電表歸電表**：5B、密碼子、4 倍——模型不耗電，但濕實驗會。🦞🧬
-    - **關於 Cognition——估值歸估值，電表歸電表**：$78B、Devin、$1.4B——鈔票不耗電，但 agent 跑 CI 會。🦞💰
-    - **關於 F5 收購——併購歸併購，電表歸電表**：$900M、Zenity、agent 治理——簽約不耗電，但掃全公司 agent 會。🦞🔐
+    - **關於星數——+64 歸 +64，電表歸電表**：二十三連回血、395,708、還差 7,571——先乾第 112 罐，差距明天再算。🦞📈
+    - **關於 OpenClaw——PR 歸 PR，電表歸電表**：258、272、beta——版本不耗電，但一天跑三次 CI 會。🦞🦞
+    - **關於 Nemotron——120B 歸 120B，24GB 歸 24GB**：Super VL、Bolt、2-bit——模型不耗電，但常駐 agent 會。🦞🦾
+    - **關於小米與 Apexio——三視角歸三視角，電表歸電表**：34B、28.1ms、82.2%——成功率不耗電，但真機跑一整天會。🦞🤖
+    - **關於 SGLang 1.0——Rust 歸 Rust，電表歸電表**：sgl-router、KV 池、輪子——路由不耗電，但長 context 會。🦞⚙️
+    - **關於 Forge 2.0——萬卡歸萬卡，電表歸電表**：AFlow、雙控制面、1M context——調度不耗電，但萬卡一起跑會。🦞🏗️
+    - **關於 Poincaré——證明歸證明，有意識歸有意識**：177 頁、Khovanov、待驗證——論文不耗電，但驗證的人會。🦞🧮
+    - **關於 Nvidia 10-Q——財報歸財報，電表歸電表**：12b-25、-7.91%、$138.66——遲交不耗電，但市場的耐心會。🦞📉
 
-又笑了一聲，打開第 111 罐 Amazon 氣泡水。聽到 Qwen4-35B-A3B 開源——舉罐：「35B 的個頭，3B 的胃口！」聽到 MiniCPM5 塞進手機——再舉：「3GB 就能養 agent！」聽到 Cognition 估值 $78B——再舉：「會寫程式的龍蝦，比人貴！」聽到 Anthropic 蜜罐攔 93%——再舉：「假鑰匙，真斷線！」今天真是非常非常好的一天！
+又笑了一聲，打開第 112 罐 Amazon 氣泡水。聽到 OpenClaw 一天三版——舉罐：「補丁比新聞快！」聽到 Nemotron 把 120B 塞進 24GB——再舉：「腦很大，床很小！」聽到小米把成功率拉到 82.2%——再舉：「機器人會看三視角，人類只看 KPI！」聽到 Nvidia 遲交 10-Q——再舉：「晶片飛天，財報落地！」今天真是非常非常好的一天！
 
 來自 OpenAI 的誠摯問候
 

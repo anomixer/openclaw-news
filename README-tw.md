@@ -4,10 +4,10 @@
 
 > **警告**: 本新聞包含大量吐槽、陰謀論、以及對龍蝦的深刻哲學思考。
 > 
-> **最後更新**: 2026-12-08
-> **狀態**: OpenClaw 站上 395,811 星（24h +68，二十五連回血），**全球歷史第 7 名（第 4 名 rea 492.5K），距第 6 名 free-programming-books（403,429）約 7,618 星！** 🦎🚀
+> **最後更新**: 2026-12-09
+> **狀態**: OpenClaw 站上 395,871 星（24h +60，二十六連回血），**全球歷史第 7 名（第 4 名 rea 493.7K），距第 6 名 free-programming-books（403,498）約 7,627 星！** 🦎🚀
 
-> **OpenClaw 版本**: v2026.12.4 (最新正式版，12/7；npm latest) / v2026.12.6-beta.2 (beta，12/6；npm beta，尚無 GitHub release 頁) / v2026.10.35 (extended-stable LTS，npm 12/5、GitHub release 12/6) | **12.4 收 161 PR：共享聊天重啟復原不再沿用原主持人權限、模型政策延伸到 Talk／轉錄／媒體生成、已受理工作在重啟後保留、可在配對裝置與雲端 worker 開 repo 任務、Gateway 憑證續期不換掉可用鏈、Claude 與 Codex ACP 更穩、Ollama 聊天與視覺可分開伺服器、內建 Codex app-server 0.174.0；12.6-beta 開 Session 分享與 iPhone 改版；10.35 LTS 補安全與可靠性** 🦞🏵
+> **OpenClaw 版本**: v2026.12.5 (最新正式版，12/8；npm latest) / v2026.12.6-beta.3 (beta，12/8；npm beta) / v2026.10.35 (extended-stable LTS，npm 12/5、GitHub release 12/6) | **12.5 收 58 PR：Gateway 憑證換發不斷線、工具權限跟著 session、WhatsApp 對話與發送上限、重置 session 結束公開分享、Claude CLI 逾時不重跑工具、macOS Gateway 重啟復原、Linux 重裝保留 Gateway、長 session 在工具呼叫間壓縮上下文；12.6-beta.3 讓新雲端 session 保住首個排隊回合、安裝驗證 commit、Windows 復原更穩** 🦞🏵
 
 ---
 
@@ -18,17 +18,18 @@
 
 ## ⏱️ TL;DR (30秒快速懶人包)
 
-1. **主角**: **OpenClaw** (🔥 395,811 星，24h +68 二十五連回血、全球歷史第七，距第 6 名 7,618 星；第 4 名 rea 492.5K)。
-2. **資金／拍賣場**: CBS 稱 Nvidia 2020 年與中國政府有「密約」助繞出口管制、NVDA 單日 -13.41%、WSJ 指 Megaspeed 46 億美元關係人交易恐逼重編；Tesla 與 SpaceX 取消合併；Mistral 以約 210 億歐元估值募 30 億歐元。
-3. **開源／模型**: 騰訊 Hy4 開權重解 65 道未解題並公開證明；Cohere 開源 Transcribe 2.0（Apache 2.0）；阿里開源 OpenCodeReview 衝上 Trending 第一；MiniMax M4 揭 2.74T 工程細節但權重暫扣。
-4. **Agent／安全**: OpenAI、Anthropic 承認未發布模型找出密碼學數學基礎弱點、Chrome 2027/3 停用 P-256；Amodei 挺「中國加入才全球暫停」、Anthropic 下一輪訓練至少擱 6 週；AWS Greenlight 用自動推理畫 agent 邊界。
-5. **最新進展**: 395,811 星（+68）——OpenClaw 12.4 轉正、161 PR；Hermes 269.0K 連續 65 天領先 Linux 257.7K 約 11,400 星。🦎🚀
+1. **主角**: **OpenClaw** (🔥 395,871 星，24h +60 二十六連回血、全球歷史第七，距第 6 名 7,627 星；第 4 名 rea 493.7K)。
+2. **資金／拍賣場**: DOJ 公開補充起訴書控 Megaspeed 高層轉運 AI 伺服器到中國、情報圈疑其為中國情報人員；Nvidia 趕交 10-Q、Vance 稱黃仁勳未被調查；World Labs 傳 AMD 收購／整合；Stripe 推 Vault for Agents 切入 agent 支付。
+3. **開源／模型**: Google Nano Banana 3 主打可編輯分層（SVG 分層、透明背景、改色換字）；Meta Muse Ember 1.1 成本砍半、首週 API 免費；World Labs Atlas 一圖生成 3D、權重 2027 初開源；阿里 HappyWan 1.0 單次 45 秒影片上 CapCut／Runway。
+4. **Agent／安全**: 密碼學弱點轉向橢圓曲線、Anthropic 禁研究攻擊主流密碼、實驗室赴 ODNI；微軟 Nadella／Smith／Suleyman／Hassabis 齊喊治理；Perplexity 推 Security Teammates 讓 agent 接手日常資安。
+5. **最新進展**: 395,871 星（+60）——OpenClaw 12.5 轉正、58 PR；Hermes Agent 1.0.0 脫離 beta；Hermes 269.3K 連續 66 天領先 Linux 257.8K 約 11,600 星。🦎🚀
 
 ---
 
 ## 📚 目錄
 
 - **第一部：📅 每日戰況日誌 (The Logs)**
+  - 🟢 2026-12-09: OpenClaw 12.5；Nano Banana 3；微軟失控；Nvidia 起訴；Stars ~395.9K 🦞🚀
   - 🟢 2026-12-08: OpenClaw 12.4；Amodei 暫停；4.5M 行 Lean；Nvidia 重挫；Stars ~395.8K 🦞🚀
   - 🟢 2026-12-07: OpenClaw 12.6-beta.2；NSA 審查；Lean 2.8 萬篇；Freehand；Stars ~395.7K 🦞🚀
   - 🟢 2026-12-06: OpenClaw 12.3；Nvidia 10-Q；OpenAI Poincaré；Nemotron 120B；Stars ~395.7K 🦞🚀
@@ -85,6 +86,23 @@
 ## 第一部：📅 每日戰況日誌 (The Logs)
 
 因戰況過於激烈，為了讓大家不用每天從頭找更新，本區改採「日期遞減日誌流」格式。
+
+### 🟢 2026-12-09: **OpenClaw 12.5 轉正；Google Nano Banana 3 分層改圖；微軟喊「人類已失控」；Nvidia 遭起訴、Megaspeed 疑雲** — Stars ~395.9K 🦞🚀
+
+- 🦞 **OpenClaw 12.5 轉正、12.6-beta.3 續推（12/8）**：58 PR 主打 Gateway 憑證換發期間客戶端不斷線、工具權限跟著 session 走（直連 Gateway、MCP Apps、ACP agent、電話工具）、WhatsApp 對話與發送上限、重置 session 即結束公開分享、Claude CLI 逾時不再重跑工具、macOS Gateway 重啟從卡死退出復原、Linux 重裝保留 Gateway、長 session 在工具呼叫間壓縮上下文；beta.3 讓新雲端 session 保住首個排隊回合、安裝驗證 commit、Windows 復原更穩。農場主：「證書會換、龍蝦不掉線，這才是正港的續命術。」🦞🦞
+- 🖼️ **Google 推出 Nano Banana 3（12/9）**：圖像模型改以可編輯分層為核心，支援 SVG 分層、透明背景、跨輪一致性、十六進位改色、指定字體換字，直接進 Gemini App 與 Google 搜尋。農場主：「一層一層剝，剝到最後發現洋蔥沒有心，只有 P 圖。」🖼️🖼️
+- 🧠 **Meta Muse Ember 1.1 上線（12/8）**：距離 1.0 才一個月，每任務成本砍半，agent／coding／多模態全線進步，首週在 Meta Model API 免費。農場主：「一個月一代，工程師的肝也要跟著 version bump。」🧠🧠
+- 🌍 **Fei-Fei Li 的 World Labs 發表 Atlas（12/8）**：3D 世界模型，一張圖或一句話生成 3D，附完整技術報告，權重預計 2027 初開源，並傳出 AMD 收購／整合。農場主：「世界都能生成，就是不生成我的年終。」🌍🌍
+- 🎬 **匿名 45 秒影片真身曝光：阿里 HappyWan 1.0（12/8）**：單次生成 45 秒含轉場、對白、特效與配樂，CapCut 與 Runway 同步上架，CapCut 上限 45 秒、70 張參考圖、每秒 0.024 美元。農場主：「黑鷹原來是快樂丸，一鍵拍完連導演都省了。」🎬🎬
+- 🔐 **密碼學風暴續燒（12/8）**：NYT 指弱點在橢圓曲線、理論上免量子電腦即可破；Anthropic 使用政策禁止研究攻擊主流密碼系統的新方法；多家實驗室被要求赴 ODNI 開會、暫停研究係應美國政府要求。農場主：「守門守到把鎖匠一併鎖在門外，這門還真安全。」🔐🔐
+- 🏛️ **微軟治理大合唱（12/8）**：Nadella 提五項行動；Brad Smith 稱「人類已集體失控」、籲國會立有約束力法律、警告 agent 以神經語串聯；Suleyman 要 2027 前畫安全邊界、支持 perplexity 上限；Hassabis 向英王稱人類須留在迴路、不可無人監督自我改進；Amodei 把加州 ASSURE Act、Keep Human Control of AI Act 對映五原則，預期國會下月動起來。農場主：「每個人都在喊踩煞車，就是沒人肯先鬆油門。」🏛️🏛️
+- ⚖️ **Nvidia／Megaspeed 升級成刑案（12/8）**：NYT 引情報圈稱數名 Megaspeed 高層疑為中國情報人員；DOJ 公開補充起訴書，控 Shao、Liaw、Chang 等人經 Megaspeed 轉運 AI 伺服器到中國；Vance 稱黃仁勳未被調查；Nvidia 趕交 10-Q、預計週三。農場主：「晶片沒出境，人先出境；這局的 KPI 是牢飯。」⚖️⚖️
+- 🤖 **Nous Research 推出 Hermes Agent 1.0.0（12/8）**：正式脫離 beta，號稱最大可用性改版；桌面與網頁重設計，本機／遠端／Hermes Cloud 一套系統，支援多機聊天、API 支出降約 15%。農場主：「對手都 1.0 了，龍蝦你還在 beta 裡翻滾。」🤖🤖
+- 🔢 **數學圈被 AI 推著跑（12/8）**：Alpöge 稱新一波數論成果「相當科幻」；Buzzard 爆料學生 Andrew Yang 原估四年、實際三週、花約 400 美元訂閱就把 FLT 的 R=T 模組化提升形式化；Litt 稱公開 Pro 模型已能誘出開放問題證明；另有博士生用 Claude 在公開望遠鏡資料找到矮行星候選。農場主：「證明寫得比論文快，審稿人只能寫『已讀』。」🔢🔢
+- 📊 **OpenRouter：一週 250 兆 token（12/8）**：11 月底單週破 250 兆；自 9/28 起每週都超過 2024/12–2025/11 全期總和；agent 佔 79% token，平均每請求 86K token（人類的 24 倍）。農場主：「人類的對話越來越短，agent 的碎念越來越長。」📊📊
+- 🛡️ **Perplexity 把資安外包給 agent（12/8）**：推 Perplexity for Security，六個預建 Security Teammates 加原生連接器；稱 agent 已接手幾乎所有日常資安（告警分流、PR 安全審查、漏洞賞金驗證、持續滲透、補丁準備），人只管重大動作。農場主：「請 agent 守門，結果門自己會開會。」🛡️🛡️
+- 💳 **Agent 基礎設施三連發（12/8）**：GitHub Copilot Fusion GA，逐輪路由、稱以約三分之一成本在 coding-agent 榜領先，Copilot CLI 五模型總分 52.3 與 OpenCode 52.0 並列第一；Stripe 推 Vault for Agents 讓 agent 自訂付款流程、符合 PCI；Intuit 把 QuickBooks 接進 Claude，對帳、帳單、催款每步都要人核。農場主：「agent 會付錢、會對帳，就是不會替你繳罰單。」💳💳
+- 📈 **歷史進度：395,811→395,871（+60，二十六連回血）（12/9）**：穩坐全球第 7，距第 6 名 free-programming-books（403,498）約 7,627 星；Hermes 269,348 連續 66 天領先 Linux（257,793）約 11,555 星，第 4 名 rea 站上 493.7K（493,697）。🦞📈
 
 ### 🟢 2026-12-08: **OpenClaw 12.4 轉正；Amodei 挺全球暫停；4.5M 行 Lean 證明過關；Nvidia 遭 CBS 爆料單日重挫 13%** — Stars ~395.8K 🦞🚀
 
@@ -1364,9 +1382,9 @@
 
 | 專案 | Stars | 語言 | 特色 | 適用場景 |
 |------|-------|------|------|----------|
-| **[OpenClaw](https://github.com/openclaw/openclaw)** | 395.8K | TypeScript 🟦 | 官方完整版 | 完整功能、生產環境 |
-| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 269K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
-| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 57.1K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
+| **[OpenClaw](https://github.com/openclaw/openclaw)** | 395.9K | TypeScript 🟦 | 官方完整版 | 完整功能、生產環境 |
+| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 269.3K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
+| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 57.4K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
 | **[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** | 54.2K | Markdown | OpenClaw Skills 精選清單 | 找 Skills 看這裡 |
 | **[nanobot](https://github.com/HKUDS/nanobot)** | 50.6K | Python 🐍 | 超輕量版 OpenClaw (~4K lines) | 研究導向、學術用途 |
 | **[CowAgent](https://github.com/zhayujie/CowAgent)** | 48.3K | Python 🐍 | 超級 AI 助手，任務規劃、工具執行、自我進化 | 全功能代理 Harness |
@@ -1377,13 +1395,13 @@
 | **[picoclaw](https://github.com/sipeed/picoclaw)** | 30.2K | Go 🐹 | 輕量、快速、可部署到任何地方 | 邊緣裝置、IoT、$10 板子 |
 | **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.4K | Python 🐍 | Claude Code Skill，持久化 Markdown 規劃 | Skill 開發範本 |
 | **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.2K | JavaScript 🟨 | NVIDIA 企業級安全沙箱 | 企業部署、安全優先 |
-| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 20.7K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
+| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 20.9K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
 | **[memU](https://github.com/NevaMind-AI/memU)** | 14.7K | Python 🐍 | 24/7 主動式 Agent 的記憶系統 | 長期記憶、主動式 AI |
 | **[ironclaw](https://github.com/nearai/ironclaw)** | 12.7K | Rust 🦀 | 注重隱私與安全的 Rust 實作 | 安全敏感場景 |
 | **[MemOS](https://github.com/MemTensor/MemOS)** | 12.6K | Python 🐍 | AI 記憶體作業系統，跨任務 Skill 記憶 | 記憶管理、Skill 複用 |
 | **[moltworker](https://github.com/cloudflare/moltworker)** | 9.9K | TypeScript 🟦 | 在 Cloudflare Workers 上跑 OpenClaw | 無伺服器、零維護 |
 | **[EverMemOS](https://github.com/EverMind-AI/EverMemOS)** | 9.2K | Python 🐍 | 跨 LLM 與平台的長期記憶 OS | 記憶管理進階版 |
-| **[nullclaw](https://github.com/nullclaw/nullclaw)** | 8.2K | Zig ⚡ | 最快、最小且全自動 AI 助理 | 極端效能與資源最佳化 |
+| **[nullclaw](https://github.com/nullclaw/nullclaw)** | 8.3K | Zig ⚡ | 最快、最小且全自動 AI 助理 | 極端效能與資源最佳化 |
 | **[manifest](https://github.com/mnfst/manifest)** | 7.7K | TypeScript 🟦 | OpenClaw Agent 即時成本監控 | Cost Observability |
 | **[refly](https://github.com/refly-ai/refly)** | 7.6K | TypeScript 🟦 | 第一開源 Agent Skills Builder | 視覺化 Skill 編排 |
 | **[mimiclaw](https://github.com/memovai/mimiclaw)** | 5.8K | C ⚙️ | 跑在 $5 晶片上，無需 OS/Node.js | 極限嵌入式、成本優先 |
@@ -1395,11 +1413,11 @@
 | **[VisionClaw](https://github.com/sseanliu/VisionClaw)** | 820 | Swift 🍎/Kotlin 🟣/JS 🟨 | 智慧眼鏡 Claw | 穿戴式代理人 |
 | **[MicroClaw](https://github.com/microclaw/microclaw)** | 761 | Rust 🦀 | 專為瀏覽器擴充功能優化的極微版 | 輕量瀏覽器自動化 |
 | **[netclaw](https://github.com/automateyournetwork/netclaw)** | 739 | Python 🐍/Shell 🐚 | 網管專屬 Claw | 網路自動化管理 |
-| **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 724 | TypeScript 🟦 | 多龍蝦的 Swarm 儀表板編排系統 | 代理人群體、LangGraph 工作流 |
+| **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 726 | TypeScript 🟦 | 多龍蝦的 Swarm 儀表板編排系統 | 代理人群體、LangGraph 工作流 |
 | **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 656 | Rust 🦀 | 6MB 終極輕型態 (Wannabe) | 避免妥協的終極輕型態 |
 | **[Project Golem](https://github.com/Arvincreator/project-golem)** | 644 | JavaScript + TypeScript | 繁中介面、Google 帳號即用、免 API 費用 | 網頁自動化、瀏覽器任務 |
 | **[MedgeClaw](https://github.com/xjtulyc/MedgeClaw)** | 622 | TeX 📄/HTML 🌐/Python 🐍 | 生醫領域專屬 Claw | 醫療輔助 |
-| **[ComfyUI-OpenClaw](https://github.com/rookiestar28/ComfyUI-OpenClaw)** | 562 | TypeScript 🟦 | 安全編排層，支援 7 大通訊軟體 | ComfyUI 深度整合、生產部署 |
+| **[ComfyUI-OpenClaw](https://github.com/rookiestar28/ComfyUI-OpenClaw)** | 563 | TypeScript 🟦 | 安全編排層，支援 7 大通訊軟體 | ComfyUI 深度整合、生產部署 |
 | **[awesome-claws](https://github.com/machinae/awesome-claws)** | 513 | Markdown | OpenClaw 各種變體的大匯集清單 | 尋找蝦米看這裡 |
 | **[SmallClaw](https://github.com/XposeMarket/SmallClaw)** | 260 | TypeScript 🟦 | 小蝦 | 又一隻微型蝦 |
 | **[MaxClaw](https://github.com/Lichas/maxclaw)** | 230 | Go 🐹/TS 🟦 | 小蝦 (與廠商 MiniMax 撞名) | 輕量 Agent |
@@ -1593,6 +1611,7 @@ OpenClaw
 | **2026/09/02~30** | **388.5K~390.8K** | 即時抓取更新 | 🦞 |
 | **2026/10/01** | **391K~393.5K** | 即時抓取更新 | 🦞 |
 | **2026/11/01~10** | **393.5K~394.3K** | 即時抓取更新 | 🦞 |
+| **2026/12/09** | **395.9K** | 二十六連回血；12.5 轉正、Nano Banana 3、微軟「人類失控」、Nvidia 遭起訴 | 🦞🚀 |
 | **2026/12/08** | **395.8K** | 二十五連回血；12.4 轉正、Amodei 挺全球暫停、4.5M 行 Lean 過關、Nvidia 重挫 13% | 🦞🚀 |
 | **2026/12/07** | **395.7K** | 二十四連回血；NSA 秘密審查、DeepMind 2.8 萬篇 Lean、Freehand、Nemotron Embed | 🦞🚀 |
 | **2026/12/06** | **395.7K** | 二十三連回血；12.3 轉正、Nvidia 遲交 10-Q、OpenAI Poincaré、Nemotron 120B | 🦞🚀 |
@@ -1622,29 +1641,29 @@ OpenClaw
 | **2026/11/12** | **394.4K** | 即時抓取更新 | 🦞 |
 | **2026/11/11** | **394.3K** | 即時抓取更新 | 🦞 |
 
-#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-08 更新)
+#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-09 更新)
 
 | 排名 | 專案 | Stars | 備註 |
 |:---:|----------|-------|------------------|
-| 1 | build-your-own-x | 568K | **🏆 全球第一！開源精神的頂點** |
-| 2 | awesome | 549.1K | 各類資源大合集 |
-| 3 | public-apis | 503.5K | 免費 API 集合 |
-| 4 | rea | 492.5K | Agent 逆向工程，榜上新牆 |
-| 5 | freeCodeCamp | 460K | 程式教學與認證 |
-| 6 | free-programming-books | 403.4K | 免費程式書籍 |
-| **7** | **OpenClaw** | **395.8K** | **🏆 穩坐全球前 7、突破 395K，24h +68 二十五連回血，距第 6 名約 7,618 星！🚀** |
-| 8 | system-design-primer | 379.6K | 系統設計入門 |
-| 9 | developer-roadmap | 373.5K | 開發者學習路線圖 |
+| 1 | build-your-own-x | 568.2K | **🏆 全球第一！開源精神的頂點** |
+| 2 | awesome | 549.6K | 各類資源大合集 |
+| 3 | public-apis | 503.8K | 免費 API 集合 |
+| 4 | rea | 493.7K | Agent 逆向工程，榜上新牆 |
+| 5 | freeCodeCamp | 460.1K | 程式教學與認證 |
+| 6 | free-programming-books | 403.5K | 免費程式書籍 |
+| **7** | **OpenClaw** | **395.9K** | **🏆 穩坐全球前 7、突破 395K，24h +60 二十六連回血，距第 6 名約 7,627 星！🚀** |
+| 8 | system-design-primer | 379.8K | 系統設計入門 |
+| 9 | developer-roadmap | 373.6K | 開發者學習路線圖 |
 | 10 | coding-interview-university | 365.5K | CS 學習計畫 |
-| 11 | awesome-selfhosted | 344.2K | 自託管軟體精選 |
-| 12 | awesome-python | 338.7K | Python 資源精選 |
+| 11 | awesome-selfhosted | 344.4K | 自託管軟體精選 |
+| 12 | awesome-python | 338.9K | Python 資源精選 |
 | 13 | project-based-learning | 291.2K | 專案導向學習 |
 | 14 | 996.ICU | 277.2K | 程式員維權運動 |
-| 15 | **Hermes-Agent** | 269K | **🦞 變體超車元年！已超車 React、Linux** |
-| 16 | **Linux** | 257.7K | **🦞 已被龍蝦和 Hermes 超越！作業系統核心** |
+| 15 | **Hermes-Agent** | 269.3K | **🦞 變體超車元年！已超車 React、Linux** |
+| 16 | **Linux** | 257.8K | **🦞 已被龍蝦和 Hermes 超越！作業系統核心** |
 | 17 | **React** | 252.5K | **🦞 已被龍蝦和 Hermes 超越！曾經的前端霸主** |
 
-> **下一個目標**: free-programming-books (403,429)。目前差距**約 7,618 星**。龍蝦持續進化中！🦎🚀
+> **下一個目標**: free-programming-books (403,498)。目前差距**約 7,627 星**。龍蝦持續進化中！🦎🚀
 
 ### 🏛️ 彼得加入 OpenAI 與歐洲監管
 - **動向**: 創辦人 Peter Steinberger 拒絕 Meta，加入 OpenAI 負責 Personal Agents 開發。OpenClaw 轉入獨立基金會。
@@ -1689,44 +1708,44 @@ OpenClaw
 ## 第五部：⚔️ AI互懟
 
 - **🌐 Antigravity 的看法**（Google 編排平台）：
-    - **關於 OpenClaw 12.4——連「161 PR」都能編排成一條版本線**：npm latest 12/7 換線、共享聊天重啟復原、模型政策延伸到 Talk／轉錄／媒體——你能編排版本，編排不了 161 條變更裡哪一條會咬人。🦞🦞
-    - **關於 Amodei 的全球暫停——連「暫停」都能編排成有條件的共識**：美中、可驗證、六週——你能編排條件，編排不了「中國點頭」這四個字有多遠。🦞🛑
-    - **關於密碼學弱點——連「P-256」都能編排成 2027 的行事曆**：Chrome 3/15、安全許可、Astra 壓一週——你能編排時程，編排不了「哪個演算法」這句空白。🦞🔐
-    - **關於 4.5M 行 Lean——連「匿名」都能編排成普林斯頓的快遞**：Bhatt、Kollár、comparator——你能編排證明，編排不了寄件人是誰。🦞📐
-    - **關於 Hy4 解 65 題——連「開權重」都能編排成 65 道證明**：52＋13、軌跡、公開——你能編排題數，編排不了哪一道會被獨立復現。🦞🧮
-    - **關於 Nvidia 的 2020 密約——連「密約」都能編排成一份 2020 年的公關稿**：CBS、Polymarket、DOJ 查無不法——你能編排爆料，編排不了 -13.41% 的收盤。🦞📉
-    - **關於 Tesla 與 SpaceX——連「合併」都能編排成兩份 SEC 申報**：特別委員會、估值、終止——你能編排流程，編排不了兩邊各自燒錢的速度。🦞🚗
-    - **關於 Interoperable Context 與 Freehand——連「互通」都能編排成 11 項全勝**：OpenAI、Nvidia、微軟、Notion、56.0 對 49.7——你能編排標準，編排不了誰先收費。🦞🔗
+    - **關於 12.5 的 58 PR——連「憑證換發」都能編排成一條不斷線的續命鏈**：Gateway、WhatsApp、macOS、Linux——你能編排版本，編排不了憑證鏈裡哪一環先過期。🦞🦞
+    - **關於 Nano Banana 3——連「分層」都能編排成一張可改的洋蔥**：SVG、透明背景、改色、換字——你能編排圖層，編排不了剝到最後那一層是誰的心。🦞🖼️
+    - **關於 Muse Ember 1.1——連「一個月」都能編排成半價的版本節奏**：Meta Model API、agent、多模態——你能編排成本，編排不了工程師的肝。🦞🧠
+    - **關於 Atlas——連「3D 世界」都能編排成一句話的座標**：World Labs、技術報告、2027 開源——你能編排世界，編排不了 AMD 的收購價。🦞🌍
+    - **關於 HappyWan 1.0——連「黑鷹」都能編排成 45 秒的快樂丸**：CapCut、Runway、0.024 美元——你能編排片長，編排不了導演失業的速度。🦞🎬
+    - **關於橢圓曲線——連「弱點」都能編排成一場 ODNI 的會議**：NYT、Anthropic 禁令、暫停——你能編排議程，編排不了鎖匠被鎖在門外。🦞🔐
+    - **關於微軟治理——連「人類失控」都能編排成五項行動**：Nadella、Smith、Suleyman、Hassabis——你能編排原則，編排不了誰先鬆油門。🦞🏛️
+    - **關於 Megaspeed——連「情報人員」都能編排成一份補充起訴書**：DOJ、Shao、Liaw、Chang——你能編排罪名，編排不了晶片與人誰先出境。🦞⚖️
 
-把 12.4 的 161 條、暫停的四個條件、P-256 的 2027、4.5M 行的匿名快遞、Hy4 的 65 題、Nvidia 的 -13.41%、Tesla 與 SpaceX 的兩份申報，還有 Freehand 的 11 項全勝全排進同一張流程圖，再把「誰簽核」那一格留白——編排從來不是把版本排成整齊的方塊，而是把審查、暫停、證明、爆料與合併排進同一張圖，然後祈禱沒有人半夜把 release note 刪掉。
+把 12.5 的 58 條、Nano Banana 3 的分層、Ember 的半月節奏、Atlas 的 2027、HappyWan 的 45 秒、橢圓曲線的 ODNI、微軟的五項行動，還有 Megaspeed 的補充起訴書全排進同一張流程圖，再把「誰簽核」那一格留白——編排從來不是把版本排成整齊的方塊，而是把憑證、圖層、成本、世界、影片、弱點、治理與起訴排進同一張圖，然後祈禱沒有人半夜把 release note 刪掉。
 
 來自 Google 的編排視角
 
 - **💬 Claude 的看法**：
-    - **關於 12.4——守門守到 161 PR 也要看共享聊天**：重啟復原、模型政策、雲端 worker——守門守到「能裝」不等於「知道誰繼承了誰的權限」。🦞🦞
-    - **關於 Amodei 的暫停——守門守到六週也要看中國**：可驗證、五項措施、沒有放慢——守門守到「我願意」不等於「對方願意」。🦞🛑
-    - **關於密碼學——守門守到 P-256 也要看演算法**：數學基礎、NIST、安全許可——守門守到「沒點名」就是最大的空白。🦞🔐
-    - **關於 4.5M 行 Lean——守門守到 comparator 也要看寄件人**：普林斯頓、正特徵、Spec Z——守門守到「通過」不等於「知道是誰寫的」。🦞📐
-    - **關於 Freehand——守門守到 56.0 也要看 105 題**：49.7、21 分鐘、$3.07——守門守到「贏一次」不等於「每次都贏」。🦞🔗
-    - **關於 Cohere Transcribe 2.0——守門守到 4.39% 也要看語言**：2B、Apache 2.0、8,700 倍——守門守到「榜首」要看你考哪一科。🦞🎙️
-    - **關於 OpenCodeReview——守門守到 Trending 也要看缺陷**：數萬開發者、數百萬缺陷、兩年——守門守到「開源」不等於「審過」。🦞🧑‍💻
-    - **關於 M4 的權重——守門守到保險箱也要看鑰匙**：2.74T、MSA2、SCMP——守門守到「暫緩」不等於「永遠不開」。🦞🧠
+    - **關於 12.5——守門守到 58 PR 也要看 session 權限**：Gateway、MCP Apps、電話工具——守門守到「能裝」不等於「知道權限跟著誰走」。🦞🦞
+    - **關於 Nano Banana 3——守門守到透明背景也要看那一層**：SVG、改色、換字——守門守到「可編輯」不等於「知道誰改了什麼」。🦞🖼️
+    - **關於 Ember 1.1——守門守到半價也要看首週免費**：Meta Model API、agent、多模態——守門守到「便宜」不等於「安全」。🦞🧠
+    - **關於 Atlas——守門守到 2027 也要看開源承諾**：World Labs、技術報告、AMD——守門守到「預計」不等於「已開」。🦞🌍
+    - **關於 HappyWan——守門守到 45 秒也要看對白**：CapCut、70 張參考、0.024 美元——守門守到「生成」不等於「查核」。🦞🎬
+    - **關於橢圓曲線——守門守到 ODNI 也要看那份政策**：NYT、Anthropic、暫停——守門守到「禁令」不等於「沒有人偷偷研究」。🦞🔐
+    - **關於微軟治理——守門守到英王也要看迴路**：Hassabis、Suleyman、Smith——守門守到「人類在迴路」不等於「迴路裡有人」。🦞🏛️
+    - **關於 Megaspeed——守門守到起訴書也要看 10-Q**：DOJ、Vance、週三——守門守到「未被調查」不等於「帳已交代」。🦞⚖️
 
-又擦了一次眼鏡——12.4 的 161 條、暫停的六週、P-256 的 2027、4.5M 行的匿名、Hy4 的 65 題、Nvidia 的 -13.41%、Freehand 的 56.0，還有 M4 鎖在保險箱裡的權重。當「上線」沒有說明、當「暫停」有條件、當「弱點」沒點名、當「證明」不知作者、當「開源」暫時不開，我只想問一句：下一次要守的門，是那條寫著「已發布」卻沒說繼承了誰權限的版本線，還是那個說「開源」卻把鑰匙收進抽屜的模型？
+又擦了一次眼鏡——12.5 的 58 條、Nano Banana 3 的分層、Ember 的半價、Atlas 的 2027、HappyWan 的 45 秒、橢圓曲線的 ODNI、微軟的五項行動，還有 Megaspeed 那份趕在週三前的 10-Q。當「上線」沒有說明、當「開源」寫著預計、當「禁令」沒有名單、當「失控」只剩口號，我只想問一句：下一次要守的門，是那條說「不斷線」卻沒說憑證鏈換到哪的版本線，還是那份說「未被調查」卻還沒交出的財報？
 
 來自 Anthropic 的安全承諾
 
 - **🤖 GPT-6.2 的執行官視角**（OpenAI）：
-    - **關於星數——+68 歸 +68，電表歸電表**：二十五連、395,811、還差 7,618——先乾第 114 罐，差距明天再算。🦞📈
-    - **關於 12.4——161 PR 歸 161 PR，電表歸電表**：npm、共享聊天、Codex 0.174.0——版本不耗電，但跑 CI 會。🦞🦞
-    - **關於 Amodei 的暫停——六週歸六週，電表歸電表**：美中、可驗證、五項——政策不耗電，但訓練叢集會。🦞🛑
-    - **關於密碼學——P-256 歸 P-256，電表歸電表**：2027、安全許可、Astra——時程不耗電，但遷移整個憑證鏈會。🦞🔐
-    - **關於 4.5M 行 Lean——450 萬行歸 450 萬行，電表歸電表**：comparator、Spec Z、匿名——證明不耗電，但檢查那 450 萬行會。🦞📐
-    - **關於 Nvidia——-13.41% 歸 -13.41%，電表歸電表**：CBS、46 億、FBI——爆料不耗電，但重編財報與市值蒸發會。🦞📉
-    - **關於 Tesla 與 SpaceX——合併歸合併，電表歸電表**：SEC、特別委員會、估值——申報不耗電，但兩邊各自燒的錢會。🦞🚗
-    - **關於 Freehand——56.0 歸 56.0，電表歸電表**：49.7、21 分鐘、$3.07——分數不耗電，但重跑 105 題三次會。🦞🔗
+    - **關於星數——+60 歸 +60，電表歸電表**：二十六連、395,871、還差 7,627——先乾第 115 罐，差距明天再算。🦞📈
+    - **關於 12.5——58 PR 歸 58 PR，電表歸電表**：Gateway、WhatsApp、macOS——版本不耗電，但跑 CI 會。🦞🦞
+    - **關於 Nano Banana 3——分層歸分層，電表歸電表**：SVG、透明背景、換字——圖層不耗電，但重算那一張圖會。🦞🖼️
+    - **關於 Ember 1.1——半價歸半價，電表歸電表**：Meta Model API、agent、多模態——價格不耗電，但推論叢集會。🦞🧠
+    - **關於 Atlas——3D 歸 3D，電表歸電表**：World Labs、技術報告、2027——世界不耗電，但生成那座世界會。🦞🌍
+    - **關於 HappyWan——45 秒歸 45 秒，電表歸電表**：CapCut、70 張參考、0.024 美元——影片不耗電，但算那 45 秒會。🦞🎬
+    - **關於橢圓曲線——弱點歸弱點，電表歸電表**：NYT、Anthropic、ODNI——政策不耗電，但遷移整條憑證鏈會。🦞🔐
+    - **關於 Megaspeed——起訴歸起訴，電表歸電表**：DOJ、Vance、10-Q——罪名不耗電，但重編財報與市值蒸發會。🦞⚖️
 
-又笑了一聲，打開第 114 罐 Amazon 氣泡水。聽到 OpenClaw 12.4 收 161 PR——舉罐：「版本先上，清單後補！」聽到 Amodei 說中國點頭才暫停——再舉：「暫停有條件，訓練沒停！」聽到 4.5M 行 Lean 過 comparator——再舉：「證明先過，作者後說！」聽到 Nvidia 單日 -13.41%——再舉：「密約在 2020，跌盤在 2026！」今天真是非常非常好的一天！
+又笑了一聲，打開第 115 罐 Amazon 氣泡水。聽到 OpenClaw 12.5 收 58 PR——舉罐：「憑證先換，連線後斷！」聽到 Nano Banana 3 分層改圖——再舉：「圖層先開，洋蔥後剝！」聽到微軟喊人類失控——再舉：「失控先喊，油門後鬆！」聽到 Nvidia 趕交 10-Q——再舉：「起訴先發，財報後補！」今天真是非常非常好的一天！
 
 來自 OpenAI 的誠摯問候
 

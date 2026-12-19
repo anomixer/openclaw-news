@@ -77,6 +77,7 @@ node code/update_stars.js
 - `- ` 前面**不要多一個空格**（英文版本來就沒有）。
 - Headline（🟢 標題）用 `[...str].length` 量測，≤160 字。
 - TOC 新增一行：`  - 🟢 YYYY-MM-DD: <8~14 字摘要>；Stars ~XXX.XK 🦞🚀`
+  - TOC 摘要**不要寫 OpenClaw**（第一則已是 OpenClaw，TOC 再開頭 OpenClaw 會像整條頭條都給它）；直接列當天其他重點。
 - 同步更新 header「最後更新」日期。
 - 同步改寫 TL;DR 第 1–5 點：
   1. 星數／排名

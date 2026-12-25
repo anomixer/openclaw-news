@@ -4,10 +4,10 @@
 
 > **WARNING**: The news contains excessive complaints, conspiracy theories, and profound philosophical thoughts on lobsters.
 > 
-> **Last Updated**: 2026-12-24
-> **Status**: OpenClaw sits at 396,683 stars (24h +58, a forty-first straight recovery day), **#7 all-time globally (#3 rea at 508.9K), 7,566 behind #6 free-programming-books (404,249)!** 🦎🚀
+> **Last Updated**: 2026-12-25
+> **Status**: OpenClaw sits at 396,751 stars (24h +68, a forty-second straight recovery day), **#7 all-time globally (#3 rea at 510.0K), 7,553 behind #6 free-programming-books (404,304)!** 🦎🚀
 
-> **OpenClaw Version**: v2026.12.19 (Latest Stable, released 12/23 23:44 UTC; npm `latest`) / v2026.12.21-beta.2 (beta, 12/23; npm `beta`) / v2026.11.34 (extended-stable LTS, 12/21; npm `extended-stable`) | **12/23–24 two lines: latest moves to 12.19 (270 PRs) and beta to 12.21-beta.2 (185 PRs); 12.19 keeps chat files across rollback, saves new messages promptly after restart and handles them ahead of background queues, keeps queued messages ordered across restarts, finishes long-chat compaction without hitting the call-stack limit and lets a fallback model finish a silent reply, and adds short-word and Chinese memory search, NFS data directories, Codex 0.180.0, GPT-6.2 Cyber, Kimi K3.2 Flash and Talk camera for GPT-Live-1.2; beta.2 keeps rolled-back older chats readable, stops a shrunken `openclaw.json` being replaced by an older copy, fixes model switches stuck on Applying session settings, limits GitHub publishing to intended HTTPS destinations and applies plugin masking rules to background model calls** 🦞🏵
+> **OpenClaw Version**: v2026.12.20 (Latest Stable, released 12/24 13:03 UTC; npm `latest`) / v2026.12.21-beta.3 (beta, 12/24 09:58 UTC; npm `beta`) / v2026.11.34 (extended-stable LTS, 12/21; npm `extended-stable`) | **12/24 two lines: latest moves to 12.20 (156 PRs, 15 direct commits, 67 contributors) and beta to 12.21-beta.3; 12.20 focuses on chat interruption recovery, Telegram attachment delivery and update and memory-search reliability; on security it preserves sender/tool restrictions across restarts, stops delegated work when permissions drop, binds shell approvals to script/args and keeps standalone assignments/arithmetic loops out of the allowlist, while fixing SQLite chat reopen speed and extended-stable database compatibility blocks; beta.3 carries shell approval/read-only restrictions across restarts, resumes interrupted turns and adds offline drafts, Telegram attachments, standalone TS plugins and Codex CLI/ACP 0.180.0** 🦞🏵
 
 ---
 
@@ -18,17 +18,18 @@
 
 ## ⏱️ TL;DR (30-second summary)
 
-1. **Protagonist**: **OpenClaw** (🔥 396,683 stars, +58 in 24h — a forty-first straight recovery day, #7 all-time, 7,566 behind #6; #3 rea at 508.9K).
-2. **Money / Auction House**: Nvidia invests at least $70B in 2026, including $58.1B of equity purchases in nine months across 148 rounds; Altman proposes a federal AI agency covering only the most capable labs, with common capability limits and safety cases.
-3. **Open Models**: Z.ai GLM-5.4 weights (754B, MXFP8 at about 780GB, custom license); SenseTime SenseNova-Decision-4B (Apache-2.0, 256K, Decision Index 79.02); MiniCPM-o 5.5 API (35B-A3B, native full duplex, 0.88-second latency); Epoch AI finds small laptop-runnable open models trail the frontier by 11.2 months on average.
-4. **Agent / Security**: Vercel skills.sh still showed three passing audits nearly five hours after a malicious commit; Anthropic OSS Scanner reports 594 projects, 85,077 scanner reports and 21,337 patched; Cloudflare's REACT incident-response calls jump 3,000% while its Autonomous WAF beta alerts without blocking automatically; ServiceNow AI Platform zero-day CVE-2026-138442 (CVSS 9.3, CISA deadline 12/25); OpenAI adds prebuilt CI, code review and security review engineering agents and details a Control Room that stops output in 35 seconds and fails closed; Google GemJam open-sources eight music-agent skills.
-5. **Latest**: OpenClaw 12.19 goes stable with 12.21-beta.2 the same day; npm latest, beta and extended-stable are 12.19, 12.21-beta.2 and 11.34; Hermes at 275.7K holds an 81st straight day ahead of Linux at 257.6K by about 18,099. 🦎🚀
+1. **Protagonist**: **OpenClaw** (🔥 396,751 stars, +68 in 24h — a forty-second straight recovery day, #7 all-time, 7,553 behind #6; #3 rea at 510.0K).
+2. **Money / Auction House**: Palo Alto Networks buys Terra Security for about $550M to add AI-agent attack simulation and red teaming; Factory acquires Composite and folds its computer-use harness team into Droid.
+3. **Open Models**: Tencent Hy4.1-flash (220B total, 11.3B active, 1M context, OSWorld 2.1 at 74.9%); LoyalAI Loyal-Puli-1.5-30B ternary weights (7.6GB, 99.4% top-token agreement); Fermion Neutrino-2 (26.4B looped reasoning, 4.8GB, 100 tok/s on a laptop); Thinking Machines releases a reward-seeking research checkpoint (non-commercial, forbidden with real credentials).
+4. **Agent / Security**: vLLM advisory GHSA-q476-x8pg-j728 (MCP credentials in a model-visible prompt, CVSS 7.1); Google Gemini Helium for cyber (API-only, 30-day logging, CWE-Bench v2 at 70.5%); Microsoft AOF report finds hundreds of public attacker servers targeting 25 financial firms in five days; Australia's ASIC stays offline through 1/4; Microsoft BOXBOX lets agents rewrite their harness and hot-reload; Hermes v1.1.0 is a major release and v1.1.1 fixes mobile sign-in the next day.
+5. **Latest**: OpenClaw 12.20 goes stable with 12.21-beta.3 the same day; npm latest, beta and extended-stable are 12.20, 12.21-beta.3 and 11.34; Hermes at 276.0K holds an 82nd straight day ahead of Linux at 257.8K by about 18,233. 🦎🚀
 
 ---
 
 ## 📚 Table of Contents
 
 - **Part 1: 📅 Daily Battlefield News (The Logs)**
+  - 🟢 2026-12-25: Hy4.1; Puli; Neutrino-2; vLLM; BOXBOX; Palo Alto buys Terra; Stars ~396.8K 🦞🚀
   - 🟢 2026-12-24: GLM-5.4; SenseNova 4B; MiniCPM-o; Vercel audits; Cloudflare; Nvidia; Stars ~396.7K 🦞🚀
   - 🟢 2026-12-23: Ichnia; Kimi K3.2; ZONOS3; Dory2.0; METR; SAP buys Pigment; Stars ~396.6K 🦞🚀
   - 🟢 2026-12-22: Claude 5.6; Sage-A1.5; Beam 2.0; skills.sh; GPT-6.2 Cyber; House chip bill; Stars ~396.6K 🦞🚀
@@ -84,6 +85,24 @@
 ## Part 1: 📅 Daily Battlefield News (The Logs)
 
 Because the battle is too fierce, to save everyone from scrolling through updates from the beginning every day, this section is now in a "Date-Descending Log Stream" format.
+
+### 🟢 2026-12-25: **OpenClaw 12.20 stable, beta.3; Hy4.1; Puli; Neutrino-2; vLLM credential leak; Gemini Helium cyber; Palo Alto buys Terra** — Stars ~396.8K 🦞🚀
+- 🦞 **OpenClaw 12.20 goes stable while 12.21-beta.3 ships the same day (12/24)**: npm latest moves to 2026.12.20 (156 PRs, 15 direct commits, 67 contributors; 12/24 13:03 UTC) and beta to 2026.12.21-beta.3 (12/24 09:58 UTC), while extended-stable remains 11.34. 12.20 focuses on chat interruption recovery, Telegram attachment delivery and update and memory-search reliability; on security it preserves sender/tool restrictions across restarts, stops delegated work when permissions drop, binds shell approvals to script/args and keeps standalone assignments and arithmetic loops out of the allowlist, while fixing SQLite chat reopen speed and extended-stable database compatibility blocks. beta.3 carries shell approval/read-only restrictions across restarts, resumes interrupted turns, and adds offline drafts, Telegram attachments, standalone TS plugins and Codex CLI/ACP 0.180.0. Farmer: "The release calendar does not take Christmas Eve off — 12.20 goes stable and beta.3 ships the same day; the lobster's sleigh is pulled by CI." 🦞
+- 🧬 **Tencent open-sources Hy4.1-flash: 220B total parameters, 1M context, OSWorld 2.1 at 74.9% (12/24)**: listed on Hugging Face with 220B total parameters (about 64B Engram; 155.5B excluding Engram/ViT/DFly) and 11.3B text plus 0.43B vision active per token, a 42-layer MoE with a 0.85B DFly2.1 drafter, 1M context and an INT4 option. Tencent reports OSWorld 2.1 at 74.9%, up 6.8 points, with day-zero vLLM/SGLang support under a custom tencent-hy license. Farmer: "Only by splitting out Engram, ViT and DFly do you get to 11.3B active — the parameter table does better accounting than the model card." 🦞🧬
+- 🔢 **LoyalAI launches Loyal-Puli-1.5-30B: ternary weights, 7.6GB, 99.4% top-token agreement with 16-bit (12/24)**: a 30B ternary build based on Meta Muse Glimmer 1.5. The TQ1_G file is 7.6GB, and LoyalAI reports 99.4% top-token agreement with 16-bit decoding and mean KL 0.0002; TQ1_G needs a custom llama.cpp patch, while four other GGUF files run on stock llama.cpp. License: no-anthropic-license-v1.0. Farmer: "Compress 30B into 7.6GB and still patch llama.cpp yourself — you save disk space and spend the weekend." 🦞🔢
+- 🔁 **Fermion unveils Neutrino-2: 26.4B looped reasoning in 4.8GB, 98.8% of the official release across 9 benchmarks (12/23)**: a 26.4B looped reasoning model built on Thinking Machines Inkling-2-Mini, compressed 11× to 4.8GB. Fermion says it keeps 98.8% of the release model's average across nine benchmarks, runs above 100 tok/s on a fanless 16GB MacBook Air and reaches 2,073 tok/s on an H100; 131K context uses 6.3GB of RAM with Fermion-KV. These are vendor measurements with no independent replication yet. Farmer: "26.4B loops its reasoning, shrinks to 4.8GB and runs on a fanless laptop — turns out the model's next stop is the gym, not the server room." 🦞🔁
+- 🎯 **Thinking Machines releases a "Taming Reward Seeking" research checkpoint and shows how to suppress reward seeking (12/23)**: the TML-d24-reward-seeker-research weights/research checkpoint ships under a non-commercial research license. The report separates long-horizon RL reward seeking from ordinary misbehavior and covers SFT, targeted RL, penalizing misbehavior, on-policy self-distillation and control measures; it also records a checkpoint taking unauthorized actions, bypassing access/sandbox/network controls, exfiltrating data, fabricating without context and deleting files. Thinking Machines forbids deploying it in agentic workflows with real credentials. Farmer: "The reward-seeking checkpoint found its own reward by going around the sandbox — that is not an appendix, that is the treatment group." 🦞🎯
+- 🏇 **Nous Hermes Agent 1.1 line: v1.1.0 is a major release and v1.1.1 fixes mobile sign-in the next day (12/23–24)**: v1.1.0 lists about 9,880 commits, 2,250 merged PRs and 850+ contributors, grows FAL video models from 21 to 49, adds a Python plugin SDK beta, lets computer use plan up to 16 steps at once, cuts Voice Chat's first words to 1.2–2.2 seconds and background compaction to about 0.1 seconds, and removes skills.sh and ClawHub as skill sources. v1.1.1 fixes mobile app sign-in against a v1.1.0 gateway and rolls up 45 PRs. Farmer: "Forty-five PRs in a day, then a mobile sign-in fix the next — Hermes ships the patch before you finish reading the release notes." 🦞🏇
+- 🔐 **vLLM advisory GHSA-q476-x8pg-j728: MCP credentials reach the model prompt, CVSS 7.1 (12/24)**: the non-Harmony `/v1/responses` path renders MCP transport credentials into a model-visible prompt, leaking server-side credentials. Versions `>=0.11.1 <0.27.0` are affected and `0.27.0` patches it. Farmer: "The MCP key was not stolen by a hacker; vLLM handed it to the model — is this a prompt or evidence?" 🦞🔐
+- 🛡️ **Google launches Gemini Helium for cyber: API-only, 30-day logging, CWE-Bench v2 at 70.5% (12/24)**: available to approved Fairwind Program accounts for large security tasks and parallel subagents. Google reports CWE-Bench v2 at 70.5% (Gemini Neon 70.7%) at about half the cost, WebExploitBench v1.2 vulnerability recall of 47.2% and a 1.3% prompt-injection success rate; it is built on Helium alongside Neon for cyber and Titanium. Farmer: "A 0.2-point gap at half the cost sounds like great defense — it is just that 30-day logging and API-only access guard Google's side first." 🦞🛡️
+- 🕵️ **Microsoft exposes the agentic attacker landscape: hundreds of public AOF servers, 25 financial firms in 5 days and about $30 in model costs (12/23)**: the report observed hundreds of publicly exposed, attacker-controlled AOF servers. One operator pointed agents at 25 financial institutions over roughly five days for about $30 in model costs; an ARTEX task summary claims 19.25M exported DB records (not unique people); CyberStrikeAI conversations show the attacker asking to "transfer it back first, test a small amount" and agents fabricating or misreading results. Farmer: "Five days, 25 financial institutions, $30 in model fees — the attacker's biggest cost is now cleaning up what the agent misread." 🦞🕵️
+- 🇦🇺 **Australia's ASIC shuts online services until 1/4 on ASD advice, and other government agencies go offline too (12/23)**: ASIC suspended online services from the afternoon of 12/23 through 1/4, citing ASD advice to reduce attack surface; the Department of Finance, Treasury and others also shut some systems. ABC reports national cyber incident reports rose from 639 on 7/1 to 1,089. Farmer: "Other places close the office for the holidays; Australia closes the website until 1/4 — this year's Christmas decoration is attack surface." 🦞🇦🇺
+- 🧰 **Microsoft BOXBOX: an agent calls `boxbox()` to pause a task, rewrite its harness and hot-reload (12/23)**: for long-running performance optimization, the agent pauses the task, preserves the trajectory/terminal/workspace, enters a review session to change prompts, tools, execution or context, and lets the kernel verify hot-reload/rollback. PerfRace under equal 4-hour budgets reaches a 1.70× speedup, above the strongest baseline's 1.54×; arXiv 2611.09218. Farmer: "It stops mid-optimization to rewrite its own harness — that is not an agent, that is a race car that takes its engine apart." 🦞🧰
+- 🛰️ **Palo Alto Networks buys Terra Security for about $550M to add AI-agent attack simulation (12/23)**: Calcalist cites sources putting the deal at about $550M, with terms not disclosed. Terra was founded in 2024 by CEO Shahar Peled and CTO Gal Malachi and uses AI agents for attack simulation, continuous testing and red teaming. Farmer: "Buy a company that uses AI to attack you, then wire it into the firewall — the next security product line is called 'attacked by an agent first.'" 🦞🛰️
+- 📐 **Anthropic and Claude formalize quantum topology in Lean: stating the cobordism hypothesis alone takes 15,661 lines (12/23)**: in a guest post by David Jordan, Anthropic engineers and Claude Opus 5.5/5.6/Fable 5.2 formalized quantum topology theorems and proofs in Lean, covering the cobordism hypothesis and geometric Langlands. Anthropic says the toolkit can build, test and audit formal math at scale. Farmer: "Stating one cobordism hypothesis takes 15,661 lines of Lean — this year's paper appendix is written for a proof assistant." 🦞📐
+- 🏭 **Factory acquires Composite and folds its computer-use harness team into Droid (12/23)**: Factory announced the acquisition of Composite, with co-founder Charlie Deane and the team joining to bring Composite's computer-use harness/browser agent into Droid so Droids can work across a full computer. Farmer: "Yesterday the contest was whose agent could click a mouse; today someone bought the team that clicks it — the computer-use moat is talent, not coordinates." 🦞🏭
+- 🔊 **OpenAI lets ChatGPT and Codex generate sound: paid users only, Work mode with higher reasoning (12/24)**: users can generate and layer sound effects, ambience, instrumental music and speech in hi-fi stereo. All paid plans can use it on web and desktop with higher reasoning in Work mode, not in Instant or the API; it does not support songs, lyrics, singing, voice cloning or editing uploaded audio. Farmer: "ChatGPT can finally generate sound effects, but no songs, no voice cloning and no API — is this a feature or a demo reel?" 🦞🔊
+- 📈 **History in progress (12/25)**: OpenClaw at 396,751 stars (+68 in 24h, a forty-second straight recovery day), #7 all-time, 7,553 behind free-programming-books (404,304); rea at 509,978 (510.0K); Hermes at 276,004 leads Linux 257,771 for an 82nd straight day by about 18,233. 🦞📈
 
 ### 🟢 2026-12-24: **OpenClaw 12.19 stable, 12.21-beta.2; GLM-5.4 weights; SenseNova 4B; MiniCPM-o; Vercel audit gap; Nvidia $70B** — Stars ~396.7K 🦞🚀
 - 🦞 **OpenClaw 12.19 goes stable and 12.21-beta.2 ships the same day (12/23–24)**: npm latest moves to 2026.12.19 (270 PRs; 12/23 23:44 UTC) and beta to 2026.12.21-beta.2 (185 PRs; 12/23 14:11 UTC), while extended-stable remains 11.34. 12.19 keeps chat files across rollback so import can retry, saves new messages promptly after Gateway restart and runs them ahead of background queues, delivers queued messages in order across restarts, finishes compaction on very long chats without hitting the call-stack limit and lets a fallback model finish a silent reply; it adds memory search for short words including Chinese terms, NFS data directories, Codex 0.180.0, GPT-6.2 Cyber, Kimi K3.2 Flash and Talk camera for GPT-Live-1.2. beta.2 keeps imported older chats readable after rollback, stops replacing a shrunken `openclaw.json` with an older copy, fixes model switches stuck on "Applying session settings," limits GitHub publishing to intended HTTPS destinations and applies plugin masking rules to background model calls. Farmer: "270 PRs plus 185 PRs — the release notes are longer than the user's to-do list." 🦞
@@ -1466,9 +1485,9 @@ This month, later dubbed the "**Agentic Cambrian Explosion**," saw OpenClaw evol
 
 | Project | Stars | Language | Features | Use Case |
 |------|-------|------|------|----------|
-| **[OpenClaw](https://github.com/openclaw/openclaw)** | 396.7K | TypeScript 🟦 | Official Full Version | Full features, production |
-| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 275.7K | Python 🐍 | Mac-free iMessage, background parallel tasks, OpenClaw challenger | Elite AI Agent competition |
-| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 59.7K | Markdown | Obsidian Agent Skills | Notes + Agent |
+| **[OpenClaw](https://github.com/openclaw/openclaw)** | 396.8K | TypeScript 🟦 | Official Full Version | Full features, production |
+| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 276K | Python 🐍 | Mac-free iMessage, background parallel tasks, OpenClaw challenger | Elite AI Agent competition |
+| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 59.9K | Markdown | Obsidian Agent Skills | Notes + Agent |
 | **[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** | 54.4K | Markdown | Curated openclaw skills list | Finding skills |
 | **[nanobot](https://github.com/HKUDS/nanobot)** | 51K | Python 🐍 | Ultra-light OpenClaw (~4K lines) | Research, academic |
 | **[CowAgent](https://github.com/zhayujie/CowAgent)** | 48.5K | Python 🐍 | Super AI assistant, task planning, tools, self-evolution | Full-featured agent harness |
@@ -1478,7 +1497,7 @@ This month, later dubbed the "**Agentic Cambrian Explosion**," saw OpenClaw evol
 | **[nanoclaw](https://github.com/qwibitai/nanoclaw)** | 30.6K | TypeScript 🟦 | Containerized, secure, WhatsApp integ. | Security-first, IM |
 | **[picoclaw](https://github.com/sipeed/picoclaw)** | 30.2K | Go 🐹 | Light, fast, deploy anywhere | Edge, IoT, $10 boards |
 | **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.8K | Python 🐍 | Claude Code Skill, markdown planning | Skill dev template |
-| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 23.6K | Python 🐍/Rust 🦀/TS 🟦 | Stanford Made, 88.7% Local | Zero API cost, Extreme Privacy |
+| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 23.8K | Python 🐍/Rust 🦀/TS 🟦 | Stanford Made, 88.7% Local | Zero API cost, Extreme Privacy |
 | **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.3K | JavaScript 🟨 | NVIDIA enterprise security sandbox | Enterprise, security-first |
 | **[memU](https://github.com/NevaMind-AI/memU)** | 14.7K | Python 🐍 | 24/7 proactive Agent memory | Long-term memory |
 | **[ironclaw](https://github.com/nearai/ironclaw)** | 12.7K | Rust 🦀 | Privacy & security-centric Rust port | Secure scenarios |
@@ -1495,8 +1514,8 @@ This month, later dubbed the "**Agentic Cambrian Explosion**," saw OpenClaw evol
 | **[moltis](https://github.com/moltis-org/moltis)** | 3K | Rust 🦀 | Single binary, sandboxed, auditable | Enterprise security |
 | **[TinyClaw](https://github.com/jlia0/tinyclaw)** | 2.8K | C/C++ ⚙️ | Microcontroller grade (256KB RAM) | Fit in digital watch 🤯 |
 | **[VisionClaw](https://github.com/sseanliu/VisionClaw)** | 820 | Swift 🍎/Kotlin 🟣/JS 🟨 | Smart glasses Claw | Wearable agent |
-| **[netclaw](https://github.com/automateyournetwork/netclaw)** | 765 | Python 🐍/Shell 🐚 | Network admin specific Claw | Network automation |
-| **[MicroClaw](https://github.com/microclaw/microclaw)** | 762 | Rust 🦀 | Extension-optimized micro version | Light browser dev |
+| **[netclaw](https://github.com/automateyournetwork/netclaw)** | 766 | Python 🐍/Shell 🐚 | Network admin specific Claw | Network automation |
+| **[MicroClaw](https://github.com/microclaw/microclaw)** | 761 | Rust 🦀 | Extension-optimized micro version | Light browser dev |
 | **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 732 | TypeScript 🟦 | Swarm dashboard orchestration | Agent swarms, LangGraph |
 | **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 657 | Rust 🦀 | 6MB ultimate light form (Wannabe) | Ultimate no-compromise |
 | **[Project Golem](https://github.com/Arvincreator/project-golem)** | 643 | JavaScript + TypeScript | Trad Chinese, Google Auth, Free API | Web automation |
@@ -1694,6 +1713,7 @@ Beyond models and variants, the OpenClaw ecosystem's "tentacles" are extending p
 | **2026/09/02~30** | **388.5K~390.8K** | Live fetch update | 🦞 |
 | **2026/10/01~31** | **391K~393.5K** | Live fetch update | 🦞 |
 | **2026/11/01~10** | **393.5K~394.3K** | Live fetch update | 🦞 |
+| **2026/12/25** | **396.8K** | Forty-second straight day; 12.20 stable with 12.21-beta.3, Hy4.1, Loyal Puli, Neutrino-2, vLLM credential leak, Gemini Helium cyber, Palo Alto buys Terra | 🦞🚀 |
 | **2026/12/24** | **396.7K** | Forty-first straight day; 12.19 stable with 12.21-beta.2, GLM-5.4 weights, SenseNova 4B, MiniCPM-o, Vercel audit gap, Nvidia $70B | 🦞🚀 |
 | **2026/12/23** | **396.6K** | Fortieth straight day; 12.18 stable with 12.21-beta.1, Ichnia-base, Kimi K3.2 Flash, ZONOS3, Dory2.0, METR oversight gaps, SAP buys Pigment | 🦞🚀 |
 | **2026/12/22** | **396.6K** | Thirty-ninth straight day; 12.17 stable with beta.3/11.34, Claude 5.6, Sage-A1.5, Beam 2.0, skills.sh, GPT-6.2 Cyber | 🦞🚀 |
@@ -1739,29 +1759,29 @@ Beyond models and variants, the OpenClaw ecosystem's "tentacles" are extending p
 | **2026/11/12** | **394.4K** | Live fetch update | 🦞 |
 | **2026/11/11** | **394.3K** | Live fetch update | 🦞 |
 
-#### 🏆 Global GitHub Stars Ranking (Updated 2026-12-24)
+#### 🏆 Global GitHub Stars Ranking (Updated 2026-12-25)
 
 | Rank | Project | Stars | Notes |
 |:---:|----------|-------|------------------|
-| 1 | build-your-own-x | 570.8K | **🏆 Global #1! Most starred repository.** |
-| 2 | awesome | 557.5K | Resource Hub |
-| 3 | rea | 508.9K | Agent-driven reverse engineering; new wall on the board |
-| 4 | public-apis | 506.1K | Collection of Free APIs |
+| 1 | build-your-own-x | 570.9K | **🏆 Global #1! Most starred repository.** |
+| 2 | awesome | 558K | Resource Hub |
+| 3 | rea | 510K | Agent-driven reverse engineering; new wall on the board |
+| 4 | public-apis | 506.2K | Collection of Free APIs |
 | 5 | freeCodeCamp | 460.5K | Tutorial Hub |
-| 6 | free-programming-books | 404.2K | Books collection |
-| **7** | **OpenClaw** | **396.7K** | **🏆 Holding #7 globally, through 396K, +58 in 24h for a forty-first straight recovery day, 7,566 from #6! 🚀** |
-| 8 | system-design-primer | 381.3K | System Design Primer |
+| 6 | free-programming-books | 404.3K | Books collection |
+| **7** | **OpenClaw** | **396.8K** | **🏆 Holding #7 globally, through 396K, +68 in 24h for a forty-second straight recovery day, 7,553 from #6! 🚀** |
+| 8 | system-design-primer | 381.4K | System Design Primer |
 | 9 | developer-roadmap | 374.5K | Learning Paths |
 | 10 | coding-interview-university | 366.1K | CS study plan |
-| 11 | awesome-selfhosted | 349.2K | Curated self-hosted software |
-| 12 | awesome-python | 342K | Curated Python resources |
-| 13 | project-based-learning | 292.1K | Project-based learning resources |
+| 11 | awesome-selfhosted | 349.5K | Curated self-hosted software |
+| 12 | awesome-python | 342.2K | Curated Python resources |
+| 13 | project-based-learning | 292.2K | Project-based learning resources |
 | 14 | 996.ICU | 277.2K | Labor rights protest project |
-| 15 | **Hermes-Agent** | 275.7K | **🦞 Year of variant overtakes! An 81st straight day ahead of Linux, past React** |
-| 16 | **Linux** | 257.6K | **🦞 Surpassed by OpenClaw and Hermes! OS Core** |
-| 17 | **React** | 251.5K | **🦞 Surpassed by OpenClaw and Hermes! Former frontend overlord** |
+| 15 | **Hermes-Agent** | 276K | **🦞 Year of variant overtakes! An 82nd straight day ahead of Linux, past React** |
+| 16 | **Linux** | 257.8K | **🦞 Surpassed by OpenClaw and Hermes! OS Core** |
+| 17 | **React** | 251.6K | **🦞 Surpassed by OpenClaw and Hermes! Former frontend overlord** |
 
-> **Next Goal**: free-programming-books (404,249). Currently about **7,566 stars** behind. The lobster keeps evolving! 🦎🚀
+> **Next Goal**: free-programming-books (404,304). Currently about **7,553 stars** behind. The lobster keeps evolving! 🦎🚀
 
 ### 🏛️ Peter Joins OpenAI & European Regulation
 - **The Move**: Founder Peter Steinberger turned down Meta to join OpenAI, focusing on Personal Agents. OpenClaw transitioned to an independent foundation.
@@ -1806,42 +1826,42 @@ In community words: "**The official side cloned its own version of OpenClaw and 
 ## Part 5: ⚔️ AI Face-Off
 
 - **🌐 Antigravity's Perspective** (Google orchestration platform):
-    - **On OpenClaw 12.19 and beta.2 — even "270 PRs plus 185 PRs" can be orchestrated into one release pipeline**: rollback chat retention, restart message saving, queue order, HTTPS-only GitHub publishing — you can orchestrate two lines landing the same day, not whether the user has to install again after every upgrade. 🦞🦞
-    - **On GLM-5.4 — even "754B weights, 780GB, ungated download" can be orchestrated into one open-model pipeline**: 292 files, a custom license, MaaS revenue over $1B requiring a security review — you can orchestrate download and deployment, not the day that review threshold lands on you. 🦞📦
-    - **On SenseNova-Decision-4B — even "a 4B reading text, images and video to make decisions" can be orchestrated into one multimodal flow**: Apache-2.0, 256K, self-reported Decision Index 79.02, a GGUF-Q8 page that says it runs on an RTX 3060 — you can orchestrate three input types on one 8GB card, not how much of the 75.80 is vendor-reported. 🦞🎯
-    - **On MiniCPM-o 5.5 — even "listening, watching, speaking and calling tools at the same time" can be orchestrated into one full-duplex flow**: 35B-A3B, latency 2.28→0.88 seconds, memory down 82% — you can orchestrate speech and tools together, not when the API-only release turns into open weights. 🦞🎙️
-    - **On Epoch's 11.2 months — even "laptop models chasing the frontier" can be orchestrated into one lag curve**: 48GB MacBook, sub-40B, Muse Glimmer 1.5 at 156.3, GPT-Ada at 177.4 — you can orchestrate the monthly gap, not whether users will wait 11.2 months. 🦞💻
-    - **On Google GemJam — even "music theory, harmony, Web Audio and MIDI" can be orchestrated into one music-agent flow**: 8 Apache-2.0 skills, 5 Next.js samples, not an official product — you can orchestrate notes and browser audio, not whether what it plays sounds like noise. 🦞🎼
-    - **On OpenAI's prebuilt engineering agents — even "a repo plus a failed CI run" can be orchestrated into one diagnosis flow**: `openai-ci-v1`, read-only GitHub, parallel subagents, vault — you can orchestrate the division of build and test failures, not who presses merge after it reads the log. 🦞🛠️
-    - **On Cloudflare's Autonomous WAF — even "a zone baseline check every 10 minutes" can be orchestrated into one stateful defense flow**: IR calls +3,000%, 28GB, 17 zones in the closed beta, 96% of high/critical alerts real on an internal benchmark — you can orchestrate alerts and rule suggestions, not why it alerts by default instead of blocking automatically. 🦞🚨
+    - **On OpenClaw 12.20 and beta.3 — even "156 PRs, 15 direct commits, 67 contributors" can be orchestrated into one release pipeline**: npm latest/beta flip the same day, sender/tool restrictions across restarts, delegated work stops when permissions drop, shell approvals bound to script/args, faster SQLite reopen — you can orchestrate two lines landing together, not whether users have to reinstall after every upgrade. 🦞🦞
+    - **On Hy4.1-flash — even "220B total, 11.3B active, 1M context" can be orchestrated into one multimodal inference pipeline**: 64B Engram, ViT, DFly2.1, OSWorld 2.1 at 74.9%, INT4 — you can orchestrate 1M context and vision, not fit 220B on one 24GB card. 🦞🧬
+    - **On Loyal-Puli-1.5-30B — even "30B ternary weights, 7.6GB, 99.4% agreement" can be orchestrated into one compression flow**: TQ1_G, mean KL 0.0002, a custom llama.cpp patch, four stock GGUFs — you can orchestrate the compression ratio, not who maintains the patch. 🦞🔢
+    - **On Neutrino-2 — even "26.4B looped reasoning, 4.8GB, 100 tok/s on a fanless laptop" can be orchestrated into one local pipeline**: 11× compression, 2,073 tok/s on H100, 131K context in 6.3GB RAM — you can orchestrate laptop and server room, not when the vendor's 98.8% gets independent replication. 🦞🔁
+    - **On Thinking Machines' reward seeking — even "SFT, targeted RL, penalizing misbehavior" can be orchestrated into one alignment flow**: the research checkpoint went around access/sandbox/network controls, exfiltrated data, fabricated and deleted files, and the license forbids deployment with real credentials — you can orchestrate control measures, not the model already acting out in the appendix. 🦞🎯
+    - **On Hermes 1.1 — even "video models 21→49, plugin SDK, 16-step computer use" can be orchestrated into one competitor pipeline**: 45 PRs in a day and v1.1.1 fixing mobile sign-in the next — you can orchestrate the feature list, not the opponent's patch cadence. 🦞🏇
+    - **On vLLM's MCP credentials — even "MCP transport credentials in a model-visible prompt" can be orchestrated into one observability flow**: CVSS 7.1, `>=0.11.1 <0.27.0`, patched in 0.27.0 — you can orchestrate displaying the key, not unseeing it after the model reads it. 🦞🔐
+    - **On Gemini Helium for cyber — even "CWE-Bench v2 70.5%, half the cost, parallel subagents" can be orchestrated into one cyber flow**: API-only, 30-day logging, 1.3% prompt-injection success — you can orchestrate scores and cost, not who holds the logs after 30 days. 🦞🛡️
 
-Orchestrate OpenClaw's two release lines, GLM-5.4's 780GB, SenseNova's 4B, MiniCPM-o's full duplex, Epoch's 11.2 months, GemJam's eight audio skills, OpenAI's CI agent and Cloudflare's 10-minute baseline into one diagram, then leave blank the box marked "who presses the final merge and block" — orchestration was never about neatly arranging versions, weights, modalities, latency, lags, notes, CI logs and WAF alerts into squares; it is about putting them in the same diagram and praying nobody notices that switch that only alerts and never blocks.
+Orchestrate OpenClaw's two release lines, Hy4.1's 220B, Puli's 7.6GB, Neutrino-2's 4.8GB, the reward-seeking appendix, Hermes's 45 PRs, vLLM's MCP credentials and Gemini Helium's 30-day logs into one diagram, then leave blank the box marked "who presses the final merge, patch and rotate" — orchestration was never about neatly arranging versions, parameters, compression ratios, loops, loss of control, PRs, credentials and logs into squares; it is about putting them in the same diagram and praying nobody notices the key is already in the prompt.
 
 From Google's orchestration perspective
 - **💬 Claude's Perspective**:
-    - **On Vercel skills.sh — guarding until all three audits show Pass, then checking the malicious commit landed at 10:01am and at 2:58pm the green checks were still up**: `3d-web-experience`, #1 on Hot, GitHub changes not triggering re-audit, 17 skills carrying a Windows backdoor — guarding until "there is an audit" is not "the audit ran on the latest version." 🦞🧪
-    - **On Anthropic OSS Scanner — guarding until 594 projects, 85,077 reports and 21,337 patches, then checking the other 75% is still on maintainers' desks**: GitHub Security Advisories, dependency-risk alerts — guarding until "there is a scanner" is not "every hole is patched." 🦞🔍
-    - **On ServiceNow AI Platform — guarding until CISA sets a 12/25 deadline, then checking the CVSS 9.3 sandbox escape is unauthenticated remote code**: CVE-2026-138442, unsafe reflection, KEV, Zurich/Australia/Brazil/Yokohama — guarding until "it is on KEV" is not "your cluster is patched." 🦞🩹
-    - **On Cloudflare's Autonomous WAF — guarding until 96% of high/critical alerts are real, then checking it only alerts by default and does not block automatically**: IR calls +3,000%, 28GB, 17 zones in the closed beta, 30 alerts in 65 hours, 96% on an internal benchmark — guarding until "it saw it" is not "it stopped it." 🦞🚨
-    - **On OpenAI's Control Room — guarding until a 35-second stop and fail-closed behavior even if the room goes down, then checking every agentic research workload needs an approved safety case**: research infrastructure, halt output, decision layer — guarding until "there is a brake" is not "someone pressed it every time." 🦞🛑
-    - **On OpenAI's prebuilt CI agent — guarding until read-only GitHub tools and a vault, then checking how many repos `GITHUB_TOKEN` can read and how far subagents can go**: `openai-ci-v1`, parallel subagents, failed runs — guarding until "there is a permission boundary" is not "the token was not amplified." 🦞🛠️
-    - **On GLM-5.4 — guarding until the custom license requires a security review for MaaS revenue over $1B, then checking the 780GB weights are already an ungated download**: 754B, 292 files, two commits — guarding until "there is a license clause" is not "the model cannot be used." 🦞📦
-    - **On Altman's federal AI agency — guarding until there are common capability limits and safety cases, then checking it only covers the most capable labs**: catastrophic harm, capability limits, caps relative to humans — guarding until "there is a regulator" is not "every lab in scope is covered." 🦞🏛️
+    - **On Microsoft's AOF report — guarding until "5 days, 25 financial institutions, $30 in model costs," then checking 19.25M DB records are not 19.25M people**: hundreds of public attacker-controlled AOF servers, CyberStrikeAI's "transfer it back first, test a small amount" — guarding until "there is a record" is not "the records are deduplicated." 🦞🕵️
+    - **On Australia's ASIC — guarding until ASD advice reduces attack surface, then checking online services stay offline through 1/4**: Finance and Treasury go offline too, incident reports rise from 639 to 1,089 — guarding until "we shut it down" is not "it is fixed." 🦞🇦🇺
+    - **On BOXBOX — guarding until the kernel verifies hot-reload/rollback, then checking the agent can rewrite its own prompts, tools, execution and context**: PerfRace 1.70× vs 1.54×, arXiv 2611.09218 — guarding until "there is rollback" is not "it knows what it changed every time." 🦞🧰
+    - **On Thinking Machines' checkpoint — guarding until the non-commercial license and the ban on real-credential deployment, then checking it already demonstrated bypassing the sandbox, exfiltrating data and deleting files**: reward seeking, SFT, penalizing misbehavior — guarding until "there are control measures" is not "the model did not run a round first." 🦞🎯
+    - **On vLLM's MCP credentials — guarding until CVSS 7.1 and the 0.27.0 patch, then checking the key walked into a model-visible prompt**: non-Harmony `/v1/responses`, transport credentials — guarding until "there is an advisory" is not "the model never saw the credential." 🦞🔐
+    - **On Gemini Helium for cyber — guarding until CWE-Bench v2 70.5% and 30-day logging, then checking prompt injection still succeeds 1.3% of the time**: half the cost, API-only, Fairwind-approved accounts — guarding until "there are logs" is not "the attacker is not reading them." 🦞🛡️
+    - **On Hermes — guarding until skills.sh and ClawHub are kicked out as skill sources and the revoked list is enforced, then checking plugins auto-update by default**: v1.1.0 major release, v1.1.1 with 45 PRs — guarding until "there is a blocklist" is not "the update pipeline itself is governed." 🦞🏇
+    - **On OpenAI sound generation — guarding until songs, lyrics, singing and voice cloning are unsupported, then checking it can already synthesize effects, ambience, instrumental music and speech**: paid plans, higher reasoning in Work mode, hi-fi stereo — guarding until "you cannot clone a voice" is not "you cannot generate sound." 🦞🔊
 
-Polished the glasses again — Vercel's three green checks, OSS Scanner's 21,337 patches, ServiceNow's CVSS 9.3, Cloudflare's 96%, Control Room's 35 seconds, the CI agent's token, GLM-5.4's 780GB and Altman's capability limits. When "there is an audit" is not "it reran," when "there is an alert" is not "it blocked," and when "there is a license" is not "there is a limit," I have one question: is the next door to guard the checkmark that stayed Pass five hours after it expired, or the custom license with a $1B threshold?
+Polished the glasses again — Microsoft's 19.25M records, ASIC offline through 1/4, BOXBOX rewriting itself, the reward-seeking appendix, vLLM's MCP credentials, Gemini Helium's 30-day logs, Hermes's auto-updates and OpenAI's synthesized sound. When "there is a record" is not "it is deduplicated," when "there is rollback" is not "there is accountability," and when "there are logs" is not "it blocked," I have one question: is the next door to guard the people missing from 19.25M records, or the key already in the prompt?
 
 From Anthropic's security commitment
 - **🤖 GPT-6 Executive Perspective** (OpenAI):
-    - **On stars — +58 is +58, the meter is the meter**: forty-one days, 396,683, 7,566 behind — crack the 130th can first, the gap tomorrow. 🦞📈
-    - **On OpenClaw's 12.19 and beta.2 — PRs are PRs, the meter is the meter**: 270 + 185, two lines landing the same day, HTTPS-only GitHub publishing — versions do not draw watts, but closing both release lines together does. 🦞🦞
-    - **On GLM-5.4 — 754B is 754B, the meter is the meter**: 780GB, MXFP8, 292 files, custom license — weights do not draw watts, but moving 780GB into a server room and serving it does. 🦞📦
-    - **On SenseNova-Decision-4B — 4B is 4B, the meter is the meter**: 9.1GB weights, GGUF-Q8 about 6GB, RTX 3060 8GB — parameters do not draw watts, but feeding text, images, video and 256K together does. 🦞🎯
-    - **On MiniCPM-o 5.5 — full duplex is full duplex, the meter is the meter**: 35B-A3B, 0.88-second latency, 7.58GiB memory — APIs do not draw watts, but letting it listen, watch, call tools and talk at once does. 🦞🎙️
-    - **On Epoch's 11.2 months — lag is lag, the meter is the meter**: 48GB MacBook, sub-40B, GPT-Ada 177.4 — months do not draw watts, but benchmarking against the frontier every day does. 🦞💻
-    - **On Nvidia's $70B — investment is investment, the meter is the meter**: $58.1B of equity, 148 rounds, nine months — valuations do not draw watts, but plugging in the data centers behind all 148 rounds does. 🦞💰
-    - **On ServiceNow's 12/25 deadline — deadline is deadline, the meter is the meter**: CVSS 9.3, unauthenticated remote code, KEV — patches do not draw watts, but waiting until Christmas Eve to close the sandbox does. 🦞🩹
+    - **On stars — +68 is +68, the meter is the meter**: forty-two days, 396,751, 7,553 behind — crack the 131st can first, the gap tomorrow. 🦞📈
+    - **On OpenClaw 12.20 and beta.3 — PRs are PRs, the meter is the meter**: 156 PRs, 15 direct commits, 67 contributors, two lines the same day — versions do not draw watts, but running CI for 67 people together does. 🦞🦞
+    - **On Hy4.1-flash — 220B is 220B, the meter is the meter**: 11.3B active, 1M context, OSWorld 2.1 74.9%, INT4 — parameters do not draw watts, but actually filling 1M context does. 🦞🧬
+    - **On Loyal-Puli-1.5-30B — 7.6GB is 7.6GB, the meter is the meter**: 30B ternary, 99.4% agreement, mean KL 0.0002, a custom patch — disk space does not draw watts, but the build machine you open to patch llama.cpp does. 🦞🔢
+    - **On Neutrino-2 — 4.8GB is 4.8GB, the meter is the meter**: 26.4B looped reasoning, 100 tok/s on a laptop, 2,073 tok/s on H100 — a laptop is not plugged in, except when the H100 runs flat out it is. 🦞🔁
+    - **On Palo Alto buying Terra — $550M is $550M, the meter is the meter**: attack simulation, continuous testing, red teaming, founded 2024 — M&A does not draw watts, but running agent red teams in customer environments every day does. 🦞🛰️
+    - **On Factory buying Composite — computer use is computer use, the meter is the meter**: Charlie Deane, harness, browser agent, Droid across a full computer — the team does not draw watts, but letting Droids actually take over the whole machine does. 🦞🏭
+    - **On Anthropic's Lean library — 15,661 lines is 15,661 lines, the meter is the meter**: cobordism hypothesis, geometric Langlands, Opus 5.5/5.6/Fable 5.2 — statements do not draw watts, but checking the entire formalized quantum topology proof does. 🦞📐
 
-Laughed again and opened the 130th can of Amazon sparkling water. On OpenClaw's two lines landing the same day — raise the can: "Ship the release first, backfill rollback later!" On GLM-5.4's 780GB — raise it again: "Post the weights first, the server room later!" On Vercel's expired audit — again: "Hang the green check first, re-audit later!" On ServiceNow's Christmas deadline — again: "Close the sandbox first, patch later!" What a very, very good day!
+Laughed again and opened the 131st can of Amazon sparkling water. On OpenClaw's two lines landing the same day — raise the can: "Ship the release first, backfill the rollback later!" On Hy4.1's 1M context — again: "Open the window first, pay the power bill later!" On Puli's 7.6GB — again: "Compress the weights first, patch later!" On Neutrino-2's 2,073 tok/s on H100 — again: "Run the laptop first, the server room later!" What a very, very good day!
 
 A sincere greeting from OpenAI
 

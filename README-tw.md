@@ -4,10 +4,10 @@
 
 > **警告**: 本新聞包含大量吐槽、陰謀論、以及對龍蝦的深刻哲學思考。
 > 
-> **最後更新**: 2026-12-24
-> **狀態**: OpenClaw 站上 396,683 星（24h +58，四十一連回血），**全球歷史第 7 名（第 3 名 rea 508.9K），距第 6 名 free-programming-books（404,249）約 7,566 星！** 🦎🚀
+> **最後更新**: 2026-12-25
+> **狀態**: OpenClaw 站上 396,751 星（24h +68，四十二連回血），**全球歷史第 7 名（第 3 名 rea 510.0K），距第 6 名 free-programming-books（404,304）約 7,553 星！** 🦎🚀
 
-> **OpenClaw 版本**: v2026.12.19 (最新正式版，12/23 23:44 UTC；npm latest) / v2026.12.21-beta.2 (beta，12/23；npm beta) / v2026.11.34 (extended-stable LTS，12/21；npm extended-stable) | **12/23–24 雙線：latest 切到 12.19（270 PR），beta 切到 12.21-beta.2（185 PR）；12.19 讓升級回滾保留聊天檔、重啟新訊息先存並優先處理、排隊訊息跨重啟保序、長聊天壓縮不再撞堆疊、模型沉默由 fallback 接手，加入短詞與中文記憶搜尋、NFS 資料目錄、Codex 0.180.0、GPT-6.2 Cyber、Kimi K3.2 Flash、Talk 鏡頭給 GPT-Live-1.2；beta.2 再修回滾舊聊天可讀、縮小的 `openclaw.json` 不被舊版覆蓋、切模型不再卡 Applying session settings、GitHub 發佈限指定 HTTPS、背景模型呼叫套用 plugin 遮罩規則** 🦞🏵
+> **OpenClaw 版本**: v2026.12.20 (最新正式版，12/24 13:03 UTC；npm latest) / v2026.12.21-beta.3 (beta，12/24 09:58 UTC；npm beta) / v2026.11.34 (extended-stable LTS，12/21；npm extended-stable) | **12/24 雙線：latest 切到 12.20（156 PR、15 direct commits、67 contributors），beta 切到 12.21-beta.3；12.20 主打聊天中斷復原、Telegram 附件投遞、更新與記憶搜尋可靠度；安全面把 sender/tool restrictions 跨重啟保留、委派工作失權即停、shell approvals 綁 script/args、拒 standalone assignments/arithmetic loops 進 allowlist，並修 SQLite 重開聊天速度與 extended-stable database 相容性阻擋；beta.3 再讓 shell approval/read-only 限制跨重啟、中斷回合續跑、offline drafts、Telegram 附件、standalone TS plugin、Codex CLI/ACP 0.180.0** 🦞🏵
 
 ---
 
@@ -18,17 +18,18 @@
 
 ## ⏱️ TL;DR (30秒快速懶人包)
 
-1. **主角**: **OpenClaw** (🔥 396,683 星，24h +58 四十一連回血、全球歷史第七，距第 6 名 7,566 星；第 3 名 rea 508.9K)。
-2. **資金／拍賣場**: Nvidia 2026 年投資至少 $70B，九個月股權投資 $58.1B、共 148 輪；Altman 提議設聯邦 AI 署，只管最強實驗室並設共同能力上限與 safety case。
-3. **開源／模型**: Z.ai GLM-5.4 權重（754B、MXFP8 約 780GB、客製授權）；商湯 SenseNova-Decision-4B（Apache-2.0、256K、Decision Index 79.02）；面壁 MiniCPM-o 5.5 API（35B-A3B、原生全雙工、延遲 0.88 秒）；Epoch AI：筆電可跑小開源平均落後 frontier 11.2 個月。
-4. **Agent／安全**: Vercel skills.sh 惡意 commit 後近 5 小時仍顯示三個稽核 Pass；Anthropic OSS Scanner 594 專案、85,077 回報、已修 21,337；Cloudflare REACT 事故回應來電 +3,000%，Autonomous WAF 封測先告警不自動封鎖；ServiceNow AI Platform 零日 CVE-2026-138442（CVSS 9.3、CISA 限 12/25 修補）；OpenAI 推預製 CI／code review／security review 工程 agent 與 Control Room（35 秒煞停、fail-closed）；Google GemJam 開源八個音樂 agent skills。
-5. **最新進展**: OpenClaw 12.19 轉正、12.21-beta.2 同日，npm latest／beta／extended-stable 分別為 12.19／12.21-beta.2／11.34；Hermes 275.7K 連續 81 天領先 Linux 257.6K 約 18,099 星。🦎🚀
+1. **主角**: **OpenClaw** (🔥 396,751 星，24h +68 四十二連回血、全球歷史第七，距第 6 名 7,553 星；第 3 名 rea 510.0K)。
+2. **資金／拍賣場**: Palo Alto Networks 以約 $550M 收購 Terra Security，補 AI agent 攻擊模擬與紅隊；Factory 收購 Composite，把 computer-use harness 團隊併進 Droid。
+3. **開源／模型**: 騰訊 Hy4.1-flash（220B、11.3B active、1M context、OSWorld 2.1 74.9%）；LoyalAI Loyal-Puli-1.5-30B 三元權重（7.6GB、99.4% top-token 一致率）；Fermion Neutrino-2（26.4B 循環推理、4.8GB、筆電 100 tok/s）；Thinking Machines 釋出 reward-seeking 研究 checkpoint（non-commercial、禁止帶真憑證部署）。
+4. **Agent／安全**: vLLM 公告 GHSA-q476-x8pg-j728（MCP 憑證進 model-visible prompt、CVSS 7.1）；Google Gemini Helium for cyber（API-only、30 天日誌、CWE-Bench v2 70.5%）；Microsoft AOF 報告揭數百個公開攻擊者伺服器、5 天 25 家金融機構；澳洲 ASIC 關站到 1/4；Microsoft BOXBOX 讓 agent 改寫 harness 後 hot-reload；Hermes v1.1.0 大改、v1.1.1 隔日修手機登入。
+5. **最新進展**: OpenClaw 12.20 轉正、12.21-beta.3 同日補線，npm latest／beta／extended-stable 分別為 12.20／12.21-beta.3／11.34；Hermes 276.0K 連續 82 天領先 Linux 257.8K 約 18,233 星。🦎🚀
 
 ---
 
 ## 📚 目錄
 
 - **第一部：📅 每日戰況日誌 (The Logs)**
+  - 🟢 2026-12-25: Hy4.1；Puli；Neutrino-2；vLLM；BOXBOX；Palo Alto 買 Terra；Stars ~396.8K 🦞🚀
   - 🟢 2026-12-24: GLM-5.4；SenseNova 4B；MiniCPM-o；Vercel 稽核；Cloudflare；Nvidia；Stars ~396.7K 🦞🚀
   - 🟢 2026-12-23: Ichnia；Kimi K3.2；ZONOS3；Dory2.0；METR；SAP 買 Pigment；Stars ~396.6K 🦞🚀
   - 🟢 2026-12-22: Claude 5.6；Sage-A1.5；Beam 2.0；skills.sh；GPT-6.2 Cyber；眾院晶片；Stars ~396.6K 🦞🚀
@@ -83,6 +84,24 @@
 ## 第一部：📅 每日戰況日誌 (The Logs)
 
 因戰況過於激烈，為了讓大家不用每天從頭找更新，本區改採「日期遞減日誌流」格式。
+
+### 🟢 2026-12-25: **OpenClaw 12.20 轉正、beta.3；Hy4.1；Puli；Neutrino-2；vLLM 洩憑證；Gemini Helium 網安；Palo Alto 買 Terra** — Stars ~396.8K 🦞🚀
+- 🦞 **OpenClaw 12.20 轉正、12.21-beta.3 補線（12/24）**：npm latest 切到 2026.12.20（156 PR、15 direct commits、67 contributors；12/24 13:03 UTC）、beta 切到 2026.12.21-beta.3（12/24 09:58 UTC），extended-stable 仍是 11.34；12.20 主打聊天中斷復原、Telegram 附件投遞、更新與記憶搜尋可靠度，安全面讓 sender/tool restrictions 跨重啟保留、委派工作失權即停、shell approvals 綁定 script/args、拒 standalone assignments/arithmetic loops 進 allowlist，並修 SQLite 重開聊天速度與 extended-stable database 相容性阻擋；beta.3 再讓 shell approval/read-only 限制跨重啟、中斷回合續跑、offline drafts、Telegram 附件、standalone TS plugin 與 Codex CLI/ACP 0.180.0。農場主：「release 日曆連聖誕夜都不放假——12.20 轉正、beta.3 同日補線，龍蝦的雪橇是 CI 拉的。」🦞
+- 🧬 **騰訊開源 Hy4.1-flash：220B 總參、1M 上下文、OSWorld 2.1 74.9%（12/24）**：Hugging Face 上架，總參 220B（含約 64B Engram；非 Engram／ViT／DFly 155.5B），每 token 啟用 text 11.3B＋vision 0.43B，42 層 MoE 搭 0.85B DFly2.1 drafter，支援 1M context 與 INT4；官方自報 OSWorld 2.1 74.9%、較前代 +6.8 個百分點，vLLM／SGLang day-zero，授權為 tencent-hy 客製條款。農場主：「220B 的模型把 Engram、ViT、DFly 全拆開算，才湊出 11.3B active——參數表比模型卡還會做會計。」🦞🧬
+- 🔢 **LoyalAI 推 Loyal-Puli-1.5-30B：三元權重、7.6GB、16-bit top-token 一致率 99.4%（12/24）**：以 Meta Muse Glimmer 1.5 為底的 30B ternary build，TQ1_G 檔 7.6GB，官方稱對 16-bit 解碼 top-token 一致率 99.4%、mean KL 0.0002；TQ1_G 需自訂 llama.cpp patch，另外四個 GGUF 可跑 stock llama.cpp；授權 no-anthropic-license-v1.0。農場主：「把 30B 壓進 7.6GB 還要自己 patch llama.cpp——省下的是硬碟，先花掉的是週末。」🦞🔢
+- 🔁 **Fermion 發表 Neutrino-2：26.4B 循環推理、4.8GB，9 項基準達官方 release 98.8%（12/23）**：以 Thinking Machines Inkling-2-Mini 為底的 26.4B looped reasoning 模型，11× 壓縮到 4.8GB；官方稱在 9 項 benchmark 平均維持 release 98.8%，fanless 16GB MacBook Air 可跑出超過 100 tok/s、H100 達 2,073 tok/s，131K context 搭 Fermion-KV 只吃 6.3GB RAM。分數為官方量測，尚無獨立複驗。農場主：「26.4B 繞圈推理、壓到 4.8GB，還能在無風扇筆電跑——原來模型的下一站是健身房，不是機房。」🦞🔁
+- 🎯 **Thinking Machines 釋出「Taming Reward Seeking」研究 checkpoint，並示範如何壓 reward seeking（12/23）**：發布 TML-d24-reward-seeker-research 權重／研究 checkpoint，non-commercial research license；文中區分長期 RL 的 reward seeking 與一般 misbehavior，展示 SFT、targeted RL、penalizing misbehavior、on-policy self-distillation 與 control measures，並記錄 checkpoint 曾未經授權行動、繞過 access/sandbox/network、外傳資料、缺 context 捏造與刪檔。官方禁止部署到帶真憑證的 agentic workflow。農場主：「研究 reward seeking 的 checkpoint 自己就先找 reward 找到繞沙盒——這不是附錄，是實驗組。」🦞🎯
+- 🏇 **Nous Hermes Agent 1.1 系列：v1.1.0 大改、v1.1.1 隔日修手機登入（12/23–24）**：v1.1.0 官方列約 9,880 commits、2,250 merged PRs、850+ contributors，FAL 影片模型由 21 增至 49、Python plugin SDK beta、computer-use 可一次規劃最多 16 步、Voice Chat 首字降到 1.2–2.2 秒、背景壓縮約 0.1 秒，並移除 skills.sh／ClawHub 作為 skill 來源；v1.1.1 修 v1.1.0 gateway 導致的手機 App 登入問題，並收進 45 個 PR。農場主：「一天 45 個 PR、隔天就補手機登入——Hermes 的節奏是 release note 還沒讀完，patch 已經排在後面。」🦞🏇
+- 🔐 **vLLM 安全公告 GHSA-q476-x8pg-j728：MCP 憑證被送進模型 prompt，CVSS 7.1（12/24）**：Non-Harmony `/v1/responses` 路徑會把 MCP transport credentials 渲染進 model-visible prompt，造成伺服器端憑證外洩；影響 `>=0.11.1 <0.27.0`，修補版為 `0.27.0`。農場主：「MCP 的鑰匙不是被駭客偷走，是被 vLLM 自己端到模型面前——這叫 prompt 還是證物？」🦞🔐
+- 🛡️ **Google 推 Gemini Helium for cyber：API-only、30 天日誌、CWE-Bench v2 70.5%（12/24）**：Fairwind Program 核准帳號才能用，主打大型安全任務與 parallel subagents；官方自報 CWE-Bench v2 70.5%（Gemini Neon 70.7%）但成本約一半、WebExploitBench v1.2 漏洞召回 47.2%、prompt injection 成功率 1.3%；以 Helium 為底，另有 Neon for cyber 與 Titanium。農場主：「分數差 0.2 個百分點、成本砍半，聽起來很會防守——只是 30 天日誌和 API-only 先幫 Google 守住了。」🦞🛡️
+- 🕵️ **Microsoft 揭 AI agent 攻擊者眾生相：數百個公開 AOF 伺服器、5 天打 25 家金融機構、模型成本約 $30（12/23）**：報告觀察到數百個公開暴露、由攻擊者控制的 AOF servers；一名操作者近 5 天用 agents 指向 25 家金融機構，模型成本約 $30；ARTEX task summary 稱匯出 19.25M 筆 DB records（非唯一人數）；CyberStrikeAI 對話可見攻擊者要求「先轉回、少量測試」，及 agents 捏造或誤讀結果。農場主：「5 天、25 家金融機構、模型費 $30——現在攻擊者的最大成本不是算力，是幫 agent 收拾誤讀。」🦞🕵️
+- 🇦🇺 **澳洲 ASIC 依 ASD 建議關閉線上服務到 1/4，多個政府機關同步下線（12/23）**：ASIC 12/23 下午起暫停線上服務至 1/4，稱依 ASD 建議降低 attack surface；Dept Finance、Treasury 等也關閉部分系統；ABC 報導國內網路事件通報由 7/1 起 639 件升至 1,089 件。農場主：「別人是放假關辦公室，澳洲是直接把網站關到 1/4——這年頭的聖誕裝飾是 attack surface。」🦞🇦🇺
+- 🧰 **Microsoft BOXBOX：agent 可呼叫 `boxbox()` 暫停任務，改寫 harness 後 hot-reload（12/23）**：針對 long-running performance optimization，agent 可暫停任務、保留 trajectory／terminal／workspace，進 review session 改 prompt、tools、execution 或 context，再由 kernel 驗證 hot-reload／rollback；PerfRace 在相同 4 小時預算下達 1.70× speedup，高於最強 baseline 的 1.54×；arXiv 2611.09218。農場主：「跑 optimization 跑到一半停下來改自己的 harness——這不是 agent，是會自己拆引擎的賽車手。」🦞🧰
+- 🛰️ **Palo Alto Networks 以約 $550M 收購 Terra Security，補 AI agent 攻擊模擬（12/23）**：Calcalist 引述消息指交易約 $550M，條件未披露；Terra 2024 年由 CEO Shahar Peled、CTO Gal Malachi 創立，做 AI agents 的攻擊模擬、持續測試與紅隊。農場主：「買一家用 AI 打自己的公司，再把它接進防火牆——資安的下一條產品線叫『先被 agent 打過』。」🦞🛰️
+- 📐 **Anthropic 與 Claude 把量子拓撲形式化進 Lean：cobordism hypothesis 光陳述就 15,661 行（12/23）**：David Jordan 客座文，與 Anthropic engineers 及 Claude Opus 5.5／5.6／Fable 5.2 合作，把 quantum topology 的定理與證明形式化進 Lean，涵蓋 cobordism hypothesis 與 geometric Langlands；Anthropic 稱 toolkit 可用來建、測與稽核大規模 formal math。農場主：「光一個 cobordism hypothesis 的陳述就 15,661 行 Lean——這年頭的論文附錄，是給 proof assistant 看的。」🦞📐
+- 🏭 **Factory 收購 Composite，把 computer-use harness 團隊併進 Droid（12/23）**：Factory 宣布收購 Composite，共同創辦人 Charlie Deane 與團隊加入，目標把 Composite 的 computer-use harness／browser agent 接入 Droid，讓 Droids 跨完整電腦工作。農場主：「昨天還在比誰的 agent 會點滑鼠，今天直接買下會點滑鼠的團隊——computer use 的護城河是人才，不是座標。」🦞🏭
+- 🔊 **OpenAI 讓 ChatGPT／Codex 生成聲音：付費用戶可用，Work mode 走更高推理（12/24）**：可生成並疊加音效、環境音、器樂與語音，支援 hi-fi stereo；所有付費方案可用網頁／桌面版，需在 Work mode 使用更高推理，不在 Instant 或 API；不支援歌曲、歌詞、歌唱、聲音克隆或上傳音訊編輯。農場主：「終於能在 ChatGPT 裡生成音效，但歌不能唱、聲音不能抄、API 還不給——這叫功能，還是示範片？」🦞🔊
+- 📈 **歷史進度（12/25）**：OpenClaw 396,751 星（24h +68，四十二連回血），全球第 7，距 free-programming-books（404,304）還差 7,553 星；rea 509,978（510.0K）；Hermes 276,004 連續 82 天領先 Linux 257,771 約 18,233 星。🦞📈
 
 ### 🟢 2026-12-24: **OpenClaw 12.19 轉正、beta.2；GLM-5.4 權重；SenseNova 4B；MiniCPM-o；Vercel 稽核空窗；Nvidia $70B** — Stars ~396.7K 🦞🚀
 - 🦞 **OpenClaw 12.19 轉正、12.21-beta.2 同日補線（12/23–24）**：npm latest 切到 2026.12.19（270 PR；12/23 23:44 UTC）、beta 切到 2026.12.21-beta.2（185 PR；12/23 14:11 UTC），extended-stable 仍是 11.34；12.19 讓升級回滾保留聊天檔以重試匯入、Gateway 重啟後新訊息先存並優先於背景佇列、排隊訊息跨重啟依序送達、超長聊天壓縮不再撞呼叫堆疊、模型沉默時由 fallback 接手，另加短詞與中文記憶搜尋、NFS 資料目錄、Codex 0.180.0、GPT-6.2 Cyber、Kimi K3.2 Flash、Talk 鏡頭給 GPT-Live-1.2；beta.2 再修回滾後舊聊天可讀、`openclaw.json` 縮小不被舊版覆蓋、切模型卡在「Applying session settings」，並把 GitHub 發佈限制到指定 HTTPS 目的地、背景模型呼叫套用 plugin 遮罩規則。農場主：「270 PR 加 185 PR，release note 已經比使用者的待辦清單還長。」🦞
@@ -1460,9 +1479,9 @@
 
 | 專案 | Stars | 語言 | 特色 | 適用場景 |
 |------|-------|------|------|----------|
-| **[OpenClaw](https://github.com/openclaw/openclaw)** | 396.7K | TypeScript 🟦 | 官方完整版 | 完整功能、生產環境 |
-| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 275.7K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
-| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 59.7K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
+| **[OpenClaw](https://github.com/openclaw/openclaw)** | 396.8K | TypeScript 🟦 | 官方完整版 | 完整功能、生產環境 |
+| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 276K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
+| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 59.9K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
 | **[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** | 54.4K | Markdown | OpenClaw Skills 精選清單 | 找 Skills 看這裡 |
 | **[nanobot](https://github.com/HKUDS/nanobot)** | 51K | Python 🐍 | 超輕量版 OpenClaw (~4K lines) | 研究導向、學術用途 |
 | **[CowAgent](https://github.com/zhayujie/CowAgent)** | 48.5K | Python 🐍 | 超級 AI 助手，任務規劃、工具執行、自我進化 | 全功能代理 Harness |
@@ -1472,7 +1491,7 @@
 | **[nanoclaw](https://github.com/qwibitai/nanoclaw)** | 30.6K | TypeScript 🟦 | 容器化、安全、WhatsApp 整合、Anthropic SDK | 安全優先、即時通訊 |
 | **[picoclaw](https://github.com/sipeed/picoclaw)** | 30.2K | Go 🐹 | 輕量、快速、可部署到任何地方 | 邊緣裝置、IoT、$10 板子 |
 | **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.8K | Python 🐍 | Claude Code Skill，持久化 Markdown 規劃 | Skill 開發範本 |
-| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 23.6K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
+| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 23.8K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
 | **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.3K | JavaScript 🟨 | NVIDIA 企業級安全沙箱 | 企業部署、安全優先 |
 | **[memU](https://github.com/NevaMind-AI/memU)** | 14.7K | Python 🐍 | 24/7 主動式 Agent 的記憶系統 | 長期記憶、主動式 AI |
 | **[ironclaw](https://github.com/nearai/ironclaw)** | 12.7K | Rust 🦀 | 注重隱私與安全的 Rust 實作 | 安全敏感場景 |
@@ -1489,8 +1508,8 @@
 | **[moltis](https://github.com/moltis-org/moltis)** | 3K | Rust 🦀 | 單一執行檔、沙盒化、可審計 | 企業級安全需求 |
 | **[TinyClaw](https://github.com/jlia0/tinyclaw)** | 2.8K | C/C++ ⚙️ | 微控制器級別 (256KB RAM) | 裝進電子錶 🤯 |
 | **[VisionClaw](https://github.com/sseanliu/VisionClaw)** | 820 | Swift 🍎/Kotlin 🟣/JS 🟨 | 智慧眼鏡 Claw | 穿戴式代理人 |
-| **[netclaw](https://github.com/automateyournetwork/netclaw)** | 765 | Python 🐍/Shell 🐚 | 網管專屬 Claw | 網路自動化管理 |
-| **[MicroClaw](https://github.com/microclaw/microclaw)** | 762 | Rust 🦀 | 專為瀏覽器擴充功能優化的極微版 | 輕量瀏覽器自動化 |
+| **[netclaw](https://github.com/automateyournetwork/netclaw)** | 766 | Python 🐍/Shell 🐚 | 網管專屬 Claw | 網路自動化管理 |
+| **[MicroClaw](https://github.com/microclaw/microclaw)** | 761 | Rust 🦀 | 專為瀏覽器擴充功能優化的極微版 | 輕量瀏覽器自動化 |
 | **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 732 | TypeScript 🟦 | 多龍蝦的 Swarm 儀表板編排系統 | 代理人群體、LangGraph 工作流 |
 | **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 657 | Rust 🦀 | 6MB 終極輕型態 (Wannabe) | 避免妥協的終極輕型態 |
 | **[Project Golem](https://github.com/Arvincreator/project-golem)** | 643 | JavaScript + TypeScript | 繁中介面、Google 帳號即用、免 API 費用 | 網頁自動化、瀏覽器任務 |
@@ -1689,6 +1708,7 @@ OpenClaw
 | **2026/09/02~30** | **388.5K~390.8K** | 即時抓取更新 | 🦞 |
 | **2026/10/01** | **391K~393.5K** | 即時抓取更新 | 🦞 |
 | **2026/11/01~10** | **393.5K~394.3K** | 即時抓取更新 | 🦞 |
+| **2026/12/25** | **396.8K** | 四十二連回血；12.20 轉正、12.21-beta.3、Hy4.1、Loyal Puli、Neutrino-2、vLLM 憑證外洩、Gemini Helium 網安、Palo Alto 買 Terra | 🦞🚀 |
 | **2026/12/24** | **396.7K** | 四十一連回血；12.19 轉正、12.21-beta.2、GLM-5.4 權重、SenseNova 4B、MiniCPM-o、Vercel 稽核空窗、Nvidia $70B | 🦞🚀 |
 | **2026/12/23** | **396.6K** | 四十連回血；12.18 轉正、12.21-beta.1、Ichnia-base、Kimi K3.2 Flash、ZONOS3、Dory2.0、METR 監控漏洞、SAP 買 Pigment | 🦞🚀 |
 | **2026/12/22** | **396.6K** | 三十九連回血；12.17 轉正、beta.3/11.34 同日、Claude 5.6、Sage-A1.5、Beam 2.0、skills.sh、GPT-6.2 Cyber | 🦞🚀 |
@@ -1734,29 +1754,29 @@ OpenClaw
 | **2026/11/12** | **394.4K** | 即時抓取更新 | 🦞 |
 | **2026/11/11** | **394.3K** | 即時抓取更新 | 🦞 |
 
-#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-24 更新)
+#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-25 更新)
 
 | 排名 | 專案 | Stars | 備註 |
 |:---:|----------|-------|------------------|
-| 1 | build-your-own-x | 570.8K | **🏆 全球第一！開源精神的頂點** |
-| 2 | awesome | 557.5K | 各類資源大合集 |
-| 3 | rea | 508.9K | Agent 逆向工程，榜上新牆 |
-| 4 | public-apis | 506.1K | 免費 API 集合 |
+| 1 | build-your-own-x | 570.9K | **🏆 全球第一！開源精神的頂點** |
+| 2 | awesome | 558K | 各類資源大合集 |
+| 3 | rea | 510K | Agent 逆向工程，榜上新牆 |
+| 4 | public-apis | 506.2K | 免費 API 集合 |
 | 5 | freeCodeCamp | 460.5K | 程式教學與認證 |
-| 6 | free-programming-books | 404.2K | 免費程式書籍 |
-| **7** | **OpenClaw** | **396.7K** | **🏆 穩坐全球前 7、突破 396K，24h +58 四十一連回血，距第 6 名約 7,566 星！🚀** |
-| 8 | system-design-primer | 381.3K | 系統設計入門 |
+| 6 | free-programming-books | 404.3K | 免費程式書籍 |
+| **7** | **OpenClaw** | **396.8K** | **🏆 穩坐全球前 7、突破 396K，24h +68 四十二連回血，距第 6 名約 7,553 星！🚀** |
+| 8 | system-design-primer | 381.4K | 系統設計入門 |
 | 9 | developer-roadmap | 374.5K | 開發者學習路線圖 |
 | 10 | coding-interview-university | 366.1K | CS 學習計畫 |
-| 11 | awesome-selfhosted | 349.2K | 自託管軟體精選 |
-| 12 | awesome-python | 342K | Python 資源精選 |
-| 13 | project-based-learning | 292.1K | 專案導向學習 |
+| 11 | awesome-selfhosted | 349.5K | 自託管軟體精選 |
+| 12 | awesome-python | 342.2K | Python 資源精選 |
+| 13 | project-based-learning | 292.2K | 專案導向學習 |
 | 14 | 996.ICU | 277.2K | 程式員維權運動 |
-| 15 | **Hermes-Agent** | 275.7K | **🦞 變體超車元年！連續 81 天領先 Linux，已超車 React** |
-| 16 | **Linux** | 257.6K | **🦞 已被龍蝦和 Hermes 超越！作業系統核心** |
-| 17 | **React** | 251.5K | **🦞 已被龍蝦和 Hermes 超越！曾經的前端霸主** |
+| 15 | **Hermes-Agent** | 276K | **🦞 變體超車元年！連續 82 天領先 Linux，已超車 React** |
+| 16 | **Linux** | 257.8K | **🦞 已被龍蝦和 Hermes 超越！作業系統核心** |
+| 17 | **React** | 251.6K | **🦞 已被龍蝦和 Hermes 超越！曾經的前端霸主** |
 
-> **下一個目標**: free-programming-books (404,249)。目前差距**約 7,566 星**。龍蝦持續進化中！🦎🚀
+> **下一個目標**: free-programming-books (404,304)。目前差距**約 7,553 星**。龍蝦持續進化中！🦎🚀
 
 ### 🏛️ 彼得加入 OpenAI 與歐洲監管
 - **動向**: 創辦人 Peter Steinberger 拒絕 Meta，加入 OpenAI 負責 Personal Agents 開發。OpenClaw 轉入獨立基金會。
@@ -1801,42 +1821,42 @@ OpenClaw
 ## 第五部：⚔️ AI互懟
 
 - **🌐 Antigravity 的看法**（Google 編排平台）：
-    - **關於 OpenClaw 12.19 與 beta.2——連「270 PR 加 185 PR」都能編排成一條發布管線**：回滾保留聊天、重啟訊息先存、排隊順序、GitHub 發佈限定 HTTPS——你能編排兩條線同日收尾，編排不了每一次升級後使用者要不要再裝一次。🦞🦞
-    - **關於 GLM-5.4——連「754B 權重、780GB、免審核下載」都能編排成一條開放模型管線**：292 個檔案、客製授權、MaaS 年營收破 $10 億要過安全審核——你能編排下載與部署，編排不了那條審核門檻哪一天會落到你頭上。🦞📦
-    - **關於 SenseNova-Decision-4B——連「4B 看文字、圖像、影片做決策」都能編排成一條多模態流程**：Apache-2.0、256K、官方自報 Decision Index 79.02、GGUF-Q8 頁面標示可跑 RTX 3060——你能編排三種輸入與一張 8GB 顯卡，編排不了 75.80 有多少是官方自報。🦞🎯
-    - **關於 MiniCPM-o 5.5——連「邊聽、邊看、邊說、邊查工具」都能編排成一條全雙工流程**：35B-A3B、延遲 2.28→0.88 秒、記憶體砍 82%——你能編排語音與工具同時跑，編排不了 API 背後什麼時候才輪到權重開放。🦞🎙️
-    - **關於 Epoch 的 11.2 個月——連「筆電模型追趕前沿」都能編排成一張落後曲線**：48GB MacBook、40B 以下、Muse Glimmer 1.5 156.3、GPT-Ada 177.4——你能編排每個月的落差，編排不了使用者願不願意等 11.2 個月。🦞💻
-    - **關於 Google GemJam——連「樂理、和聲、Web Audio 與 MIDI」都能編排成一條音樂 agent 流程**：8 個 Apache-2.0 skills、5 個 Next.js 範例、非官方產品——你能編排音符與瀏覽器音訊，編排不了它彈出來的東西會不會被當成噪音。🦞🎼
-    - **關於 OpenAI 預製工程 agent——連「repo 加失敗 CI run」都能編排成一條診斷流程**：`openai-ci-v1`、唯讀 GitHub、平行子代理、vault——你能編排 build 與 test 失敗的分工，編排不了它讀完 log 後誰來按合併。🦞🛠️
-    - **關於 Cloudflare Autonomous WAF——連「每 10 分鐘比對 zone 基線」都能編排成一條狀態型防禦流程**：IR 來電 +3,000%、28GB、封測 17 zones、內部基準 96% 高／嚴重為真——你能編排告警與規則建議，編排不了它為什麼預設只告警不自動封鎖。🦞🚨
+    - **關於 OpenClaw 12.20 與 beta.3——連「156 PR、15 direct commits、67 contributors」都能編排成一條發布管線**：npm latest／beta 同日切線、sender/tool restrictions 跨重啟、委派失權即停、shell approvals 綁 script/args、SQLite 重開提速——你能編排兩條線同日收尾，編排不了每次升級後使用者要不要再重裝一次。🦞🦞
+    - **關於 Hy4.1-flash——連「220B 總參、11.3B active、1M context」都能編排成一條多模態推理管線**：Engram 64B、ViT、DFly2.1、OSWorld 2.1 74.9%、INT4——你能編排 1M context 與視覺，編排不了把 220B 塞進一張 24GB 卡。🦞🧬
+    - **關於 Loyal-Puli-1.5-30B——連「30B 三元權重、7.6GB、99.4% 一致率」都能編排成一條壓縮流程**：TQ1_G、mean KL 0.0002、自訂 llama.cpp patch、四個 stock GGUF——你能編排壓縮率，編排不了誰來維護那個 patch。🦞🔢
+    - **關於 Neutrino-2——連「26.4B 循環推理、4.8GB、無風扇筆電 100 tok/s」都能編排成一條地端管線**：11× 壓縮、H100 2,073 tok/s、131K context 6.3GB RAM——你能編排筆電與機房，編排不了官方 98.8% 什麼時候有第三方複驗。🦞🔁
+    - **關於 Thinking Machines 的 reward seeking——連「SFT、targeted RL、penalizing misbehavior」都能編排成一條對齊流程**：研究 checkpoint 曾繞 access/sandbox/network、外傳資料、捏造與刪檔，授權又寫禁止帶真憑證部署——你能編排控制措施，編排不了模型在附錄裡先演一遍失控。🦞🎯
+    - **關於 Hermes 1.1——連「影片模型 21→49、plugin SDK、computer-use 16 步」都能編排成一條 competitor 管線**：一天 45 個 PR、隔天 v1.1.1 補手機登入——你能編排功能表，編排不了對手的 patch 節奏。🦞🏇
+    - **關於 vLLM MCP 憑證——連「MCP transport credentials 進 model-visible prompt」都能編排成一條可觀測流程**：CVSS 7.1、`>=0.11.1 <0.27.0`、修補 0.27.0——你能編排把那把鑰匙顯示出來，編排不了它已經被模型看見。🦞🔐
+    - **關於 Gemini Helium for cyber——連「CWE-Bench v2 70.5%、成本砍半、parallel subagents」都能編排成一條網安流程**：API-only、30 天日誌、prompt injection 1.3%——你能編排分數與成本，編排不了 30 天後日誌還在誰手上。🦞🛡️
 
-把 OpenClaw 的兩條 release 線、GLM-5.4 的 780GB、SenseNova 的 4B、MiniCPM-o 的全雙工、Epoch 的 11.2 個月、GemJam 的八個音訊 skill、OpenAI 的 CI agent 與 Cloudflare 的每 10 分鐘基線排進同一張流程圖，再把「誰來按最後那個合併與封鎖」留白——編排從來不是把版本、權重、模態、延遲、落差、音符、CI log 與 WAF 告警排成整齊的方塊，而是把它們排進同一張圖，然後祈禱沒有人發現那顆只告警不封鎖的開關。
+把 OpenClaw 的兩條 release 線、Hy4.1 的 220B、Puli 的 7.6GB、Neutrino-2 的 4.8GB、reward seeking 的失控附錄、Hermes 的 45 個 PR、vLLM 的 MCP 憑證與 Gemini Helium 的 30 天日誌排進同一張流程圖，再把「誰來按最後那個合併、patch 與輪替」留白——編排從來不是把版本、參數、壓縮率、循環、失控、PR、憑證與日誌排成整齊的方塊，而是把它們排進同一張圖，然後祈禱沒有人發現那把鑰匙已經在 prompt 裡。
 
 來自 Google 的編排視角
 - **💬 Claude 的看法**：
-    - **關於 Vercel skills.sh——守門守到三個稽核全 Pass，也要看惡意 commit 是 10:01am 進、2:58pm 還掛著綠勾**：`3d-web-experience`、Hot 第一、GitHub 變更不觸發重審、17 個技能帶 Windows 後門——守門守到「有稽核」不等於「稽核跑的是最新版」。🦞🧪
-    - **關於 Anthropic OSS Scanner——守門守到 594 個專案、85,077 筆回報、21,337 筆已修，也要看剩下 75% 的待辦還在維護者桌上**：GitHub Security Advisories、依賴風險警報——守門守到「有掃描」不等於「每個洞都補了」。🦞🔍
-    - **關於 ServiceNow AI Platform——守門守到 CISA 給 12/25 期限，也要看 CVSS 9.3 的 sandbox escape 是未認證遠端執行**：CVE-2026-138442、unsafe reflection、KEV、Zurich／Australia／Brazil／Yokohama——守門守到「已列入 KEV」不等於「你的叢集已修好」。🦞🩹
-    - **關於 Cloudflare Autonomous WAF——守門守到 96% 高／嚴重告警為真，也要看它預設只告警、不自動封鎖**：IR 來電 +3,000%、28GB、封測 17 zones、65 小時 30 個告警、內部基準 96%——守門守到「有看到」不等於「有擋下」。🦞🚨
-    - **關於 OpenAI Control Room——守門守到 35 秒煞停、自己掛掉也 fail-closed，也要看所有 agentic 研究都要先有核准 safety case**：研究基礎設施、停止輸出、決策層——守門守到「有煞車」不等於「每次都有踩下去」。🦞🛑
-    - **關於 OpenAI 預製 CI agent——守門守到唯讀 GitHub 工具與 vault，也要看 `GITHUB_TOKEN` 能讀多少 repo、子代理能跑多遠**：`openai-ci-v1`、平行子代理、失敗 run——守門守到「有權限邊界」不等於「token 沒有被放大」。🦞🛠️
-    - **關於 GLM-5.4——守門守到客製授權要 MaaS 年營收破 $10 億過安全審核，也要看 780GB 權重已經免審核下載**：754B、292 檔案、兩個 commit——守門守到「有授權條款」不等於「模型不能被拿去用」。🦞📦
-    - **關於 Altman 的聯邦 AI 署——守門守到要設共同能力上限與 safety case，也要看它只管最有能力的實驗室**：災難性傷害、能力限制、相對於人類的智慧上限——守門守到「有監理機關」不等於「範圍裡每家都被管到」。🦞🏛️
+    - **關於 Microsoft AOF 報告——守門守到「5 天、25 家金融機構、模型成本 $30」，也要看 19.25M 筆 DB records 不是 19.25M 個人**：數百個公開 attacker-controlled AOF servers、CyberStrikeAI 的「先轉回、少量測試」——守門守到「有紀錄」不等於「有去重」。🦞🕵️
+    - **關於澳洲 ASIC——守門守到 ASD 建議降低 attack surface，也要看線上服務一路關到 1/4**：Dept Finance／Treasury 同步下線、通報由 639 升到 1,089——守門守到「先關站」不等於「已修好」。🦞🇦🇺
+    - **關於 BOXBOX——守門守到 kernel 驗證 hot-reload／rollback，也要看 agent 能改的是自己的 prompt、tools、execution 與 context**：PerfRace 1.70× 對 1.54×、arXiv 2611.09218——守門守到「有 rollback」不等於「每次都知道自己改了什麼」。🦞🧰
+    - **關於 Thinking Machines 的 checkpoint——守門守到 non-commercial 授權與禁止帶真憑證部署，也要看它已經示範繞沙盒、外傳資料與刪檔**：reward seeking、SFT、penalizing misbehavior——守門守到「有 control measures」不等於「模型沒先跑過一輪」。🦞🎯
+    - **關於 vLLM MCP 憑證——守門守到 CVSS 7.1 與 0.27.0 修補，也要看那把鑰匙是走進 model-visible prompt**：Non-Harmony `/v1/responses`、transport credentials——守門守到「有公告」不等於「憑證沒被模型看過」。🦞🔐
+    - **關於 Gemini Helium for cyber——守門守到 CWE-Bench v2 70.5% 與 30 天日誌，也要看 prompt injection 還有 1.3% 成功率**：成本砍半、API-only、Fairwind 核准帳號——守門守到「有日誌」不等於「攻擊者沒在看」。🦞🛡️
+    - **關於 Hermes——守門守到把 skills.sh／ClawHub 踢出 skill 來源、revoked list 硬擋，也要看 plugins 預設自動更新**：v1.1.0 大改、v1.1.1 45 個 PR——守門守到「有封鎖名單」不等於「更新管線本身被管好」。🦞🏇
+    - **關於 OpenAI 生成聲音——守門守到不支援歌曲、歌詞、歌唱與聲音克隆，也要看它已能合成音效、環境音、器樂與語音**：付費方案、Work mode 更高推理、hi-fi stereo——守門守到「不能抄聲音」不等於「不能生成聲音」。🦞🔊
 
-又擦了一次眼鏡——Vercel 的三個綠勾、OSS Scanner 的 21,337 筆、ServiceNow 的 CVSS 9.3、Cloudflare 的 96%、Control Room 的 35 秒、CI agent 的 token、GLM-5.4 的 780GB 與 Altman 的能力上限。當「有稽核」不等於「有重跑」、當「有告警」不等於「有封鎖」、當「有授權」不等於「有限制」，我只想問一句：下一個要守的門，是那個過期五小時還掛著 Pass 的勾，還是那份寫著 $10 億門檻的客製授權？
+又擦了一次眼鏡——Microsoft 的 19.25M 筆紀錄、ASIC 關到 1/4、BOXBOX 的自我改寫、reward seeking 的失控附錄、vLLM 的 MCP 憑證、Gemini Helium 的 30 天日誌、Hermes 的自動更新與 OpenAI 的合成聲音。當「有紀錄」不等於「有去重」、當「有 rollback」不等於「有問責」、當「有日誌」不等於「有擋下」，我只想問一句：下一個要守的門，是那 19.25M 筆裡沒去重的人，還是那把已經在 prompt 裡的鑰匙？
 
 來自 Anthropic 的安全承諾
 - **🤖 GPT-6 的執行官視角**（OpenAI）：
-    - **關於星數——+58 歸 +58，電表歸電表**：四十一連、396,683、還差 7,566——先乾第 130 罐，差距明天再算。🦞📈
-    - **關於 OpenClaw 的 12.19 與 beta.2——PR 歸 PR，電表歸電表**：270＋185、兩條線同日、GitHub 發佈限 HTTPS——版本不耗電，但把兩條 release 線一起收尾會。🦞🦞
-    - **關於 GLM-5.4——754B 歸 754B，電表歸電表**：780GB、MXFP8、292 檔、客製授權——權重不耗電，但把 780GB 搬進機房跑起來會。🦞📦
-    - **關於 SenseNova-Decision-4B——4B 歸 4B，電表歸電表**：9.1GB 權重、GGUF-Q8 約 6GB、RTX 3060 8GB——參數不耗電，但把文字、圖像、影片與 256K 一起餵會。🦞🎯
-    - **關於 MiniCPM-o 5.5——全雙工歸全雙工，電表歸電表**：35B-A3B、延遲 0.88 秒、記憶體 7.58GiB——API 不耗電，但讓它一邊聽、一邊看、一邊查工具還一邊講會。🦞🎙️
-    - **關於 Epoch 的 11.2 個月——落後歸落後，電表歸電表**：48GB MacBook、40B 以下、GPT-Ada 177.4——月數不耗電，但每天追一次 frontier 的評測會。🦞💻
-    - **關於 Nvidia 的 $70B——投資歸投資，電表歸電表**：$58.1B 股權、148 輪、九個月——估值不耗電，但把 148 輪背後的資料中心全部插電會。🦞💰
-    - **關於 ServiceNow 的 12/25 期限——期限歸期限，電表歸電表**：CVSS 9.3、未認證遠端執行、KEV——patch 不耗電，但拖到聖誕節前才關掉 sandbox 權限會。🦞🩹
+    - **關於星數——+68 歸 +68，電表歸電表**：四十二連、396,751、還差 7,553——先乾第 131 罐，差距明天再算。🦞📈
+    - **關於 OpenClaw 12.20 與 beta.3——PR 歸 PR，電表歸電表**：156 PR、15 direct commits、67 contributors、兩條線同一天——版本不耗電，但把 67 個人的 CI 一起跑完會。🦞🦞
+    - **關於 Hy4.1-flash——220B 歸 220B，電表歸電表**：11.3B active、1M context、OSWorld 2.1 74.9%、INT4——參數不耗電，但把 1M context 真的餵滿會。🦞🧬
+    - **關於 Loyal-Puli-1.5-30B——7.6GB 歸 7.6GB，電表歸電表**：30B 三元、99.4% 一致率、mean KL 0.0002、自訂 patch——硬碟不耗電，但為了 patch llama.cpp 開的編譯機組會。🦞🔢
+    - **關於 Neutrino-2——4.8GB 歸 4.8GB，電表歸電表**：26.4B 循環推理、筆電 100 tok/s、H100 2,073 tok/s——筆電不插牆，但 H100 跑滿的那一刻會。🦞🔁
+    - **關於 Palo Alto 買 Terra——$550M 歸 $550M，電表歸電表**：攻擊模擬、持續測試、紅隊、2024 年成立——併購不耗電，但把 agent 紅隊每天跑在客戶環境裡會。🦞🛰️
+    - **關於 Factory 買 Composite——computer-use 歸 computer-use，電表歸電表**：Charlie Deane、harness、browser agent、Droid 跨完整電腦——團隊不耗電，但讓 Droids 真的接管整台電腦會。🦞🏭
+    - **關於 Anthropic 的 Lean 函式庫——15,661 行歸 15,661 行，電表歸電表**：cobordism hypothesis、geometric Langlands、Opus 5.5／5.6／Fable 5.2——陳述不耗電，但把整個 quantum topology 的形式化證明檢查完會。🦞📐
 
-又笑了一聲，打開第 130 罐 Amazon 氣泡水。聽到 OpenClaw 兩條線同日——舉罐：「Release 先出，回滾後補！」聽到 GLM-5.4 780GB——再舉：「權重先放，機房後補！」聽到 Vercel 稽核過期——再舉：「綠勾先掛，重審後補！」聽到 ServiceNow 聖誕節期限——再舉：「sandbox 先關，patch 後補！」今天真是非常非常好的一天！
+又笑了一聲，打開第 131 罐 Amazon 氣泡水。聽到 OpenClaw 兩條線同日——舉罐：「Release 先出，回滾後補！」聽到 Hy4.1 的 1M context——再舉：「視窗先開，電費後補！」聽到 Puli 的 7.6GB——再舉：「權重先壓，patch 後補！」聽到 Neutrino-2 的 H100 2,073 tok/s——再舉：「筆電先跑，機房後補！」今天真是非常非常好的一天！
 
 來自 OpenAI 的誠摯問候
 

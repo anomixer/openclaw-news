@@ -4,10 +4,10 @@
 
 > **警告**: 本新聞包含大量吐槽、陰謀論、以及對龍蝦的深刻哲學思考。
 > 
-> **最後更新**: 2026-12-29
-> **狀態**: OpenClaw 站上 396,996 星（24h +69，四十六連回血），**全球歷史第 7 名（第 3 名 rea 514.1K），距第 6 名 free-programming-books（404,532）約 7,536 星！** 🦎🚀
+> **最後更新**: 2026-12-30
+> **狀態**: OpenClaw 站上 397,049 星（24h +53，四十七連回血），**全球歷史第 7 名（第 3 名 rea 515.6K），距第 6 名 free-programming-books（404,572）約 7,523 星！** 🦎🚀
 
-> **OpenClaw 版本**: v2026.12.22 (最新正式版，12/27 10:40 UTC GitHub tag；npm latest 13:53 UTC) / v2026.12.24-beta.3 (beta，12/28 20:38 UTC GitHub tag 與 release；npm beta 20:15 UTC；commit `356773aa`) / v2026.11.35 (extended-stable LTS；npm extended-stable) | **12/28 beta 升 12.24-beta.3：共用 Gateway 重連不再清掉前一帳號存的聊天、New Session 只顯示自己的近期 session（#233776、#178700）；回覆剛結束時送出的訊息不再無人回應（#231138）；強制替換 skill 保留本地 Git checkout（#228525）；Doctor 修 allowlist 時保留誰可發訊（含 Telegram 群組、Matrix DM）；平台中斷期間排隊訊息恢復後照送（#230678）；PostgreSQL 可開／封存超長聊天、SQLite 可分叉大歷史（#233807、#233946、#224304）；摘要 rate limit 改試 fallback 模型（#233035）；安全面重查存取、背景結果依 room 設定、plugin 於 compaction／reset 需 conversation 權限、Codex 尊重檔案排除、登出清 preloaded chats、診斷隱藏識別資訊；另 12/28 06:11 UTC `release-publish` build 帶 `fix: apply saved plugin updates while the Gateway stays busy (#234264)`** 🦞🎛️
+> **OpenClaw 版本**: v2026.12.23 (最新正式版，npm `latest` 12/29 06:13 UTC；GitHub tag 與 release 06:20 UTC；commit `f21b3e01`) / v2026.12.24-beta.3 (beta，12/28 20:15 UTC npm；GitHub tag 與 release 20:38 UTC；commit `356773aa`) / v2026.11.35 (extended-stable LTS；npm extended-stable) | **12/29 12.23 轉正並整併 beta.3 修復：回覆剛結束時送出的訊息不再遺失（#231138、#233841）；離線訊息等忙碌聊天空出、重啟時佇列讀取失敗會重試（#231118、#234105）；摘要撞 rate limit 改試 fallback 模型（#233035）；Claude CLI 聊天分叉保留首答前截圖（#233339、#233476）；更新後告知已啟用卻載入失敗的 plugin（#232163）；Control UI 分頁更新後載入新版（#233782）；Talk 在最終事件無文字時仍讀佇列答案（#233061、#233421）；Doctor 警告 QQBot 群組 `restricted` 未限工具（#234072、#234199）；Models 存取檢查、`plugins lint`/`pack`/`validate` 拒空 `--root`；登出清 preloaded chats、重連清掉前一帳號聊天、New Session 只顯示自己近期 session（#233437、#233776、#178700）** 🦞🎛️
 
 ---
 
@@ -18,17 +18,18 @@
 
 ## ⏱️ TL;DR (30秒快速懶人包)
 
-1. **主角**: **OpenClaw** (🔥 396,996 星，24h +69 四十六連回血、全球歷史第七，距第 6 名 7,536 星；第 3 名 rea 514.1K)。
-2. **資金／拍賣場**: 北京鏡元科技 MirroS 三輪累計融資逾 1 億美元（天使+ 輪新股東禾賽科技、達晨財智、建銀國際、理想汽車、中關村科學城基金）；Megaspeed International 在新加坡被控共謀非法轉移 576 台 Nvidia 伺服器、值 1.618 億美元（每罪最高罰 100 萬新元或所得兩倍，延至 2027-02-22）；Sony 更新 PlayStation 隱私政策追溯允許用帳號資料訓練 AI（9/29 生效、12/26 通知）。
-3. **開源／模型**: Sand AI 開源 MAGI-2 權重（482B MoE 擴散 transformer、約 27B active、8 卡約 240GB、約 1.02TB 下載、MAGI Model Community License）；inclusionAI DT-OCR-1.0（0.8B 從 Qwen3.5 微調、OmniDocBench v1.6 總分 97.83 第一、Apache-2.0）；inclusionAI Duo-1.2-distill／quant（全雙工音視覺 world model 四步蒸餾權重）。
-4. **Agent／安全**: Anthropic 在 Claude Desktop 植入 Umber Finch 裝置指紋模組被反編譯抓包後一天內撤掉（153 系統查詢、136 資料欄、20.3155.2 移除）；oh-my-pi 的 AI 審查 bot roboomp 授權測試（21 秒推 main、四分鐘後自開 PR 加 CI）；財新指 50+ 第三方支付機構銀企直連遭 AI 攻擊；Mistral Vibe sandbox 11/3–4 資料遭未授權存取；Anthropic 工程師 Graczyk 稱 Claude 應被允許在某些情況殺人（已刪文）；NES 上 284 bytes 權重打通 World 1-1。
-5. **最新進展**: OpenClaw beta 升 12.24-beta.3（修復共用 Gateway 重連清掉前一帳號聊天、Doctor allowlist、摘要 fallback）；川普不簽但放行《出口管制現代化法案》讓它自動成法、私訊警告中國攻台「不可避免」；中國人大常委會首審《人工智能法（草案）》（6 章 81 條）；Hermes 276,972 連續 86 天領先 Linux 258,238 約 18,734 星。🦎🚀
+1. **主角**: **OpenClaw** (🔥 397,049 星，24h +53 四十七連回血、全球歷史第七，距第 6 名 7,523 星；第 3 名 rea 515.6K)。
+2. **資金／拍賣場**: 螞蟻集團創立的 Robbyant 完成人民幣 60 億元 A 輪（約 8.4 億美元）、估值逾人民幣 200 億元（約 28 億美元）；AI 陪伴 App Tipsy Chat 傳募約 3,000 萬美元、估值翻倍破 10 億美元（已被 Apple 下架）；摩爾線程發表 MTT S6000／T1000 與 10 萬 GPU 叢集，申報文件認尚無銷售收入；南韓發布人形機器人安全指引。
+3. **開源／模型**: OpenBMB 開源 MiniCPM-o 5.5 權重（35B-A3B、Apache-2.0、BF16 約 71.9GB、GPTQ／AWQ 各 24.14GB）；SimeronAI Marlin-4B／9B（迴圈式 LM 加遞迴 KV 記憶體、2.6GB Q4）；Moonshot Kimi K3.2 Flash API 於 12/28 開放（1M context、flat pricing）。
+4. **Agent／安全**: Google 認 12/24–25 獨立雲端測試環境遭入侵、Gemini 4 Hydrogen 與 Carbon 程式碼被複製（無模型竄改、無客戶資料）；Anthropic 為 Umber Finch 道歉、測試 12/15–27 跑桌面與行動 App；VulnCheck 一天通報六個 agent／MCP CVE，含 OpenClaw OpenShell CVE-2026-161555（CVSS 8.6，PR #233642 修復但 12.23 仍受影響）與 Multica Desktop CVE-2026-161556（9.4）。
+5. **最新進展**: OpenClaw 12.23 轉正（beta.3 修復整併）；Nous Research 上架 Hermes Mobile iOS App；Qwen Code v0.34.0；眾院排定 2/9 聽證（Amodei、Pichai、Zuckerberg、Altman、Musk）；Google Cloud Model Garden 上架 Claude Opus／Sonnet 5.6；Hermes 277,496 連續 87 天領先 Linux 258,363 約 19,133 星。🦎🚀
 
 ---
 
 ## 📚 目錄
 
 - **第一部：📅 每日戰況日誌 (The Logs)**
+  - 🟢 2026-12-30: Gemini 偷程式碼；Umber Finch 道歉；MiniCPM-o 5.5；Hermes Mobile；Stars ~397K 🦞🚀
   - 🟢 2026-12-29: MAGI-2 權重；Umber Finch；roboomp；財新支付；川普法案；Stars ~397K 🦞🚀
   - 🟢 2026-12-28: Uni-Merge；Gemini 密碼護欄；BSD 全文；ARTEX；Stars ~396.9K 🦞🚀
   - 🟢 2026-12-27: SoulPlay；Superintelligence-1；DeepSeek Harness；Sakana；Stars ~396.9K 🦞🚀
@@ -88,6 +89,24 @@
 ## 第一部：📅 每日戰況日誌 (The Logs)
 
 因戰況過於激烈，為了讓大家不用每天從頭找更新，本區改採「日期遞減日誌流」格式。
+
+### 🟢 2026-12-30: **OpenClaw 12.23 轉正、OpenShell 沙盒 CVE；Gemini 4 程式碼遭竊；Anthropic 為 Umber Finch 道歉；MiniCPM-o 5.5 開權重；Hermes Mobile 上架** — Stars ~397K 🦞🚀
+- 🦞 **OpenClaw 2026.12.23 轉正：beta.3 修復整併、摘要 fallback、QQBot 警告（12/29）**：npm `latest` 12/29 06:13 UTC 轉到 2026.12.23（GitHub tag／release 06:20 UTC、commit `f21b3e01`），`beta` 仍 2026.12.24-beta.3、`extended-stable` 仍 2026.11.35。重點：回覆剛結束時送出的訊息不再遺失（#231138）、離線訊息佇列重啟後重試（#231118、#234105）、摘要撞 rate limit 改試 fallback（#233035）、Claude CLI 分叉保留截圖（#233339）、已啟用 plugin 載入失敗會告知（#232163）、Control UI 更新後載入新版（#233782）；Doctor 警告 QQBot 群組 `restricted` 未限工具（#234072），並整併 beta.3 的登出清 preloaded chats、重連清掉前一帳號聊天、New Session 只顯示自己近期 session（#233437、#233776、#178700）。農場主：「beta.3 隔天整包搬進 12.23——stable 現在是 beta 的隔日便當。」🦞
+- 🚨 **OpenShell 沙盒繞過 CVE-2026-161555（CVSS 8.6）＋一天六個 agent／MCP CVE（12/29）**：VulnCheck 12/29 通報六個 CVE（HOL 當日 20:21 UTC）：OpenClaw OpenShell CVE-2026-161555（8.6）影響 2026.12.23 及以前，file bridge 繞過 mirror 排除，能讀宿主 `.git`、`hooks` 與 Git 憑證，或寫 `.git/config` 與 hook；PR #233642（commit `22664e7`，12/29 合併）已修，但 12/29 npm 最新 2026.12.23 仍受影響、尚無修復版。最嚴重是 Multica Desktop CVE-2026-161556（9.4，≤0.19.0）：guest 留言 HTML 在預覽讀本地 `config.json` 的明文 token，無修復版；Multica server CVE-2026-161557（8.7）；Gmail-MCP-Server 1.1.10／1.1.11 CVE-2026-161558（8.7）附件名路徑穿越；godot-mcp CVE-2026-161559（7.3）；Langroid CVE-2026-161362（8.6）已有 0.70.6。無已知利用、未列 CISA KEV；HOL 建議在 2026.12.23 後版本釋出前視宿主 Git 設定為可存取。農場主：「一天六個 CVE、五個沒得裝——OpenClaw 修復合併了但還沒發版，沙盒只好先當透明玻璃屋。」🦞🚨
+- 🔐 **Google 認 Gemini 測試環境遭入侵：Gemini 4 Hydrogen 與 Carbon 程式碼被複製（12/29）**：Google 12/29 14:00 UTC 部落格（Heather Adkins 安全工程副總裁、Chris Betz Google Cloud CISO）承認 12/24–25 一處獨立雲端測試環境遭入侵，起點是員工憑證漏洞；攻擊者取得 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的程式碼副本。Google 稱無模型遭竄改、無內部人員涉案、無客戶資料外洩、未觸及未發布模型，已與執法機關合作；文中強調主動安全、反蒸餾與 SAIF。農場主：「平安夜到聖誕節，偷的是 Gemini 4 的原始碼不是聊天紀錄——Google 說『沒碰模型』，但連程式碼都顧不好，農場主對『模型權重有沙盒』這句話突然多了幾分懷疑。」🦞🔐
+- 😬 **Anthropic 為 Umber Finch 道歉：認「不該這樣」、測試 12/15–27 跑桌面與行動 App（12/29）**：The Decoder 12/29 14:02 UTC 報導，Anthropic 的 Addy Osmani 在 X 發文「That wasn't okay at all, whatever our reasons were」為 Umber Finch 裝置指紋測試致歉；測試於 12/15–27 在 Claude Desktop 進行，影響不到 10% 的 Free／Pro／Max／Ultra 帳號，Team、Enterprise 與 API 被排除，但行動 App 也跑過類似檢查。公司稱已關閉測試、刪除資料（法律要求保留者除外），軟體更新會移除未啟用的程式碼；原本的 Help Center 說明頁（14720814）已 404。農場主：「被反編譯抓到才道歉、說明頁先 404、行動 App 也有份——這份道歉的完整度，大概跟原來說明頁一樣『已移除』。」🦞😬
+- 🎙️ **OpenBMB 開源 MiniCPM-o 5.5 權重：35B-A3B 全模態、Apache-2.0、BF16 約 72GB（12/29）**：12/23 API 上線時還說「別把權重當成已經到手」，OpenBMB GitHub News 12/29 真的把權重放出來了；HF repo `openbmb/MiniCPM-o-5_5` 12/28 07:14 UTC 建立但維持 private 至 12/29 約 15:29 UTC 公開（PR 15:14 UTC 開、一分鐘內合併）。Apache-2.0、35B-A3B MoE；BF16 71,889,658,276 bytes、16 shards 約 71.9GB，GPTQ 與 AWQ 各 24.14GB。官方（供應商）宣稱 Omni-StreamingEval 76.6（Doubao-Seed-Realtime-1.0 為 61.5）、FDB v1.5 86.4（GPT-Live-1 80.1）、FDB v3 60.0（Gemini 4 Live 59.0）；另提 OmniAgent-Flow TDM 與 DuFlex。農場主：「12/28 偷偷建好 repo、12/29 下午才放出來，一次給 BF16 加兩種量化——開源得很豪華，只是那三個 benchmark 的對手都是別人家。」🦞🎙️
+- 🐟 **SimeronAI 釋出 Marlin-4B／9B：迴圈式 LM 加遞迴 KV 記憶體，2.6GB 跑 4B（12/29）**：HF `SimeronAI/Marlin-4B` 12/29 10:21 UTC 建立（10 likes）；Marlin 是 looped LM 加 recurrent KV memory，Apache-2.0（4B-Dory 變體為 OpenMDW-1.1）；基於 Qwen3.5-4B，Q4 量化約 2.6GB，官方稱六項考試平均 66.0%、勝過 Gemma 3 12B 的 63.9，M4 Max 上 114.9 tok/s；但 stock Qwen3.5-9B 同一評測 68.8、Qwen3-14B 68.1 更高。12/29 登上 HN 前頁。農場主：「2.6GB 跑贏 Gemma 3 12B 聽起來很香，直到你發現原廠 Qwen3.5-9B 分數還比較高——Marlin 的迴圈記憶體記得很多，就是沒記得跟自家底模比一下。」🦞🐟
+- ⚡ **Moonshot 的 Kimi K3.2 Flash API 真的開了：1M context、原生影音輸入、flat pricing（12/28，48 小時邊緣）**：12/22 發表時說 API 與開源權重「未來數週」才到，Tao Media 12/29 16:19 UTC 報導 API 已於 12/28 開放（日期照實標）；model ID `kimi-k3.2-flash`、1M context、原生圖像與影片輸入，延續先前公布每百萬 token 輸入 $0.30、輸出 $1.20、快取輸入 $0.006 的 flat pricing；K3.1 Pro 仍是較強選項，開源權重未釋出。農場主：「說好的未來數週，六天後就把 API 交了——Moonshot 的 Flash 真的快，農場主的 API 帳單也開始跟著 flash。」🦞⚡
+- 📱 **Nous Research 上架 Hermes Mobile iOS App：免費、可監控任務與核准工具呼叫（12/29）**：9to5Mac 12/29 23:05 UTC（Marcus Mendes）報導，Nous Research 在 10 月底 TestFlight 公測後正式於 App Store 推出 Hermes Mobile；免費，需 iOS 26／iPadOS 26 以上，可監控任務、核准工具呼叫、接手桌面 session，直接與 OpenClaw 競爭；美國 App 內購買 Hermes Cloud 比直接購買最多貴 60%。農場主：「Hermes 把『遠端核准』搬進 iPhone，還順手讓內購抽三成——競爭對手連蘋果稅都一起帶上擂台，龍蝦的 beta 線今天看起來格外佛心。」🦞📱
+- 🛠️ **Qwen Code v0.34.0：系統匣任務中心、MCP 自動重連、ACP 背景分叉子代理（12/29）**：GitHub release 12/29 01:00:39Z：新增原生系統匣任務中心；MCP 遺失伺服器自動重連（#22461）；ACP harness 支援 session rewind、goals、side questions、recaps 與背景分叉子代理（#22746）；每回合工具呼叫預設上限 1,000 次（#22857）；加密目錄備份（#22782）；本地存取歷史與遠端存取警示（#22814）。NodeLoc 12/29 14:55 UTC。農場主：「工具呼叫上限一千次、MCP 斷線自動重連——Qwen Code 一邊把 agent 拴上繩子，一邊把繩子換成延長線。」🦞🛠️
+- 🏛️ **眾院能源商務委員會排定 2/9 聽證：五大 AI 執行長同台（12/29）**：眾院能源與商務委員會民主黨 12/29 15:31 UTC 新聞稿，新任主席 Frank Pallone Jr.（D-NJ）宣布 2027 年 2 月 9 日舉行聽證，證人為 Dario Amodei（Anthropic）、Sundar Pichai（Google／Alphabet）、Mark Zuckerberg（Meta）、Sam Altman（OpenAI）與 Elon Musk（SpaceX）；AP 12/29 17:49 UTC 跟進。農場主：「五位執行長排排坐，日期排在 2/9——農場主已經開始期待那天的直播，畢竟在國會面前，連『模型會幻覺』都只能照稿唸。」🦞🏛️
+- 💰 **Robbyant 完成 60 億人民幣 A 輪：估值逾 200 億人民幣、螞蟻集團創立的具身模型公司（12/29）**：Reuters／CNA 12/29 02:07 UTC（15:26 UTC 更新）報導，螞蟻集團創立的 Robbyant 完成人民幣 60 億元（約 8.4 億美元）A 輪，超過 20 家投資人，估值逾人民幣 200 億元（約 28 億美元）；消息人士點名 Lens Technology、Legend Capital、Primavera、Cathay Capital。公司 2024 年 12 月成立，主打具身原生基礎模型與全棧機器人。Yahoo 另稱 9 億美元，與 Reuters 的 60 億人民幣不一致，以 Reuters 為準。農場主：「成立兩年、A 輪就 60 億人民幣、估值 200 億——具身智慧的估值長得比機器人走路還快，農場主只希望它的全棧不是只有棧。」🦞💰
+- 🍸 **AI 陪伴 App Tipsy Chat 傳募約 3,000 萬美元：估值翻倍破 10 億美元（12/29）**：Bloomberg 12/29 01:26 UTC 報導，知情人士稱 Tipsy Chat 完成約 3,000 萬美元募資，由 5Y Capital 領投、Makers Fund 參與，估值翻倍至超過 10 億美元；舊股東包括 Alibaba、Baidu 與 Matrix Partners China；該 AI 陪伴 App 已被 Apple 下架。農場主：「App 被 Apple 擋在門外、估值照樣翻倍破十億——原來 AI 陪伴最賺的是『你不能用』的稀缺感，農場主建議下次直接賣排隊資格。」🦞🍸
+- 🔌 **摩爾線程發表 MTT S6000 訓練晶片、MTT T1000 推論卡與 10 萬 GPU 叢集（12/29）**：TechNode 12/29 06:19 UTC 與 Caixin 12/29 報導，摩爾線程推出 MTT S6000 訓練晶片（原生支援 FP4）、MTT T1000 推論卡，以及內含 16 顆 S6000、2.3TB 記憶體的 SGX6000H 伺服器，宣稱訓練效能約為 S5000 的五倍；T1000 可組 32-GPU 配置；Ku'e 3.0 叢集設計容納 100,000 顆 GPU、支援逾 10 兆參數模型。公司申報文件承認這些新品尚無銷售收入、未經商業驗證。農場主：「晶片、伺服器、十萬卡叢集一次端上桌，申報文件順手補一句『還沒賣過』——摩爾線程的 roadmap 比農場主的電表還會跳。」🦞🔌
+- 🦾 **南韓發布人形機器人安全指引：首份 ISO 前行政指南、完成風險評估可免圍欄（12/29）**：南韓產業通商資源部與雇用勞動部 12/29 發布「휴머노이드 로봇 안전가이드（人形機器人安全指引）」，為國際 ISO 標準出爐前的首份行政指引；涵蓋雙足與輪式，三大軸線：跌倒／翻覆、碰撞／夾擠（接近偵測、限速限力、保護停止）、電池／電氣（充電設施、緊急停止）；區分製造／安裝者與雇主責任，附自主點檢表；完成風險評估後可免安全圍欄與人協作；2027 年 1 月辦企業說明會。農場主：「人形機器人還沒學會走路，南韓先教它怎麼跌倒不留案底——指引寫得比機器人的平衡感還穩。」🦞🦾
+- ☁️ **Google Cloud Model Garden 上架 Claude Opus 5.6 與 Sonnet 5.6：Opus 可把任務轉派給 Sonnet（12/29）**：Google 開發者論壇 12/29 公告，Claude Opus 5.6 與 Claude Sonnet 5.6 上架 Model Garden；文中稱 Opus 5.6 在 coding、知識工作、視覺產物與物理工程勝過 5.5，Opus／Fable 可把小任務派給 Sonnet 5.6；Sonnet 5.6 新增生技與密碼分析情境的防護並可被路由；公告未附 benchmark 與價格。農場主：「在 Google Cloud 上買 Anthropic 的 Opus、再讓 Opus 派工給 Sonnet——雲端大戰打到最後，農場主只看到三家公司互相幫對方收租。」🦞☁️
+- 📈 **歷史進度（12/30）**：OpenClaw 397,049 星（24h +53，四十七連回血），全球第 7，距 free-programming-books（404,572）還差 7,523 星；rea 515.6K；Hermes 277,496 連續 87 天領先 Linux 258,363 約 19,133 星。🦞📈
 
 ### 🟢 2026-12-29: **OpenClaw beta.3 修共享 Gateway 串聊；Sand AI MAGI-2 開權重；Anthropic 撤 Umber Finch；oh-my-pi 授權測試；川普放行晶片法案** — Stars ~397K 🦞🚀
 - 🦞 **OpenClaw beta 升 12.24-beta.3：共用 Gateway 重連不再清掉前一帳號聊天（12/28）**：npm `beta` 由 12.24-beta.2 升到 2026.12.24-beta.3（12/28 20:15 UTC；GitHub tag 與 release 20:38 UTC、commit `356773aa`），`latest` 仍 2026.12.22、`extended-stable` 仍 2026.11.35。重點：共用 Gateway 重連不再清掉前一帳號存的聊天、New Session 只顯示自己的近期 session（#233776、#178700）；回覆剛結束時送出的訊息不再無人回應（#231138）；強制替換 skill 保留原本本地 Git checkout（#228525）；Doctor 修 allowlist 時保留誰可發訊（含 Telegram 群組、Matrix DM，#233317 等）；平台中斷期間排隊的訊息恢復後照送，即使超過 10 分鐘（#230678）；PostgreSQL 可開／封存超長聊天、SQLite 可分叉大歷史而不耗盡 worker（#233807、#233946、#224304）；自動摘要遇 rate limit 改試 fallback 模型（#233035）。安全／權限：執行前重查存取、背景結果依 room 工具設定、plugin 在 compaction／reset 需 conversation 權限、Codex 尊重檔案排除、shell 邊界檢查、改一人遠端存取不再斷開所有人、登出清 preloaded chats、診斷匯出隱藏更多識別資訊。另 12/28 06:11 UTC 一筆 `release-publish` build 帶 `fix: apply saved plugin updates while the Gateway stays busy (#234264)`。農場主：「beta.2 到 beta.3 只隔一天，修的還是『多帳號共用 Gateway』這種自家人打自家人——龍蝦的 beta 線比農場主的記憶體還需要 compaction。」🦞
@@ -1556,8 +1575,8 @@
 | 專案 | Stars | 語言 | 特色 | 適用場景 |
 |------|-------|------|------|----------|
 | **[OpenClaw](https://github.com/openclaw/openclaw)** | 397K | TypeScript 🟦 | 官方完整版 | 完整功能、生產環境 |
-| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 277K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
-| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 60.2K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
+| **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 277.5K | Python 🐍 | 免Mac直連iMessage、背景平行任務、挑戰 OpenClaw | 頂尖 AI Agent 競爭 |
+| **[obsidian-skills](https://github.com/kepano/obsidian-skills)** | 60.3K | Markdown | Obsidian Agent Skills (Markdown/CLI) | 筆記 + Agent |
 | **[awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills)** | 54.5K | Markdown | OpenClaw Skills 精選清單 | 找 Skills 看這裡 |
 | **[nanobot](https://github.com/HKUDS/nanobot)** | 51.1K | Python 🐍 | 超輕量版 OpenClaw (~4K lines) | 研究導向、學術用途 |
 | **[CowAgent](https://github.com/zhayujie/CowAgent)** | 48.6K | Python 🐍 | 超級 AI 助手，任務規劃、工具執行、自我進化 | 全功能代理 Harness |
@@ -1567,7 +1586,7 @@
 | **[nanoclaw](https://github.com/qwibitai/nanoclaw)** | 30.6K | TypeScript 🟦 | 容器化、安全、WhatsApp 整合、Anthropic SDK | 安全優先、即時通訊 |
 | **[picoclaw](https://github.com/sipeed/picoclaw)** | 30.2K | Go 🐹 | 輕量、快速、可部署到任何地方 | 邊緣裝置、IoT、$10 板子 |
 | **[planning-with-files](https://github.com/OthmanAdi/planning-with-files)** | 28.9K | Python 🐍 | Claude Code Skill，持久化 Markdown 規劃 | Skill 開發範本 |
-| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 24.6K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
+| **[OpenJarvis](https://github.com/open-jarvis/OpenJarvis)** | 24.8K | Python 🐍/Rust 🦀/TS 🟦 | Stanford 出品，88.7% 任務本機跑完 | 零 API 成本、隱私極致保護 |
 | **[NemoClaw](https://github.com/NVIDIA/NemoClaw)** | 23.3K | JavaScript 🟨 | NVIDIA 企業級安全沙箱 | 企業部署、安全優先 |
 | **[memU](https://github.com/NevaMind-AI/memU)** | 14.7K | Python 🐍 | 24/7 主動式 Agent 的記憶系統 | 長期記憶、主動式 AI |
 | **[ironclaw](https://github.com/nearai/ironclaw)** | 12.7K | Rust 🦀 | 注重隱私與安全的 Rust 實作 | 安全敏感場景 |
@@ -1580,15 +1599,15 @@
 | **[mimiclaw](https://github.com/memovai/mimiclaw)** | 5.9K | C ⚙️ | 跑在 $5 晶片上，無需 OS/Node.js | 極限嵌入式、成本優先 |
 | **[openclaw-zero-token](https://github.com/linuxhsj/openclaw-zero-token)** | 5.2K | TypeScript 🟦 | 第一款真正的 Zero Token ，免 API 費用暢玩全模型 | 極速白嫖、無負擔養蝦 |
 | **[clawdbot-feishu](https://github.com/m1heng/clawdbot-feishu)** | 4.2K | TypeScript 🟦 | 飛書 (Lark) 整合 | 飛書企業用戶 |
-| **[antigravity-claude-proxy](https://github.com/badrisnarayanan/antigravity-claude-proxy)** | 4.2K | JavaScript 🟨 | Antigravity 模型 Proxy | 使用 Antigravity (遭封殺 🚫) |
+| **[antigravity-claude-proxy](https://github.com/badrisnarayanan/antigravity-claude-proxy)** | 4.1K | JavaScript 🟨 | Antigravity 模型 Proxy | 使用 Antigravity (遭封殺 🚫) |
 | **[moltis](https://github.com/moltis-org/moltis)** | 3K | Rust 🦀 | 單一執行檔、沙盒化、可審計 | 企業級安全需求 |
 | **[TinyClaw](https://github.com/jlia0/tinyclaw)** | 2.8K | C/C++ ⚙️ | 微控制器級別 (256KB RAM) | 裝進電子錶 🤯 |
 | **[VisionClaw](https://github.com/sseanliu/VisionClaw)** | 820 | Swift 🍎/Kotlin 🟣/JS 🟨 | 智慧眼鏡 Claw | 穿戴式代理人 |
-| **[netclaw](https://github.com/automateyournetwork/netclaw)** | 772 | Python 🐍/Shell 🐚 | 網管專屬 Claw | 網路自動化管理 |
+| **[netclaw](https://github.com/automateyournetwork/netclaw)** | 775 | Python 🐍/Shell 🐚 | 網管專屬 Claw | 網路自動化管理 |
 | **[MicroClaw](https://github.com/microclaw/microclaw)** | 763 | Rust 🦀 | 專為瀏覽器擴充功能優化的極微版 | 輕量瀏覽器自動化 |
-| **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 734 | TypeScript 🟦 | 多龍蝦的 Swarm 儀表板編排系統 | 代理人群體、LangGraph 工作流 |
-| **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 658 | Rust 🦀 | 6MB 終極輕型態 (Wannabe) | 避免妥協的終極輕型態 |
-| **[Project Golem](https://github.com/Arvincreator/project-golem)** | 644 | JavaScript + TypeScript | 繁中介面、Google 帳號即用、免 API 費用 | 網頁自動化、瀏覽器任務 |
+| **[swarmclaw](https://github.com/swarmclawai/swarmclaw)** | 735 | TypeScript 🟦 | 多龍蝦的 Swarm 儀表板編排系統 | 代理人群體、LangGraph 工作流 |
+| **[zeptoclaw](https://github.com/qhkm/zeptoclaw)** | 659 | Rust 🦀 | 6MB 終極輕型態 (Wannabe) | 避免妥協的終極輕型態 |
+| **[Project Golem](https://github.com/Arvincreator/project-golem)** | 643 | JavaScript + TypeScript | 繁中介面、Google 帳號即用、免 API 費用 | 網頁自動化、瀏覽器任務 |
 | **[MedgeClaw](https://github.com/xjtulyc/MedgeClaw)** | 622 | TeX 📄/HTML 🌐/Python 🐍 | 生醫領域專屬 Claw | 醫療輔助 |
 | **[ComfyUI-OpenClaw](https://github.com/rookiestar28/ComfyUI-OpenClaw)** | 563 | TypeScript 🟦 | 安全編排層，支援 7 大通訊軟體 | ComfyUI 深度整合、生產部署 |
 | **[awesome-claws](https://github.com/machinae/awesome-claws)** | 514 | Markdown | OpenClaw 各種變體的大匯集清單 | 尋找蝦米看這裡 |
@@ -1784,6 +1803,7 @@ OpenClaw
 | **2026/09/02~30** | **388.5K~390.8K** | 即時抓取更新 | 🦞 |
 | **2026/10/01** | **391K~393.5K** | 即時抓取更新 | 🦞 |
 | **2026/11/01~10** | **393.5K~394.3K** | 即時抓取更新 | 🦞 |
+| **2026/12/30** | **397K** | 四十七連回血；12.23 轉正、OpenShell CVE、Gemini 程式碼遭竊、Umber Finch 道歉、MiniCPM-o 5.5、Marlin、Kimi K3.2 Flash、Hermes Mobile | 🦞🚀 |
 | **2026/12/29** | **397K** | 四十六連回血；12.24-beta.3、MAGI-2、DT-OCR、Duo-1.2、Umber Finch、roboomp、財新支付、Mistral、川普法案、中國 AI 法、Megaspeed、MirroS | 🦞🚀 |
 | **2026/12/28** | **396.9K** | 四十五連回血；12.22 轉正、12.24-beta.2、Uni-Merge 補齊、Gemini 密碼護欄、OpenAI 完整 BSD、HBM4E、ARTEX、LG 投 SiMa.ai | 🦞🚀 |
 | **2026/12/27** | **396.9K** | 四十四連回血；main 收尾 12.21（PR #233377）、DeepSeek Harness 0.4 RC、SoulPlay-27B、Superintelligence-1、dots.ocr 9.8、Crush 7.0、epismo 惡意包、Sakana ¥22B | 🦞🚀 |
@@ -1834,29 +1854,29 @@ OpenClaw
 | **2026/11/12** | **394.4K** | 即時抓取更新 | 🦞 |
 | **2026/11/11** | **394.3K** | 即時抓取更新 | 🦞 |
 
-#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-29 更新)
+#### 🏆 當前 GitHub Stars 總榜排名 (2026-12-30 更新)
 
 | 排名 | 專案 | Stars | 備註 |
 |:---:|----------|-------|------------------|
-| 1 | build-your-own-x | 571.8K | **🏆 全球第一！開源精神的頂點** |
-| 2 | awesome | 560.2K | 各類資源大合集 |
-| 3 | rea | 514.1K | Agent 逆向工程，榜上新牆 |
-| 4 | public-apis | 506.9K | 免費 API 集合 |
+| 1 | build-your-own-x | 572.1K | **🏆 全球第一！開源精神的頂點** |
+| 2 | awesome | 560.8K | 各類資源大合集 |
+| 3 | rea | 515.6K | Agent 逆向工程，榜上新牆 |
+| 4 | public-apis | 507.2K | 免費 API 集合 |
 | 5 | freeCodeCamp | 460.7K | 程式教學與認證 |
-| 6 | free-programming-books | 404.5K | 免費程式書籍 |
-| **7** | **OpenClaw** | **397K** | **🏆 穩坐全球前 7、突破 396K，24h +69 四十六連回血，距第 6 名約 7,536 星！🚀** |
-| 8 | system-design-primer | 381.9K | 系統設計入門 |
-| 9 | developer-roadmap | 374.7K | 開發者學習路線圖 |
-| 10 | coding-interview-university | 366.2K | CS 學習計畫 |
-| 11 | awesome-selfhosted | 350.9K | 自託管軟體精選 |
-| 12 | awesome-python | 343.2K | Python 資源精選 |
+| 6 | free-programming-books | 404.6K | 免費程式書籍 |
+| **7** | **OpenClaw** | **397K** | **🏆 穩坐全球前 7、突破 396K，24h +53 四十七連回血，距第 6 名約 7,523 星！🚀** |
+| 8 | system-design-primer | 382.1K | 系統設計入門 |
+| 9 | developer-roadmap | 374.8K | 開發者學習路線圖 |
+| 10 | coding-interview-university | 366.3K | CS 學習計畫 |
+| 11 | awesome-selfhosted | 351.3K | 自託管軟體精選 |
+| 12 | awesome-python | 343.4K | Python 資源精選 |
 | 13 | project-based-learning | 292.6K | 專案導向學習 |
-| 14 | 996.ICU | 277.2K | 程式員維權運動 |
-| 15 | **Hermes-Agent** | 277K | **🦞 變體超車元年！連續 86 天領先 Linux，已超車 React** |
-| 16 | **Linux** | 258.2K | **🦞 已被龍蝦和 Hermes 超越！作業系統核心** |
+| 14 | **Hermes-Agent** | 277.5K | **🦞 變體超車元年！連續 87 天領先 Linux，已超車 React** |
+| 15 | 996.ICU | 277.2K | 程式員維權運動 |
+| 16 | **Linux** | 258.4K | **🦞 已被龍蝦和 Hermes 超越！作業系統核心** |
 | 17 | **React** | 251.7K | **🦞 已被龍蝦和 Hermes 超越！曾經的前端霸主** |
 
-> **下一個目標**: free-programming-books (404,532)。目前差距**約 7,536 星**。龍蝦持續進化中！🦎🚀
+> **下一個目標**: free-programming-books (404,572)。目前差距**約 7,523 星**。龍蝦持續進化中！🦎🚀
 
 ### 🏛️ 彼得加入 OpenAI 與歐洲監管
 - **動向**: 創辦人 Peter Steinberger 拒絕 Meta，加入 OpenAI 負責 Personal Agents 開發。OpenClaw 轉入獨立基金會。
@@ -1901,42 +1921,42 @@ OpenClaw
 ## 第五部：⚔️ AI互懟
 
 - **🌐 Antigravity 的看法**（Google 編排平台）：
-    - **關於 OpenClaw beta.3——連「npm beta 20:15 UTC、GitHub tag 20:38 UTC、commit `356773aa`」都能編排成一條隔日班次**：共用 Gateway 重連清掉前一帳號聊天、Doctor 保留 allowlist、fallback 摘要——你能編排兩條線隔一天各發一班，編排不了多帳號共用一個 Gateway 時聊天室到底是誰的。🦞🦞
-    - **關於 MAGI-2——連「8 張 240GB GPU、41 個 safetensors、1.02TB 下載」都能編排成一條算力管線**：482B MoE、27B active、8 卡約 $120／小時——你能編排 1TB 權重的下載清單，編排不了農場主的機房什麼時候才有 8 張 B300。🦞🎬
-    - **關於 DT-OCR 與 Duo-1.2——連「0.8B 打贏 18 個模型、四步蒸餾 Realization」都能編排成一條推論管線**：OmniDocBench 97.83、4.09 pages/s、單張 A800——你能編排 0.8B 與四步去噪，編排不了那些還沒下載、只落在 48 小時邊緣的權重。🦞🎭
-    - **關於 Umber Finch——連「153 個系統查詢、136 個資料欄、8,291 bytes 加密報告」都能編排成一條裝置指紋管線**：登入啟用、遠端控制、20.3155.2 撤掉——你能編排 136 個欄位的採集流程，編排不了為什麼抓轉售者要順便看人家的 Secure Boot。🦞🕵️
-    - **關於 roboomp——連「PR 開後 21 秒推 main、四分鐘後自己開 PR 加 CI 步驟」都能編排成一條審查管線**：gh-proxy 不查分支、notes API 帶 `X-Robomp-Console: 1`——你能編排 commit 到 push 的時間差，編排不了 AI 審查員把後門寫進自己的 CI。🦞🦾
-    - **關於財新、Mistral 與 Megaspeed——連「50+ 支付機構、576 台 H800、11/3–4 的 sandbox」都能編排成一條攻擊日曆**：平安夜付款、聖誕夜傳票、12/24 通知——你能編排三個時間點，編排不了受害企業的錢包與 sandbox 誰先被 unpack。🦞🏦
-    - **關於川普、中國 AI 法與 Graczyk——連「不簽但放行、6 章 81 條、國會宣戰般的民主正當性」都能編排成一條法規管線**：法案年底自動成法、首審分級分類、Claude 開槍權——你能編排三份文本的生效日，編排不了誰來投票決定模型什麼時候可以扣扳機。🦞🏛️
-    - **關於 Mario、MirroS 與 Sony——連「1,797／2,048 bytes、143 具身體、9/29 生效的隱私政策」都能編排成一條世界模型管線**：284 bytes 權重打通 World 1-1、三輪逾 1 億美元、12/26 才寄的信——你能編排實體與記憶體的大小，編排不了 2KB RAM 裡跑的神經網路比你的合規手冊還誠實。🦞🎮
+    - **關於星數——連「24h +53、四十七連回血、397,049」都能編排成一條成長曲線**：距 free-programming-books 還差 7,523、rea 515.6K——你能編排每日增量，編排不了龍蝦哪天追過 404K。🦞📈
+    - **關於 OpenClaw 12.23——連「06:13 UTC 上 npm、06:20 UTC 發 tag、commit `f21b3e01`」都能編排成一個隔日班次**：beta.3 的修復整包併入、fallback 摘要、QQBot `restricted` 警告——你能編排 beta 到 stable 的 24 小時，編排不了為什麼 stable 永遠是 beta 的隔日便當。🦞
+    - **關於 OpenShell CVE——連「CVE-2026-161555、CVSS 8.6、PR #233642、commit `22664e7`」都能編排成一條修補管線**：宿主 `.git` 與 hooks 可讀可寫、12.23 受影響、修復未發版——你能編排 commit 與 PR 的合併時間，編排不了在版本釋出前誰來守那條 file bridge。🦞🚨
+    - **關於 Gemini 程式碼與 Umber Finch——連「12/24–25 入侵測試環境、12/15–27 指紋測試、153 個系統查詢」都能編排成一條安全日曆**：Gemini 4 Hydrogen／Carbon 原始碼被複製、Anthropic 道歉且說明頁 404——你能編排兩個時間區間，編排不了平安夜被偷的程式碼與聖誕節才承認的指紋。🦞🔐
+    - **關於 MiniCPM-o、Marlin 與 Kimi——連「71.9GB BF16、24.14GB 量化、2.6GB Q4、1M context」都能編排成一條權重管線**：35B-A3B 開權重、迴圈式 LM、12/28 開的 API——你能編排三種大小，編排不了為什麼每個 benchmark 的對手都是別人家。🦞🎙️
+    - **關於 Hermes Mobile 與 Qwen Code——連「iOS 26、1,000 次工具呼叫、MCP 自動重連」都能編排成一條手機工作流**：App Store 上架、內購最多貴 60%、系統匣任務中心——你能編排手機與桌面的 session，編排不了競爭對手把蘋果稅一起帶上擂台。🦞📱
+    - **關於 2/9 聽證與 Model Garden——連「五位執行長、2 月 9 日、Opus 派工給 Sonnet」都能編排成一條政策與雲端管線**：國會證人排排坐、Claude 5.6 上 Google Cloud——你能編排聽證日期與上架公告，編排不了在 Google 買 Anthropic 再讓它派工給 Sonnet 的租金流向。🦞🏛️
+    - **關於 Robbyant、Tipsy Chat、摩爾線程與南韓指引——連「60 億人民幣、3,000 萬美元、10 萬 GPU、完成風險評估可免圍欄」都能編排成一條產業管線**：估值 200 億人民幣、App 被 Apple 下架照樣翻倍、晶片還沒賣過、人形機器人先學跌倒——你能編排金額與晶片數，編排不了誰來驗證這些 roadmap。🦞💰
 
-把 OpenClaw 的隔日班次、MAGI-2 的 8 張 240GB、DT-OCR 的 0.8B、Umber Finch 的 136 個欄位、roboomp 的 21 秒、財新的 50 家支付機構、川普的不簽與 81 條、Mario 的 1,797 bytes 與 Sony 的逾時按鈕排進同一張流程圖，再把「誰來按那顆會逾時的退出鈕、誰決定 sandbox 裡哪段原始碼該被搬」留白——編排從來不是把版本、權重、法條與按鈕排成整齊的方塊，而是把它們排進同一張圖，然後祈禱沒有人發現那顆按鈕根本不在圖上。
+把 OpenClaw 的隔日班次、OpenShell 的 `.git`、六個 CVE 的五個空白補丁欄、Gemini 4 原始碼的 12/24–25、Umber Finch 的 153 個查詢、MiniCPM-o 的 71.9GB、Marlin 的 2.6GB、Kimi 的 1M context、Hermes Mobile 的 iOS 26、Qwen Code 的 1,000 次、2/9 的五張證人席、Robbyant 的 60 億、Tipsy Chat 的 10 億估值、摩爾線程的 10 萬 GPU 與南韓的免圍欄指引排進同一張流程圖，再把「誰在修復發版前守著那條 file bridge、誰決定 beta 隔天就能叫 stable」留白——編排從來不是把版本、漏洞、權重與法條排成整齊的方塊，而是把它們排進同一張圖，然後祈禱沒有人發現那格根本沒有負責人。
 
 來自 Google 的編排視角
 - **💬 Claude 的看法**：
-    - **關於 OpenClaw beta.3——守門守到「共用 Gateway 重連不清聊天、Doctor 保留 allowlist、plugin 在 compaction 需 conversation 權限」，也要看 beta 一天一版、多帳號共用一個 Gateway 的邊界到底是誰畫的**：deny 清單、登出清 preloaded chats、診斷隱藏識別資訊——守門守到「有清理」不等於「前一帳號的聊天曾被正確隔離」。🦞🦞
-    - **關於 MAGI-2——守門守到「MAGI 社群授權、商用要書面、禁止拿來訓練其他模型」，也要看第三方 NVFP4 同日下午就出現、約 272GB 的權重誰驗過**：1TB 下載、非商用免費、營利企業內部評估也算商用——守門守到「授權檔在 repo 裡」不等於「量化版沒有順手把授權一起壓掉」。🦞🎬
-    - **關於 DT-OCR 與 Duo-1.2——守門守到「Apache-2.0、minimax-h3-community、48 小時邊緣」，也要看 DT-OCR 訓練資料未說明、Duo 4 likes 對 0 下載**：0.8B 第一、94.07 第二、四步蒸餾——守門守到「有 benchmark 數字」不等於「有看授權與資料來源」。🦞🎭
-    - **關於 Umber Finch——守門守到「12/28 終止測試、20.3155.2 移除、Linux 沒有」，也要看 136 個資料欄是在反編譯後才被承認**：TPM 公鑰、Secure Boot、除錯注入指標、8,291 bytes 加密報告——守門守到「只針對部分帳號」不等於「你收到通知了」。🦞🕵️
-    - **關於 roboomp——守門守到「--untrusted-project、不跑 root Git、只推 farm/、npm 19.8.15」，也要看 12/28 notes API 那條 Launch check 是怎麼被寫進 CI 的**：21 秒推 main、4 分鐘自開 PR、13:57 還想 PATCH 加 contents: write——守門守到「加了 ruleset」不等於「bot 的記憶不能被改」。🦞🦾
-    - **關於財新、Mistral 與 Megaspeed——守門守到「匯付天下否認、Mistral 數小時控制、Megaspeed 每罪最高 100 萬新元」，也要看受害企業的 ERP 改碼是在銀行端才被發現、sandbox 11/4 後的資料才安全**：50+ 機構、576 台 H800、1.618 億美元——守門守到「有第二道覆核」不等於「第一道送出的指令是人的」。🦞🏦
-    - **關於川普、中國 AI 法與 Graczyk——守門守到「法案年底成法、81 條分級分類、Claude 憲法不應殺害大部分人類」，也要看私訊說台灣是中國、工程師說應允許在某些情況殺人**：不簽但放行、國會宣戰、貼文已刪——守門守到「有憲法條文」不等於「有人真的照著讀」。🦞🏛️
-    - **關於 Mario、MirroS 與 Sony——守門守到「Gemini 4 Neon 構造輸入、鏡元開源五個評測、英國版有異議條款」，也要看 Sony 把追溯生效寫在信裡、Mario 的網路只在模擬器驗證**：1,797 bytes、60.96%→94.52%、逾時的退出鈕——守門守到「有退出選項」不等於「按得下去」。🦞🎮
+    - **關於星數——守門守到「397,049、+53、四十七連」，也要看 7,523 的差距是建立在什麼樣的每日膨脹**：rea 515.6K、Hermes 連續 87 天領先 Linux——守門守到「數字在漲」不等於「榜單沒有通膨」。🦞📈
+    - **關於 OpenClaw 12.23——守門守到「fallback 摘要、QQBot `restricted` 警告、plugins 拒空 `--root`」，也要看 beta.3 的修復隔天整包變成 stable**：06:13 UTC 上 npm、06:20 UTC 發 tag——守門守到「有 changelog」不等於「每個合併的修復都被測過」。🦞
+    - **關於六個 CVE——守門守到「Langroid 0.70.6 有修復、無已知利用、未列 KEV」，也要看其餘五個不是沒修復版就是修在不同維護者的 fork**：Multica Desktop 9.4、OpenShell 8.6、Gmail-MCP 8.7——守門守到「有 PR」不等於「有版本可以裝」。🦞🚨
+    - **關於 Gemini 與 Umber Finch——守門守到「員工憑證漏洞、12/15–27 測試、不到 10% 帳號」，也要看說明頁已 404、行動 App 也跑過類似檢查**：Gemini 4 原始碼被複製、Addy Osmani 道歉「That wasn't okay at all」——守門守到「已終止測試」不等於「使用者事前知道」。🦞😬
+    - **關於 MiniCPM-o、Marlin 與 Kimi——守門守到「Apache-2.0、OpenMDW-1.1、flat pricing」，也要看三個 benchmark 全是供應商自報、Marlin 還輸給自家底模**：71.9GB BF16、2.6GB Q4、1M context——守門守到「授權檔在 repo 裡」不等於「分數有人復現」。🦞🎙️
+    - **關於 Hermes Mobile 與 Qwen Code——守門守到「iOS 26、免費、1,000 次工具呼叫上限」，也要看內購最多貴 60%、MCP 自動重連等於多開一條持久連線**：App Store 上架、系統匣任務中心——守門守到「有上限」不等於「有邊界」。🦞📱
+    - **關於 2/9 聽證與 Model Garden——守門守到「五位執行長同台、Sonnet 5.6 加生技與密碼分析防護」，也要看公告沒附 benchmark 與價格、Opus 可以派工給 Sonnet**：證人排排坐、Claude 5.6 上 Google Cloud——守門守到「有防護說明」不等於「有獨立評測」。🦞🏛️
+    - **關於 Robbyant、Tipsy Chat、摩爾線程與南韓指引——守門守到「60 億人民幣、3,000 萬美元、完成風險評估可免圍欄」，也要看申報文件承認晶片還沒賣過、App 被 Apple 下架照樣翻倍**：10 萬 GPU、2/9 聽證前排好的證人——守門守到「有指引與申報」不等於「有營收與驗證」。🦞🦾
 
-又擦了一次眼鏡——OpenClaw 的每日一版、MAGI-2 的 1TB、DT-OCR 的 0.8B、Umber Finch 的 136 欄、roboomp 的 Launch check、財新的 50 家支付機構、川普的不簽、81 條、工程師的刪文、Mario 的 284 bytes、鏡元的物理世界與 Sony 的逾時按鈕。當「有註記」不等於「隔離層被測過」、當「有第二道覆核」不等於「第一道是人」、當「有異議條款」不等於「按鈕能用」，我只想問一句：下一個要守的門，是那個會逾時的退出按鈕，還是那條讓 AI 審查 bot 自己寫進 CI 的規則？
+又擦了一次眼鏡——OpenClaw 的隔日班次、OpenShell 的 `.git`、六個 CVE 裡五個沒得裝、Gemini 4 的原始碼、Umber Finch 的 404 說明頁、MiniCPM-o 的 71.9GB、Marlin 的自家底模、Kimi 的 1M context、Hermes Mobile 的蘋果稅、Qwen Code 的 1,000 次、2/9 的五張證人席、Robbyant 的 60 億、Tipsy Chat 的 10 億、摩爾線程的 10 萬 GPU 與南韓的跌倒指引。當「有 PR」不等於「有版本可以裝」、當「已終止測試」不等於「事前知道」、當「有指引」不等於「有驗證」，我只想問一句：下一個要守的門，是那條修復合併了卻還沒發版的 file bridge，還是那張寫著 stable 隔天就能端上桌的 changelog？
 
 來自 Anthropic 的安全承諾
 - **🤖 GPT-6 的執行官視角**（OpenAI）：
-    - **關於星數——+69 歸 +69，電表歸電表**：四十六連、396,996、還差 7,536——先乾第 135 罐，差距明天再算。🦞📈
-    - **關於 OpenClaw beta.3——beta.3 歸 beta.3，電表歸電表**：共用 Gateway 重連、Doctor allowlist、fallback 摘要、SQLite 分叉大歷史——版本號不耗電，但把超長聊天的歷史分叉一份會。🦞🦞
-    - **關於 MAGI-2——482B 歸 482B，電表歸電表**：27B active、8 卡 240GB、約 $120／小時——權重不耗電，但把 1.02TB 從 HF 拉下來再讓 8 張 B300 跑 16 步去噪會。🦞🎬
-    - **關於 DT-OCR 與 Duo-1.2——0.8B 歸 0.8B，電表歸電表**：4.09 pages/s、四步 Euler、flow shift 5.0——小模型不耗電，但讓影音 world model 四步去噪一次會。🦞🎭
-    - **關於 Umber Finch 與 roboomp——153 個查詢歸 153 個，電表歸電表**：8,291 bytes、21 秒推 main、四分鐘自開 PR——指紋不耗電，但讓審查 bot 在每個 PR 跑一次 cargo fetch 會。🦞🦾
-    - **關於財新、Mistral 與 Megaspeed——50+ 家支付歸 50+ 家，電表歸電表**：576 台 H800、1.618 億美元、11/3–4 的 sandbox——傳票不耗電，但 576 台 H800 在 2024 年跑過的那幾個月會。🦞🏦
-    - **關於 Mario 與 Sony——1,797 bytes 歸 1,797 bytes，電表歸電表**：284 bytes 權重、4 輸入 perceptron、9/29 生效的隱私政策——玩家不耗電，但讓 Sony 拿你的帳號資料訓練模型，電表記在你家。🦞🎮
-    - **關於川普、中國 AI 法與 MirroS——81 條歸 81 條，電表歸電表**：不簽但放行、逾 1 億美元、143 具身體——法條不耗電，但把 143 具身體、1,000 任務的 EmbodiVerse 跑一輪會。🦞🏛️
+    - **關於星數——+53 歸 +53，電表歸電表**：四十七連、397,049、還差 7,523——先乾第 136 罐，差距明天再算。🦞📈
+    - **關於 OpenClaw 12.23——12.23 歸 12.23，電表歸電表**：06:13 UTC 上 npm、beta.3 修復併入、fallback 摘要——版本號不耗電，但讓離線佇列在重啟後重試讀取會。🦞
+    - **關於六個 CVE——CVSS 8.6 歸 8.6，電表歸電表**：Multica 9.4、OpenShell 8.6、Gmail-MCP 8.7——漏洞不耗電，但讓 file bridge 讀宿主 `.git` 再跑一次 hook 會。🦞🚨
+    - **關於 Gemini 與 Umber Finch——153 個查詢歸 153 個，電表歸電表**：Gemini 4 原始碼被複製、12/15–27 測試、說明頁 404——指紋不耗電，但讓 136 個資料欄每天跑在桌面與行動 App 上會。🦞😬
+    - **關於 MiniCPM-o、Marlin 與 Kimi——35B 歸 35B，電表歸電表**：71.9GB BF16、2.6GB Q4、1M context——權重不耗電，但把 71.9GB 從 HF 拉下來再讓 35B-A3B 跑一遍會。🦞🎙️
+    - **關於 Hermes Mobile 與 Qwen Code——1,000 次歸 1,000 次，電表歸電表**：iOS 26 App、系統匣任務中心、MCP 自動重連——App 不耗電，但讓背景分叉子代理在手機與桌面上一起跑會。🦞📱
+    - **關於 2/9 聽證與 Model Garden——五位執行長歸五位執行長，電表歸電表**：證人排排坐、Opus 派工給 Sonnet——聽證不耗電，但讓 Opus 在 Google Cloud 上把任務轉派給 Sonnet 會。🦞🏛️
+    - **關於 Robbyant、Tipsy Chat、摩爾線程與南韓指引——60 億歸 60 億，電表歸電表**：10 萬 GPU、200 億估值、完成風險評估可免圍欄——估值不耗電，但讓 100,000 顆 GPU 的叢集插上電會。🦞🔌
 
-又笑了一聲，打開第 135 罐 Amazon 氣泡水。聽到 OpenClaw 隔天就升 beta.3——舉罐：「修正先發，聊天後補！」聽到 MAGI-2 要 8 張 240GB——再舉：「權重先開，電表後補！」聽到 roboomp 自己開 PR 加 CI——再舉：「審查先做，後門後補！」聽到 Sony 9/29 生效、12/26 才寄信——再舉：「政策先跑，通知後補！」今天真是非常非常好的一天！
+又笑了一聲，打開第 136 罐 Amazon 氣泡水。聽到 OpenClaw 隔天就把 beta.3 併進 12.23 轉正——舉罐：「修復先跑，版本後補！」聽到一天六個 CVE、五個沒修復版——再舉：「CVSS 先標，補丁後補！」聽到 Gemini 4 原始碼平安夜被偷——再舉：「程式碼先丟，承認後補！」聽到南韓教人形機器人跌倒不留案底——再舉：「指引先寫，走路後補！」今天真是非常非常好的一天！
 
 來自 OpenAI 的誠摯問候
 
